@@ -50,7 +50,29 @@
       background: var(--code-bg); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 8px 12px; font-size: 13px;
     }
+    select:disabled { opacity: 0.45; cursor: not-allowed; }
+    .filter-switch {
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 11px;
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+      color: var(--text); font-size: 13px; cursor: pointer; user-select: none;
+    }
+    .filter-switch input {
+      position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none;
+    }
+    .filter-switch-track {
+      position: relative; width: 34px; height: 20px; flex: 0 0 auto;
+      border-radius: 999px; background: #3a4052; transition: background 0.18s ease;
+    }
+    .filter-switch-track::after {
+      content: ""; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px;
+      border-radius: 50%; background: #fff; transition: transform 0.18s ease;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.35);
+    }
+    .filter-switch input:checked + .filter-switch-track { background: var(--accent); }
+    .filter-switch input:checked + .filter-switch-track::after { transform: translateX(14px); }
+    .filter-switch input:focus-visible + .filter-switch-track { outline: 2px solid #a5b4fc; outline-offset: 2px; }
     .detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(560px, 1fr)); gap: 16px; }
+    .detail-grid.shots-only { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); align-items: start; }
     @media (max-width: 640px) { .detail-grid { grid-template-columns: 1fr; } }
     .result-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
     .result-head { padding: 12px 16px; background: var(--surface-2); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -61,6 +83,16 @@
     .shot-pane { width: 210px; flex-shrink: 0; background: #0a0c10; border-right: 1px solid var(--border); padding: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
     .shot-pane img { max-width: 100%; max-height: 400px; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; }
     .shot-cap { font-size: 11px; color: var(--muted); }
+    .detail-grid.shots-only .result-head { padding: 10px 12px; }
+    .detail-grid.shots-only .result-meta,
+    .detail-grid.shots-only .shot-cap { display: none; }
+    .detail-grid.shots-only .result-body { display: block; min-height: 0; }
+    .detail-grid.shots-only .shot-pane { width: 100%; min-height: 0; border-right: 0; padding: 12px; }
+    .detail-grid.shots-only .shot-pane img { width: 100%; max-height: none; }
+    .empty-state {
+      grid-column: 1 / -1; padding: 44px 20px; text-align: center; color: var(--muted);
+      background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius);
+    }
     .code-pane { flex: 1; min-width: 0; display: flex; flex-direction: column; }
     .file-tabs { display: flex; gap: 6px; padding: 8px 12px; background: #141720; border-bottom: 1px solid var(--border); overflow-x: auto; }
     .file-tab { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 12px; cursor: pointer; white-space: nowrap; }
@@ -108,7 +140,7 @@
     </div>
 
     <div class="panel">
-      <h2>逐题横向对比（真机截图 + 源码）</h2>
+      <h2 id="detailsTitle">逐题横向对比（真机截图 + 源码）</h2>
       <div class="filters">
         <label>选择题目：
           <select id="taskSelect" onchange="renderDetails()"></select>
@@ -116,13 +148,18 @@
         <label>筛选模型：
           <input id="modelSearch" type="text" placeholder="输入模型名过滤，如 claude / gpt / gemini" oninput="renderDetails()" />
         </label>
-        <label>状态：
+        <label id="statusFilterLabel">状态：
           <select id="statusFilter" onchange="renderDetails()">
             <option value="all">全部</option>
             <option value="shot">仅看真机已截图</option>
             <option value="ok">仅生成成功</option>
             <option value="error">仅生成失败</option>
           </select>
+        </label>
+        <label class="filter-switch" title="开启后只展示有真机截图的模型，不展示源码和完整回复">
+          <input id="screenshotsOnlyToggle" type="checkbox" aria-label="仅展示截图" onchange="renderDetails()" />
+          <span class="filter-switch-track" aria-hidden="true"></span>
+          <span>仅展示截图</span>
         </label>
       </div>
       <div id="refPreviewBox"></div>
@@ -200,11 +237,20 @@
       const taskId = document.getElementById("taskSelect").value;
       const q = document.getElementById("modelSearch").value.trim().toLowerCase();
       const st = document.getElementById("statusFilter").value;
+      const shotsOnly = document.getElementById("screenshotsOnlyToggle").checked;
+
+      document.getElementById("statusFilter").disabled = shotsOnly;
+      document.getElementById("statusFilterLabel").style.opacity = shotsOnly ? "0.45" : "";
+      document.getElementById("detailsTitle").textContent = shotsOnly
+        ? "逐题横向对比（仅真机截图）"
+        : "逐题横向对比（真机截图 + 源码）";
 
       const list = records.filter(r =>
         r.task_id === taskId &&
         (!q || r.model.toLowerCase().includes(q)) &&
-        (st === "all" || (st === "shot" ? !!r.screenshot : r.status === st))
+        (shotsOnly
+          ? !!r.screenshot
+          : (st === "all" || (st === "shot" ? !!r.screenshot : r.status === st)))
       );
       // Sort screenshot items first
       list.sort((a, b) => (b.screenshot ? 1 : 0) - (a.screenshot ? 1 : 0));
@@ -221,7 +267,22 @@
       }
 
       const grid = document.getElementById("detailGrid");
+      grid.classList.toggle("shots-only", shotsOnly);
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty-state">当前筛选下没有可展示的截图</div>';
+        return;
+      }
       grid.innerHTML = list.map((r, idx) => {
+        if (shotsOnly) {
+          return `<div class="result-card">
+            <div class="result-head"><div class="result-title">${r.model}</div></div>
+            <div class="result-body">
+              <div class="shot-pane">
+                <img src="${r.screenshot}" alt="${r.model} 截图" onclick="openZoom(this.src)" />
+              </div>
+            </div>
+          </div>`;
+        }
         if (r.status !== "ok") {
           return `<div class="result-card">
             <div class="result-head">
@@ -269,11 +330,13 @@
         </div>`;
       }).join("");
 
-      list.forEach((r, idx) => {
-        if (r.status === "ok") {
-          document.getElementById(`pre-${idx}`).textContent = cardContentStore[idx][0];
-        }
-      });
+      if (!shotsOnly) {
+        list.forEach((r, idx) => {
+          if (r.status === "ok") {
+            document.getElementById(`pre-${idx}`).textContent = cardContentStore[idx][0];
+          }
+        });
+      }
     }
 
     renderSummary();
