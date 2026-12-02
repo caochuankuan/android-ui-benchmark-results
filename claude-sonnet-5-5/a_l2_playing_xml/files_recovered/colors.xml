@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面背景渐变 -->
+    <color name="green_bg_top">#B4DCC8</color>
+    <color name="green_bg_bottom">#8CC2A8</color>
+
+    <!-- 文本 -->
+    <color name="green_ink">#0E3B2B</color>
+    <color name="green_ink_soft">#2C5B48</color>
+
+    <!-- 主色块（上一首 / 下一首圆钮） -->
+    <color name="green_deep">#12543D</color>
+    <color name="green_deep_press">#0C3F2D</color>
+
+    <!-- 浅色圆钮 / 浅色标签 -->
+    <color name="green_soft">#CBE8D9</color>
+    <color name="green_soft_2">#BEDFD0</color>
+    <color name="green_surface">#EFF6F2</color>
+
+    <!-- 封面 / 播放键 -->
+    <color name="green_cover">#2E6B56</color>
+    <color name="lavender">#BFCFF6</color>
+    <color name="lavender_deep">#A9BFF0</color>
+
+    <!-- 杂项 -->
+    <color name="divider">#D2E5DB</color>
+    <color name="track_inactive">#E6F4EC</color>
+    <color name="track_active">#FFFFFF</color>
+    <color name="icon_on_dark">#E4F3EB</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 背景 -->
+    <color name="bg_root_start">#0A0E14</color>
+    <color name="bg_root_end">#111A26</color>
+    <color name="bg_card">#161D27</color>
+    <color name="bg_card_hero_start">#1D2B47</color>
+    <color name="bg_card_hero_end">#141C28</color>
+    <color name="surface_option">#1B232E</color>
+
+    <!-- 描边 -->
+    <color name="stroke_soft">#232E3D</color>
+    <color name="stroke_strong">#2E3A4D</color>
+    <color name="divider">#1E2733</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#F2F6FC</color>
+    <color name="text_secondary">#8B97A9</color>
+    <color name="text_tertiary">#5D6A7C</color>
+    <color name="text_on_accent">#0B1220</color>
+
+    <!-- 主色与设备色 -->
+    <color name="accent">#5B8CFF</color>
+    <color name="accent_dark">#3B6BE0</color>
+    <color name="accent_green">#3DDC97</color>
+    <color name="accent_amber">#FFC15E</color>
+    <color name="accent_purple">#A98BFF</color>
+
+    <!-- 图标圆形底座 -->
+    <color name="icon_bg_amber">#2E2517</color>
+    <color name="icon_bg_blue">#17253D</color>
+    <color name="icon_bg_purple">#221D38</color>
+    <color name="icon_bg_green">#122C24</color>
+
+    <!-- 滑块 -->
+    <color name="slider_halo_amber">#33FFC15E</color>
+    <color name="slider_track_inactive">#2A3442</color>
+</resources>

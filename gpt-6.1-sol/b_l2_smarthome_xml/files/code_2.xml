@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="room_background">#101815</color>
+    <color name="surface_primary">#1A2420</color>
+    <color name="surface_secondary">#222F29</color>
+    <color name="surface_selected">#294A3D</color>
+    <color name="accent">#82E0B2</color>
+    <color name="accent_dark">#284A3B</color>
+    <color name="text_primary">#F2F5F1</color>
+    <color name="text_secondary">#A7B4AC</color>
+    <color name="text_muted">#77857D</color>
+    <color name="good">#91E3AC</color>
+    <color name="warning">#F1C67A</color>
+    <color name="track">#36433C</color>
+    <color name="white">#FFFFFF</color>
+</resources>

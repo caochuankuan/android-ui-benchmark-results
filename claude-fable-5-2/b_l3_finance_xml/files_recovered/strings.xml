@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">理财仪表盘</string>
+    <string name="total_assets">总资产(元)</string>
+    <string name="yesterday_profit">昨日收益</string>
+    <string name="cumulative_return">累计收益率</string>
+    <string name="chart_7d">近7日</string>
+    <string name="chart_1m">近1月</string>
+    <string name="transfer_in">转入</string>
+    <string name="transfer_out">转出</string>
+    <string name="auto_invest">定投计划</string>
+    <string name="profit_bill">收益账单</string>
+    <string name="holdings_title">持仓产品</string>
+    <string name="sort_by_profit">按收益</string>
+    <string name="sort_by_amount">按金额</string>
+    <string name="asset_cash">现金</string>
+    <string name="asset_fixed">固收</string>
+    <string name="asset_equity">权益</string>
+    <string name="risk_low">低风险</string>
+    <string name="risk_medium">中风险</string>
+    <string name="risk_high">高风险</string>
+    <string name="holding_amount">持有</string>
+    <string name="daily_profit">日收益</string>
+</resources>

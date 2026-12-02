@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面与容器背景 -->
+    <color name="bg_page">#FAF8F0</color>
+    <color name="bg_yellow_pill">#F6EBBC</color>
+    <color name="bg_gray_pill">#EAE8DF</color>
+    <color name="bg_shuffle_fab">#BCE4BE</color>
+    <color name="bg_daily_mix_container">#EEEDE5</color>
+    <color name="bg_track_item">#FAF9F3</color>
+
+    <!-- 渐变色（Daily Mix 顶部横幅） -->
+    <color name="gradient_mix_start">#746716</color>
+    <color name="gradient_mix_center">#556624</color>
+    <color name="gradient_mix_end">#36663C</color>
+
+    <!-- 文字与图标色 -->
+    <color name="text_primary">#1C1B14</color>
+    <color name="text_secondary">#636159</color>
+    <color name="text_on_banner_title">#FFFFFF</color>
+    <color name="text_on_banner_sub">#DCE2D1</color>
+    <color name="icon_brand">#5A4D00</color>
+    <color name="icon_dark">#1C1B14</color>
+    <color name="icon_arrow">#47463F</color>
+    <color name="icon_shuffle">#122314</color>
+    <color name="white">#FFFFFF</color>
+</resources>

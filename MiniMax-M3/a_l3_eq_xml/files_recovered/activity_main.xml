@@ -1,0 +1,592 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    tools:context=".MainActivity">
+
+    <View
+        android:id="@+id/headerBackground"
+        android:layout_width="0dp"
+        android:layout_height="82dp"
+        android:background="@drawable/bg_top_header"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="10dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/app_name"
+        android:padding="8dp"
+        android:src="@drawable/ic_arrow_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:fontFamily="sans"
+        android:text="@string/equalizer_title"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/backButton"
+        app:layout_constraintStart_toEndOf="@id/backButton"
+        app:layout_constraintTop_toTopOf="@id/backButton" />
+
+    <ImageButton
+        android:id="@+id/equalizerButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="18dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/equalizer_title"
+        android:padding="8dp"
+        android:src="@drawable/ic_equalizer"
+        app:layout_constraintEnd_toStartOf="@id/powerButton"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/powerButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="14dp"
+        android:background="@drawable/bg_power_button"
+        android:contentDescription="@string/app_name"
+        android:padding="8dp"
+        android:src="@drawable/ic_power"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <HorizontalScrollView
+        android:id="@+id/presetScroll"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:clipToPadding="false"
+        android:fillViewport="false"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerBackground">
+
+        <LinearLayout
+            android:id="@+id/presetContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp">
+
+            <TextView
+                android:id="@+id/presetFlat"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_preset_unselected"
+                android:gravity="center"
+                android:minWidth="49dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/preset_flat"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/presetRock"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_preset_unselected"
+                android:gravity="center"
+                android:minWidth="55dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/preset_rock"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/presetPop"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_preset_selected"
+                android:gravity="center"
+                android:minWidth="48dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/preset_pop"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/presetHipHop"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_preset_unselected"
+                android:gravity="center"
+                android:minWidth="83dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/preset_hip_hop"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/presetJazz"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_preset_unselected"
+                android:gravity="center"
+                android:minWidth="47dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/preset_jazz"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <ScrollView
+        android:id="@+id/contentScroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingBottom="18dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/presetScroll">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="15dp"
+            android:paddingTop="5dp"
+            android:paddingEnd="15dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/equalizerCard"
+                android:layout_width="0dp"
+                android:layout_height="290dp"
+                android:background="@drawable/bg_eq_card"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/equalizerPresetText"
+                    android:layout_width="58dp"
+                    android:layout_height="31dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_eq_chip"
+                    android:gravity="center"
+                    android:text="@string/preset_pop"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/band1"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/band2"
+                    app:layout_constraintHorizontal_chainStyle="spread"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/equalizerPresetText">
+
+                    <TextView
+                        android:id="@+id/gain1"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_gain_badge"
+                        android:gravity="center"
+                        android:text="-1"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@+id/track1"
+                        android:layout_width="32dp"
+                        android:layout_height="125dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_slider_track"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/gain1" />
+
+                    <View
+                        android:id="@+id/fill1"
+                        android:layout_width="32dp"
+                        android:layout_height="62dp"
+                        android:background="@drawable/bg_slider_fill"
+                        app:layout_constraintBottom_toBottomOf="@id/track1"
+                        app:layout_constraintEnd_toEndOf="@id/track1"
+                        app:layout_constraintStart_toStartOf="@id/track1" />
+
+                    <View
+                        android:id="@+id/thumb1"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/bg_effect_knob"
+                        android:elevation="1dp"
+                        app:layout_constraintBottom_toBottomOf="@id/fill1"
+                        app:layout_constraintEnd_toEndOf="@id/fill1"
+                        app:layout_constraintStart_toStartOf="@id/fill1"
+                        app:layout_constraintTop_toTopOf="@id/fill1" />
+
+                    <TextView
+                        android:id="@+id/frequency1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="31Hz"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/track1" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/band2"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/band3"
+                    app:layout_constraintStart_toEndOf="@id/band1"
+                    app:layout_constraintTop_toBottomOf="@id/equalizerPresetText">
+
+                    <TextView
+                        android:id="@+id/gain2"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_gain_badge"
+                        android:gravity="center"
+                        android:text="+2"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@+id/track2"
+                        android:layout_width="32dp"
+                        android:layout_height="125dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_slider_track"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/gain2" />
+
+                    <View
+                        android:id="@+id/fill2"
+                        android:layout_width="32dp"
+                        android:layout_height="69dp"
+                        android:background="@drawable/bg_slider_fill"
+                        app:layout_constraintBottom_toBottomOf="@id/track2"
+                        app:layout_constraintEnd_toEndOf="@id/track2"
+                        app:layout_constraintStart_toStartOf="@id/track2" />
+
+                    <View
+                        android:id="@+id/thumb2"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/bg_effect_knob"
+                        android:elevation="1dp"
+                        app:layout_constraintBottom_toBottomOf="@id/fill2"
+                        app:layout_constraintEnd_toEndOf="@id/fill2"
+                        app:layout_constraintStart_toStartOf="@id/fill2"
+                        app:layout_constraintTop_toTopOf="@id/fill2" />
+
+                    <TextView
+                        android:id="@+id/frequency2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="62Hz"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/track2" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/band3"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/band4"
+                    app:layout_constraintStart_toEndOf="@id/band2"
+                    app:layout_constraintTop_toBottomOf="@id/equalizerPresetText">
+
+                    <TextView
+                        android:id="@+id/gain3"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_gain_badge"
+                        android:gravity="center"
+                        android:text="+4"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@+id/track3"
+                        android:layout_width="32dp"
+                        android:layout_height="125dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_slider_track"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/gain3" />
+
+                    <View
+                        android:id="@+id/fill3"
+                        android:layout_width="32dp"
+                        android:layout_height="77dp"
+                        android:background="@drawable/bg_slider_fill"
+                        app:layout_constraintBottom_toBottomOf="@id/track3"
+                        app:layout_constraintEnd_toEndOf="@id/track3"
+                        app:layout_constraintStart_toStartOf="@id/track3" />
+
+                    <View
+                        android:id="@+id/thumb3"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/bg_effect_knob"
+                        android:elevation="1dp"
+                        app:layout_constraintBottom_toBottomOf="@id/fill3"
+                        app:layout_constraintEnd_toEndOf="@id/fill3"
+                        app:layout_constraintStart_toStartOf="@id/fill3"
+                        app:layout_constraintTop_toTopOf="@id/fill3" />
+
+                    <TextView
+                        android:id="@+id/frequency3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="125Hz"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/track3" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/band4"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/band5"
+                    app:layout_constraintStart_toEndOf="@id/band3"
+                    app:layout_constraintTop_toBottomOf="@id/equalizerPresetText">
+
+                    <TextView
+                        android:id="@+id/gain4"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_gain_badge"
+                        android:gravity="center"
+                        android:text="+5"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@+id/track4"
+                        android:layout_width="32dp"
+                        android:layout_height="125dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_slider_track"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/gain4" />
+
+                    <View
+                        android:id="@+id/fill4"
+                        android:layout_width="32dp"
+                        android:layout_height="80dp"
+                        android:background="@drawable/bg_slider_fill"
+                        app:layout_constraintBottom_toBottomOf="@id/track4"
+                        app:layout_constraintEnd_toEndOf="@id/track4"
+                        app:layout_constraintStart_toStartOf="@id/track4" />
+
+                    <View
+                        android:id="@+id/thumb4"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/bg_effect_knob"
+                        android:elevation="1dp"
+                        app:layout_constraintBottom_toBottomOf="@id/fill4"
+                        app:layout_constraintEnd_toEndOf="@id/fill4"
+                        app:layout_constraintStart_toStartOf="@id/fill4"
+                        app:layout_constraintTop_toTopOf="@id/fill4" />
+
+                    <TextView
+                        android:id="@+id/frequency4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="250Hz"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/track4" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/band5"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/band4"
+                    app:layout_constraintTop_toBottomOf="@id/equalizerPresetText">
+
+                    <TextView
+                        android:id="@+id/gain5"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_gain_badge"
+                        android:gravity="center"
+                        android:text="+5"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@+id/track5"
+                        android:layout_width="32dp"
+                        android:layout_height="125dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_slider_track"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/gain5" />
+
+                    <View
+                        android:id="@+id/fill5"
+                        android:layout_width="32dp"
+                        android:layout_height="80dp"
+                        android:background="@drawable/bg_slider_fill"
+                        app:layout_constraintBottom_toBottomOf="@id/track5"
+                        app:layout_constraintEnd_toEndOf="@id/track5"
+                        app:layout_constraintStart_toStartOf="@id/track5" />
+
+                    <View
+                        android:id="@+id/thumb5"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/bg_effect_knob"
+                        android:elevation="1dp"
+                        app:layout_constraintBottom_toBottomOf="@id/fill5"
+                        app:layout_constraintEnd_toEndOf="@id/fill5"
+                        app:layout_constraintStart_toStartOf="@id/fill5"
+                        app:layout_constraintTop_toTopOf="@id/fill5" />
+
+                    <TextView
+                        android:id="@+id/frequency5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="500Hz"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/track5" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <View
+                    android:id="@+id/pageIndicatorActive"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_gain_badge"
+                    app:layout_constraintEnd_toStartOf="@id/pageIndicatorInactive"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/band1" />
+
+                <View
+                    android:id="@+id/pageIndicatorInactive"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_slider_thumb"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/pageIndicatorActive"
+                    app:layout_constraintTop_toBottomOf="@id/band1" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/bassBoostCard"
+                android:layout_width="0dp"
+                android:layout_height="190dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_effect_card"
+                app:layout_constraintEnd_toStartOf="@id/virtualizerCard"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/equalizerCard">
+
+                <View
+                    android:id="@+id/bassArc"
+                    android:layout_width="90dp"
+                    android:layout_height="90dp

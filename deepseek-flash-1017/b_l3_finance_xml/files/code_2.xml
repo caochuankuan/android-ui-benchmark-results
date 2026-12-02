@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== 基础色板 ========== -->
+    <color name="bg_page">#F4F6FB</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#0F1729</color>
+    <color name="text_secondary">#6B7690</color>
+    <color name="text_tertiary">#9AA4BA</color>
+    <color name="divider">#EEF1F7</color>
+
+    <color name="brand">#3B5BFE</color>
+    <color name="brand_dark">#2436C9</color>
+    <color name="brand_light">#E8EDFF</color>
+
+    <!-- ========== 涨跌语义色（红涨绿跌） ========== -->
+    <color name="up_red">#F0435B</color>
+    <color name="down_green">#0FA97A</color>
+    <color name="up_red_on_dark">#FF8A9B</color>
+    <color name="down_green_on_dark">#4BE3B0</color>
+
+    <!-- ========== 资产卡渐变与文字 ========== -->
+    <color name="asset_gradient_start">#2B3A63</color>
+    <color name="asset_gradient_end">#161D33</color>
+    <color name="asset_text_muted">#A7B3D1</color>
+    <color name="asset_text_faint">#7A87AC</color>
+    <color name="asset_divider">#33FFFFFF</color>
+
+    <!-- ========== 折线图 ========== -->
+    <color name="chart_line">#3B5BFE</color>
+    <color name="chart_fill_top">#4D3B5BFE</color>
+    <color name="chart_fill_bottom">#003B5BFE</color>
+    <color name="chart_grid">#E6EAF3</color>
+    <color name="chart_label">#9AA4BA</color>
+    <color name="chart_dot">#FFFFFF</color>
+
+    <!-- ========== 资产分布环 ========== -->
+    <color name="donut_cash">#3B5BFE</color>
+    <color name="donut_fixed">#7C5CFF</color>
+    <color name="donut_equity">#20C7B0</color>
+
+    <!-- ========== 快捷入口 ========== -->
+    <color name="quick_blue_bg">#E8EDFF</color>
+    <color name="quick_green_bg">#E3F8F0</color>
+    <color name="quick_orange_bg">#FFF2E2</color>
+    <color name="quick_purple_bg">#F0EBFF</color>
+    <color name="quick_green">#0FA97A</color>
+    <color name="quick_orange">#E08A16</color>
+    <color name="quick_purple">#7C5CFF</color>
+
+    <!-- ========== 风险标签 ========== -->
+    <color name="tag_low_bg">#E3F8F0</color>
+    <color name="tag_low_text">#0A8F66</color>
+    <color name="tag_mid_low_bg">#E8EDFF</color>
+    <color name="tag_mid_low_text">#3550D8</color>
+    <color name="tag_mid_bg">#FFF2E2</color>
+    <color name="tag_mid_text">#C2760B</color>
+    <color name="tag_high_bg">#FDECEF</color>
+    <color name="tag_high_text">#D93A50</color>
+
+    <!-- ========== Tab 控件 ========== -->
+    <color name="tab_track">#F1F4FA</color>
+    <color name="tab_inactive_text">#8C97AE</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

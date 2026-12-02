@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#F5F7F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#182721</color>
+    <color name="secondary">#50635A</color>
+    <color name="line">#DCE5DF</color>
+    <color name="track">#CAD8D0</color>
+    <color name="brand">#08725A</color>
+    <color name="brand_dark">#075845</color>
+    <color name="mint">#E3F4EC</color>
+    <color name="eta">#AF402F</color>
+    <color name="peach">#FBEDE7</color>
+    <color name="lavender">#EEEDF8</color>
+    <color name="lavender_ink">#595484</color>
+    <color name="yellow">#FBF0D8</color>
+    <color name="yellow_ink">#795617</color>
+    <color name="ripple">#2608725A</color>
+    <color name="map_base">#EFF3EB</color>
+    <color name="map_end">#DEEAE3</color>
+    <color name="map_block">#D9E5DC</color>
+    <color name="map_park">#CBE4D1</color>
+    <color name="map_water">#C2DDE2</color>
+    <color name="map_road_edge">#D5E1DA</color>
+    <color name="map_route_pending">#6FAF98</color>
+</resources>

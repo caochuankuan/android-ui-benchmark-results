@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ripple_forest_alpha">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg_surface_mint_light" />
+            <corners
+                android:bottomLeftRadius="7dp"
+                android:bottomRightRadius="21dp"
+                android:topLeftRadius="7dp"
+                android:topRightRadius="21dp" />
+        </shape>
+    </item>
+</ripple>

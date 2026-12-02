@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面主背景 -->
+    <color name="bg_player_mint">#8ED0BA</color>
+
+    <!-- 浅薄荷绿按钮与容器 -->
+    <color name="bg_btn_light_mint">#C8E9DC</color>
+    <color name="bg_lossless_badge">#7BBCA6</color>
+
+    <!-- 文字与图标深绿 -->
+    <color name="text_dark_green">#0B4D38</color>
+    <color name="text_artist_green">#1F5E4A</color>
+    <color name="text_lossless_green">#1A5643</color>
+
+    <!-- 进度条 -->
+    <color name="seekbar_active">#0A543E</color>
+    <color name="seekbar_inactive">#6BAE98</color>
+
+    <!-- 播放控制按钮 -->
+    <color name="btn_prev_next_bg">#125A44</color>
+    <color name="btn_play_pause_bg">#BFD5ED</color>
+    <color name="icon_play_pause_dark">#071A26</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- 底部悬浮操作栏 -->
+    <color name="bottom_bar_outer">#E3F1EC</color>
+    <color name="bottom_bar_segment">#D3E5DE</color>
+    <color name="bottom_bar_segment_active">#B8D7CC</color>
+    <color name="icon_bottom_dark">#0D241C</color>
+
+    <!-- 专辑封面占位配色 -->
+    <color name="album_bg_top">#5B8073</color>
+    <color name="album_bg_bottom">#29433B</color>
+    <color name="album_pink_accent">#E982A5</color>
+</resources>

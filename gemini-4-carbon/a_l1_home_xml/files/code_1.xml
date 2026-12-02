@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面主背景与表面色 -->
+    <color name="bg_page_cream">#FCF9F1</color>
+    <color name="bg_header_pill">#F5E9BA</color>
+    <color name="bg_quick_arrow_pill">#E7E5DC</color>
+    <color name="bg_shuffle_mint">#B6E3C2</color>
+    <color name="bg_daily_card_body">#EDEBE3</color>
+    <color name="bg_daily_track_card">#F6F4EC</color>
+    <color name="bg_track_more_btn">#E5E3DA</color>
+
+    <!-- Daily Mix 顶部横幅渐变色 -->
+    <color name="gradient_daily_start">#5E5B15</color>
+    <color name="gradient_daily_center">#4A6228</color>
+    <color name="gradient_daily_end">#3B6847</color>
+
+    <!-- 文本与图标颜色 -->
+    <color name="text_primary">#1A1A17</color>
+    <color name="text_secondary">#6D6C65</color>
+    <color name="text_on_daily_title">#FFFFFF</color>
+    <color name="text_on_daily_subtitle">#DCE3CE</color>
+    <color name="icon_logo_olive">#5F5114</color>
+    <color name="icon_primary_dark">#1E1D18</color>
+    <color name="icon_shuffle_dark">#12291A</color>
+    <color name="white">#FFFFFF</color>
+</resources>

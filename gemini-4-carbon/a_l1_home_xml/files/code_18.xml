@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- 暗黑青蓝背景 -->
+    <path
+        android:fillColor="#0E1518"
+        android:pathData="M0,0H140V140H0Z" />
+    <path
+        android:fillColor="#18272C"
+        android:pathData="M12,16Q70,4 128,22V140H12Z" />
+    <!-- 黑色皮夹克肩部 -->
+    <path
+        android:fillColor="#241B16"
+        android:pathData="M16,140L28,96L62,86L78,86L116,98L128,140Z" />
+    <path
+        android:fillColor="#473529"
+        android:pathData="M34,102L58,92L64,128L30,136Z" />
+    <!-- 哥特骷髅彩绘面部与动态模糊残影 -->
+    <path
+        android:fillColor="#C9B39B"
+        android:pathData="M50,36H94V86C94,94 84,98 72,98C60,98 50,94 50,86Z" />
+    <path
+        android:fillColor="#9A8874"
+        android:pathData="M82,46H136V80H82Z" />
+    <path
+        android:fillColor="#111111"
+        android:pathData="M56,52H68V62H56ZM78,52H90V62H78ZM58,76H88V82H58Z" />
+    <!-- 顶部黑发 -->
+    <path
+        android:fillColor="#0B0C0E"
+        android:pathData="M46,44C46,20 98,20 98,44C84,36 60,36 46,44Z" />
+</vector>

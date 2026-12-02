@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="10dp">
+
+    <FrameLayout
+        android:id="@+id/flDishThumb"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="@drawable/bg_dish_placeholder"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivDishThumb"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_dish_bowl" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvDishName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvDishPrice"
+        app:layout_constraintStart_toEndOf="@id/flDishThumb"
+        app:layout_constraintTop_toTopOf="@id/flDishThumb"
+        tools:text="招牌黑椒牛柳滑蛋饭" />
+
+    <TextView
+        android:id="@+id/tvDishSpec"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_muted"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@id/tvDishQty"
+        app:layout_constraintStart_toStartOf="@id/tvDishName"
+        app:layout_constraintTop_toBottomOf="@id/tvDishName"
+        tools:text="大份 · 微辣 · 少葱" />
+
+    <TextView
+        android:id="@+id/tvDishPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvDishName"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="¥32.0" />
+
+    <TextView
+        android:id="@+id/tvDishQty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_muted"
+        android:textSize="12sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvDishSpec"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="x1" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

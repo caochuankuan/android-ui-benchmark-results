@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_bg">#FCFAF2</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#6E6E6E</color>
+    <color name="logo_bg_start">#F9E4A8</color>
+    <color name="logo_bg_end">#FDF5D2</color>
+    <color name="icon_circle_bg">#F9E9B4</color>
+    <color name="quick_arrow_bg">#E9E7DE</color>
+    <color name="mix_button_bg">#B7E7C8</color>
+    <color name="daily_card_start">#7A7210</color>
+    <color name="daily_card_center">#5E6B2E</color>
+    <color name="daily_card_end">#3F6A45</color>
+    <color name="song_item_bg">#F2F0E6</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

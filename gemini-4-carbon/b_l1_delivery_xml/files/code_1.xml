@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌主色系 -->
+    <color name="brand_orange">#FF5722</color>
+    <color name="brand_orange_dark">#E64A19</color>
+    <color name="brand_orange_soft">#FFF1EC</color>
+    <color name="brand_orange_stroke">#FFD2C2</color>
+
+    <!-- 页面背景与卡片表面 -->
+    <color name="bg_page">#F4F6F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#F8FAFC</color>
+    <color name="surface_translucent">#EBFFFFFF</color>
+    <color name="surface_dark_pill">#CC1E293B</color>
+
+    <!-- 文本层级 -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_tertiary">#9CA3AF</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- 语义辅助色 -->
+    <color name="accent_green">#10B981</color>
+    <color name="accent_green_soft">#ECFDF5</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_amber_soft">#FFFBEB</color>
+
+    <!-- 线条与占位 -->
+    <color name="divider_line">#EEF2F6</color>
+    <color name="progress_inactive">#E2E8F0</color>
+    <color name="outline_gray">#CBD5E1</color>
+
+    <!-- 地图绘制专用色 -->
+    <color name="map_land">#EAEFF5</color>
+    <color name="map_park">#DCFCE7</color>
+    <color name="map_water">#DBEAFE</color>
+    <color name="map_road_main">#FFFFFF</color>
+    <color name="map_road_casing">#DDE5ED</color>
+    <color name="map_merchant_pin">#1E293B</color>
+</resources>

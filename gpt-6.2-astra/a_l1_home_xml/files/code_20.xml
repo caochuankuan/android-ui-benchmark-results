@@ -1,0 +1,249 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/frame"
+    android:paddingLeft="4dp"
+    android:paddingTop="2dp"
+    android:paddingRight="3dp"
+    tools:context=".MainActivity"
+    tools:layout_width="341dp"
+    tools:layout_height="581dp">
+
+    <ScrollView
+        android:id="@+id/page"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_page"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp">
+
+            <LinearLayout
+                android:id="@+id/brand"
+                android:layout_width="140dp"
+                android:layout_height="37dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_butter"
+                android:gravity="center"
+                android:orientation="horizontal"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/brand_mark" />
+
+                <TextView
+                    style="@style/MusicTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="PixelMusic"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/settings"
+                style="@style/TopAction"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Settings"
+                android:src="@drawable/settings_mark"
+                app:layout_constraintBottom_toBottomOf="@id/brand"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/brand" />
+
+            <ImageButton
+                android:id="@+id/cloud"
+                style="@style/TopAction"
+                android:layout_marginEnd="6dp"
+                android:contentDescription="Cloud library"
+                android:src="@drawable/cloud_mark"
+                app:layout_constraintBottom_toBottomOf="@id/settings"
+                app:layout_constraintEnd_toStartOf="@id/settings"
+                app:layout_constraintTop_toTopOf="@id/settings" />
+
+            <TextView
+                android:id="@+id/greeting"
+                style="@style/MusicTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="11dp"
+                android:layout_marginEnd="8dp"
+                android:minHeight="27dp"
+                android:text="Glad to see you, Yo! ANSHU. 🍕"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/brand" />
+
+            <ImageButton
+                android:id="@+id/nextPick"
+                android:layout_width="49dp"
+                android:layout_height="31dp"
+                android:layout_marginTop="17dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_neutral"
+                android:contentDescription="Next quick pick"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_arrow"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/greeting" />
+
+            <TextView
+                style="@style/MusicTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quick Picks"
+                android:textSize="18sp"
+                app:layout_constraintBottom_toBottomOf="@id/nextPick"
+                app:layout_constraintStart_toStartOf="@id/greeting"
+                app:layout_constraintTop_toTopOf="@id/nextPick" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/picks"
+                android:layout_width="0dp"
+                android:layout_height="157dp"
+                android:layout_marginTop="10dp"
+                android:clipToPadding="false"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:scrollbars="none"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/nextPick"
+                tools:itemCount="3"
+                tools:listitem="@layout/item_pick" />
+
+            <LinearLayout
+                android:id="@+id/mixLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="22dp"
+                android:layout_marginTop="27dp"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/picks">
+
+                <TextView
+                    style="@style/MusicTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="-5sp"
+                    android:text="Your\nMix"
+                    android:textScaleX="1.48"
+                    android:textSize="31sp" />
+
+                <TextView
+                    style="@style/MusicCaption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="Today's Mix for you" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/shuffle"
+                android:layout_width="74dp"
+                android:layout_height="74dp"
+                android:layout_marginEnd="21dp"
+                android:background="@drawable/bg_shuffle"
+                android:contentDescription="Shuffle daily mix"
+                android:elevation="5dp"
+                android:padding="25dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_shuffle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/mixLabel" />
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/mixBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="shuffle,mixLabel" />
+
+            <LinearLayout
+                android:id="@+id/dailyCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="36dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_daily_body"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/mixBottom">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="62dp"
+                    android:background="@drawable/bg_daily_header">
+
+                    <TextView
+                        android:id="@+id/dailyTitle"
+                        style="@style/MusicTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginTop="10dp"
+                        android:text="DAILY MIX"
+                        android:textColor="@color/on_daily"
+                        android:textScaleX="1.36"
+                        android:textSize="19sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        style="@style/MusicText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:text="Based on History"
+                        android:textColor="@color/on_daily"
+                        android:textSize="13sp"
+                        app:layout_constraintStart_toStartOf="@id/dailyTitle"
+                        app:layout_constraintTop_toBottomOf="@id/dailyTitle" />
+
+                    <ImageView
+                        android:layout_width="83dp"
+                        android:layout_height="39dp"
+                        android:layout_marginEnd="11dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/mix_collage"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/tracks"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:orientation="vertical"
+                    android:paddingStart="6dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="6dp"
+                    android:paddingBottom="6dp"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:itemCount="3"
+                    tools:listitem="@layout/item_track" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</FrameLayout>

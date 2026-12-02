@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#153B5B</color>
+    <color name="colorPrimaryDark">#0C2941</color>
+    <color name="colorAccent">#20B798</color>
+
+    <color name="pageBackground">#F5F8FA</color>
+    <color name="surfaceWhite">#FFFFFF</color>
+    <color name="textPrimary">#162B3A</color>
+    <color name="textSecondary">#71808C</color>
+    <color name="textTertiary">#A7B2B9</color>
+    <color name="dividerColor">#E8EEF1</color>
+
+    <color name="positiveColor">#18A77F</color>
+    <color name="negativeColor">#EA6B68</color>
+    <color name="warningColor">#E7A348</color>
+
+    <color name="cashColor">#25B89A</color>
+    <color name="fixedColor">#4D89D8</color>
+    <color name="equityColor">#EF9A55</color>
+
+    <color name="riskLowBg">#E8F7F1</color>
+    <color name="riskLowText">#198966</color>
+    <color name="riskMediumBg">#FFF3DF</color>
+    <color name="riskMediumText">#BD781C</color>
+    <color name="riskHighBg">#FDE9E8</color>
+    <color name="riskHighText">#D65754</color>
+</resources>

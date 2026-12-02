@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#F5F3F7</color>
+    <color name="purple_primary">#7B4FA0</color>
+    <color name="purple_dark">#6B3F90</color>
+    <color name="purple_light">#9B6FB0</color>
+    <color name="text_primary">#2D2D2D</color>
+    <color name="text_secondary">#666666</color>
+    <color name="slider_bg">#E8E4EC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_switch">#C4C4C4</color>
+    <color name="circle_bg">#F0EDF3</color>
+</resources>

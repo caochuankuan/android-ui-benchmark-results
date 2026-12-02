@@ -1,0 +1,21 @@
+{
+  "model": "glm-5.4",
+  "task_id": "a_l1_home_compose",
+  "track": "A",
+  "title": "L1 PixelMusic 发现首页",
+  "framework": "compose",
+  "image_file": "modern_l1_music_home.png",
+  "status": "ok",
+  "elapsed_sec": 237.74,
+  "finish_reason": "stop",
+  "prompt_tokens": 595,
+  "completion_tokens": 6462,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 20377,
+  "total_code_chars": 19882,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

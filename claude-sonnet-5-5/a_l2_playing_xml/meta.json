@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "task_id": "a_l2_playing_xml",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "xml",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 248.89,
+  "finish_reason": "length",
+  "prompt_tokens": null,
+  "completion_tokens": null,
+  "saved_files": [
+    "code_1.xml",
+    "code_2.xml"
+  ],
+  "code_blocks": 2,
+  "total_chars": 1729,
+  "total_code_chars": 1305,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

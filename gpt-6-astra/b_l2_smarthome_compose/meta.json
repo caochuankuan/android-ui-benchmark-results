@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6-astra",
+  "task_id": "b_l2_smarthome_compose",
+  "track": "B",
+  "title": "L2 智能家居客厅控制中心",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 243.05,
+  "finish_reason": "stop",
+  "prompt_tokens": 4536,
+  "completion_tokens": 8382,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 39564,
+  "total_code_chars": 39257,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

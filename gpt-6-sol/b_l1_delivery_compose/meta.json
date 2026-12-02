@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6-sol",
+  "task_id": "b_l1_delivery_compose",
+  "track": "B",
+  "title": "L1 外卖订单追踪页",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 119.04,
+  "finish_reason": "stop",
+  "prompt_tokens": 4842,
+  "completion_tokens": 6076,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 23843,
+  "total_code_chars": 23705,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

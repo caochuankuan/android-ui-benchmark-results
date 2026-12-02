@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#87C5B0</color>
+    <color name="text_primary_dark_green">#0F5949</color>
+    <color name="text_secondary_green">#2F7463</color>
+    <color name="light_button_bg">#D1E4DE</color>
+    <color name="green_control">#14705C</color>
+    <color name="pause_btn_bg">#AFCDE3</color>
+    <color name="pause_icon_dark">#0A213D</color>
+    <color name="bottom_bar_bg">#E0EBE7</color>
+    <color name="seekbar_track_inactive">#65A48F</color>
+    <color name="hires_tag_bg">#72AF9A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="icon_black">#1A1A1A</color>
+</resources>

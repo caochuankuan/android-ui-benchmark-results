@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面与容器基础色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg_page">#F4F6FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="border_card">#E8EDF5</color>
+    <color name="bg_segment">#EEF2F8</color>
+    <color name="divider_subtle">#F0F3F8</color>
+
+    <!-- 总资产深蓝渐变主卡 -->
+    <color name="hero_start">#122347</color>
+    <color name="hero_center">#1C376B</color>
+    <color name="hero_end">#264B8E</color>
+    <color name="hero_gold">#F5D594</color>
+    <color name="hero_text_secondary">#B8C7E0</color>
+    <color name="hero_badge_bg">#24FFFFFF</color>
+
+    <!-- 文本层级 -->
+    <color name="text_primary">#161D2C</color>
+    <color name="text_secondary">#5C677D</color>
+    <color name="text_tertiary">#8E99AD</color>
+
+    <!-- 涨跌语义色（红涨绿跌） -->
+    <color name="profit_up">#E03E3E</color>
+    <color name="profit_up_bg">#FFF0F0</color>
+    <color name="profit_up_on_dark">#FF8585</color>
+
+    <color name="profit_down">#0EA874</color>
+    <color name="profit_down_bg">#ECFDF5</color>
+    <color name="profit_down_on_dark">#52E5B0</color>
+
+    <!-- 品牌与图表主题色 -->
+    <color name="brand_blue">#2B6EF3</color>
+    <color name="brand_blue_soft">#EDF4FF</color>
+    <color name="asset_cash">#2B6EF3</color>
+    <color name="asset_fixed">#F5A623</color>
+    <color name="asset_equity">#7C5CFC</color>
+
+    <!-- 折线图专用色 -->
+    <color name="chart_grid">#E9EEF6</color>
+    <color name="chart_fill_start">#402B6EF3</color>
+    <color name="chart_fill_end">#002B6EF3</color>
+    <color name="chart_tooltip_bg">#1B2A4A</color>
+
+    <!-- 快捷入口图标底色 -->
+    <color name="quick_deposit_bg">#EDF4FF</color>
+    <color name="quick_withdraw_bg">#ECFDF5</color>
+    <color name="quick_invest_bg">#F3EEFF</color>
+    <color name="quick_bill_bg">#FFF6E6</color>
+
+    <!-- 风险等级标签色 -->
+    <color name="risk_low_text">#0EA874</color>
+    <color name="risk_low_bg">#E9FAF3</color>
+    <color name="risk_medium_low_text">#2B6EF3</color>
+    <color name="risk_medium_low_bg">#EDF4FF</color>
+    <color name="risk_medium_text">#D97706</color>
+    <color name="risk_medium_bg">#FFF6E6</color>
+    <color name="risk_medium_high_text">#E03E3E</color>
+    <color name="risk_medium_high_bg">#FFF0F0</color>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#F5F6F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#202824</color>
+    <color name="muted">#858D87</color>
+    <color name="line">#E9ECE8</color>
+    <color name="accent">#F26B4F</color>
+    <color name="accent_light">#FFF0EB</color>
+    <color name="green">#43876C</color>
+    <color name="green_light">#EAF3ED</color>
+    <color name="map_base">#E8EFE7</color>
+    <color name="map_road">#FAFBF8</color>
+    <color name="map_road_edge">#D8E2D7</color>
+    <color name="map_park">#D5E7D4</color>
+    <color name="map_water">#D5E9E7</color>
+</resources>

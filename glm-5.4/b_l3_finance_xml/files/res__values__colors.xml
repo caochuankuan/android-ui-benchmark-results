@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础色板 -->
+    <color name="page_bg">#F4F6FB</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="primary">#3A5BF0</color>
+    <color name="primary_dark">#2B44C4</color>
+    <color name="primary_light">#E8EDFE</color>
+
+    <!-- 涨跌语义色：红涨绿跌 -->
+    <color name="rise_red">#F0484C</color>
+    <color name="rise_red_bg">#FDEBEC</color>
+    <color name="fall_green">#16A34A</color>
+    <color name="fall_green_bg">#E8F7EE</color>
+
+    <!-- 文本层级 -->
+    <color name="text_primary">#1B2340</color>
+    <color name="text_secondary">#6B7394</color>
+    <color name="text_tertiary">#A0A6BF</color>
+
+    <!-- 分隔线与标签 -->
+    <color name="divider">#EEF0F6</color>
+    <color name="tag_orange_bg">#FFF3E6</color>
+    <color name="tag_orange_text">#F08C2E</color>
+    <color name="tag_blue_bg">#E8EDFE</color>
+    <color name="tag_blue_text">#3A5BF0</color>
+    <color name="tag_red_bg">#FDEBEC</color>
+    <color name="tag_red_text">#F0484C</color>
+
+    <!-- 图表配色 -->
+    <color name="chart_cash">#3A5BF0</color>
+    <color name="chart_fixed">#4FC3F7</color>
+    <color name="chart_equity">#9C8CFF</color>
+    <color name="chart_gradient_end">#003A5BF0</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

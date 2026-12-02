@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF6B35</color>
+    <color name="brand_primary_dark">#E85524</color>
+    <color name="brand_secondary">#FFB703</color>
+    <color name="brand_soft">#FFF1EA</color>
+
+    <color name="page_bg">#F6F7F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#17181C</color>
+    <color name="text_secondary">#68707D</color>
+    <color name="text_tertiary">#9AA1AC</color>
+    <color name="divider">#EEF0F4</color>
+
+    <color name="map_bg_top">#EAF5F4</color>
+    <color name="map_bg_bottom">#DCE7EB</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="map_road_minor">#F7FAFC</color>
+    <color name="map_block">#D8E3E0</color>
+    <color name="map_route">#FF6B35</color>
+    <color name="map_route_soft">#33FF6B35</color>
+
+    <color name="success">#22A35A</color>
+    <color name="warning">#FFB020</color>
+    <color name="discount">#E84A4A</color>
+
+    <color name="star">#FFB703</color>
+    <color name="avatar_bg">#FFE4D5</color>
+
+    <color name="tracker_inactive">#D8DDE5</color>
+    <color name="tracker_upcoming">#AEB6C2</color>
+
+    <color name="food_orange">#FFF0E3</color>
+    <color name="food_green">#E9F7EF</color>
+    <color name="food_purple">#F1ECFF</color>
+    <color name="food_blue">#E9F3FF</color>
+</resources>

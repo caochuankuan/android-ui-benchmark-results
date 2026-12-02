@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#F8F5F8</color>
+    <color name="header_text">#1D101D</color>
+    <color name="button_circle">#F2E8F3</color>
+    <color name="power_gradient_start">#9650A1</color>
+    <color name="power_gradient_end">#6C2F78</color>
+
+    <color name="chip_selected_bg">#7A3D87</color>
+    <color name="chip_unselected_bg">#FFFFFF</color>
+    <color name="chip_text">#241526</color>
+    <color name="chip_text_selected">#FFFFFF</color>
+
+    <color name="equalizer_card_bg">#F3EBF4</color>
+    <color name="pop_pill_bg">#E9D7EB</color>
+    <color name="pop_text">#2B142C</color>
+    <color name="value_badge_bg">#F2DAF1</color>
+    <color name="value_text_negative">#321731</color>
+    <color name="value_text_positive">#7A3D87</color>
+    <color name="track_color">#E9E3EA</color>
+    <color name="bar_fill">#7C3E88</color>
+    <color name="dot_active">#7B3F87</color>
+    <color name="dot_inactive">#D9CFD9</color>
+
+    <color name="effect_card_bg">#F4EEF5</color>
+    <color name="ring_track">#E3DDE4</color>
+    <color name="ring_progress">#7C3E88</color>
+    <color name="effect_primary_text">#2C182E</color>
+    <color name="effect_title_text">#211324</color>
+    <color name="effect_dot">#5E3C61</color>
+
+    <color name="switch_off_track">#D8D0D9</color>
+    <color name="switch_on_track">#7A3D87</color>
+    <color name="switch_off_thumb">#C7BCC8</color>
+    <color name="switch_on_thumb">#FFFFFF</color>
+</resources>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="72dp">
+
+    <TextView
+        android:id="@+id/foodThumb"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="@drawable/bg_food_thumb"
+        android:gravity="center"
+        android:textSize="26sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="🍜" />
+
+    <TextView
+        android:id="@+id/foodName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/foodPrice"
+        app:layout_constraintStart_toEndOf="@id/foodThumb"
+        app:layout_constraintTop_toTopOf="@id/foodThumb"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        tools:text="招牌牛肉饭" />
+
+    <TextView
+        android:id="@+id/foodSpec"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@id/foodPrice"
+        app:layout_constraintStart_toStartOf="@id/foodName"
+        app:layout_constraintTop_toBottomOf="@id/foodName"
+        tools:text="微辣 · 常规份" />
+
+    <TextView
+        android:id="@+id/foodQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/foodThumb"
+        app:layout_constraintStart_toStartOf="@id/foodName"
+        tools:text="×1" />
+
+    <TextView
+        android:id="@+id/foodPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/foodThumb"
+        tools:text="¥32.00" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

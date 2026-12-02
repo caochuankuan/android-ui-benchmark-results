@@ -1,0 +1,14 @@
+{
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "下面按设计图还原这套「Now Playing」播放页。\n\n**使用前提**（现代 Android 模板默认都已具备）：`ConstraintLayout`、`Material Components`（用于 `MaterialCardView` 圆角封面）、`RecyclerView`，并在 `build.gradle` 中开启 `viewBinding = true`。封面用了一个渐变占位 drawable，接入真实封面时把 `ivCover` 的 `src` 换成你的图片资源即可。\n\n---\n\n### `app/src/main/res/values/colors.xml`\n\n```xml\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<resources>\n    <!-- 页面背景渐变 -->\n    <color name=\"green_bg_top\">#B4DCC8</color>\n    <color name=\"green_bg_bottom\">#8CC2A8</color>\n\n    <!-- 文本 -->\n    <color name=\"green_ink\">#0E3B2B</color>\n    <color name=\"green_ink_soft\">#2C5B48</color>\n\n    <!-- 主色块（上一首 / 下一首圆钮） -->\n    <color name=\"green_deep\">#12543D</color>\n    <color name=\"green_deep_press\">#0C3F2D</color>\n\n    <!-- 浅色圆钮 / 浅色标签 -->\n    <color name=\"green_soft\">#CBE8D9</color>\n    <color name=\"green_soft_2\">#BEDFD0</color>\n    <color name=\"green_surface\">#EFF6F2</color>\n\n    <!-- 封面 / 播放键 -->\n    <color name=\"green_cover\">#2E6B56</color>\n    <color name=\"lavender\">#BFCFF6</color>\n    <color name=\"lavender_deep\">#A9BFF0</color>\n\n    <!-- 杂项 -->\n    <color name=\"divider\">#D2E5DB</color>\n    <color name=\"track_inactive\">#E6F4EC</color>\n    <color name=\"track_active\">#FFFFFF</color>\n    <color name=\"icon_on_dark\">#E4F3EB</color>\n    <color name=\"white\">#FFFFFF</color>\n</resources>\n```\n\n---\n\n### `app/src/main/res/drawable/bg_screen_gradient.xml`\n\n```xml\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<shape xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:shape=\"rectangle\">\n    <gradient\n        android:angle=\"270\"\n        android:endColor=\"@color/green_bg_bottom\"\n        android:startColor=\"@color/green_bg_top\"\n        android:type=\"linear\" />\n</shape>\n```\n\n---\n\n### `app/src/main/res/drawable/bg_circle_",
+        "reasoning_content": ""
+      }
+    }
+  ],
+  "usage": {}
+}

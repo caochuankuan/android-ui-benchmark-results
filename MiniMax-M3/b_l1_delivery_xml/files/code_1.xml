@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF6A3D</color>
+    <color name="primary_dark">#E9552A</color>
+    <color name="primary_soft">#FFF0E9</color>
+
+    <color name="text_primary">#17212B</color>
+    <color name="text_secondary">#697586</color>
+    <color name="text_tertiary">#9AA3AF</color>
+
+    <color name="page_background">#F4F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#ECEEF1</color>
+
+    <color name="success">#2BAE66</color>
+    <color name="success_soft">#E7F7EF</color>
+    <color name="rating">#F5A623</color>
+    <color name="rating_soft">#FFF6E1</color>
+
+    <color name="map_land">#EDF1E7</color>
+    <color name="map_block">#E4E9DC</color>
+    <color name="map_block_alt">#E9EDE2</color>
+    <color name="map_park">#D8E8D1</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="map_road_shadow">#D9DED4</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

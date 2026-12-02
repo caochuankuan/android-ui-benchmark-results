@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F5F7F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#202B2A</color>
+    <color name="text_secondary">#71807D</color>
+    <color name="line">#E8EEEB</color>
+    <color name="teal">#087C70</color>
+    <color name="teal_light">#E4F4F0</color>
+    <color name="orange">#E88C36</color>
+    <color name="map_background">#EAF1ED</color>
+    <color name="map_block">#DCE8DF</color>
+    <color name="progress_inactive">#DCE5E1</color>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#242525</color>
+    <color name="page_background">#FFFAFF</color>
+    <color name="toolbar_background">#ECE3EC</color>
+    <color name="panel_background">#F6EFF7</color>
+
+    <color name="primary">#7D4184</color>
+    <color name="primary_disabled">#BFA7C2</color>
+
+    <color name="text_primary">#211B23</color>
+    <color name="text_secondary">#443B48</color>
+
+    <color name="preset_normal">#FFFCFF</color>
+    <color name="preset_title_background">#E8DAEC</color>
+
+    <color name="band_track">#E7DEE9</color>
+    <color name="band_bubble">#F6D6FA</color>
+
+    <color name="knob_track">#E7E0EA</color>
+    <color name="knob_inactive">#4D4650</color>
+
+    <color name="switch_track_off">#E7E0E9</color>
+    <color name="switch_border_off">#817985</color>
+    <color name="switch_thumb_off">#8A828D</color>
+
+    <color name="page_dot_inactive">#E6DFE9</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,11 @@
+{
+  "model": "kimi-k3.1-pro[1M]",
+  "task_id": "b_l2_smarthome_xml",
+  "track": "B",
+  "title": "L2 智能家居客厅控制中心",
+  "framework": "xml",
+  "image_file": null,
+  "status": "error",
+  "error": "HTTP 403: {\"error\":{\"message\":\"This API key is not allowed to use model kimi-k3.1-pro[1M]. Edit the key's allowed models in the console.\",\"type\":\"model_not_allowed\",\"code\":403},\"trace_id\":\"d90feeed-62e0-4fa6-b068-62ea22b50726\"}",
+  "elapsed_sec": 0.96
+}

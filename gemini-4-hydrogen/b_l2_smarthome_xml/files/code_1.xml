@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础页面与表面色 -->
+    <color name="bg_page">#F5F6F8</color>
+    <color name="bg_card_active">#FFFFFF</color>
+    <color name="bg_card_inactive">#F9FAFC</color>
+    <color name="border_card_active">#E2E8F0</color>
+    <color name="border_card_inactive">#EDF1F7</color>
+
+    <!-- 顶部深色英雄卡片 -->
+    <color name="hero_gradient_start">#1E2430</color>
+    <color name="hero_gradient_end">#2D3648</color>
+    <color name="hero_pill_bg">#26FFFFFF</color>
+    <color name="hero_divider">#1FFFFFFF</color>
+
+    <!-- 文字层级 -->
+    <color name="text_primary">#1A1D26</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_on_dark_sub">#B8C1D1</color>
+
+    <!-- 语义功能色（照明 / 空调 / 窗帘 / 空净） -->
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_amber_soft">#FEF3C7</color>
+
+    <color name="accent_blue">#0EA5E9</color>
+    <color name="accent_blue_soft">#E0F2FE</color>
+
+    <color name="accent_indigo">#6366F1</color>
+    <color name="accent_indigo_soft">#E0E7FF</color>
+
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_emerald_soft">#D1FAE5</color>
+
+    <!-- 控件通用色 -->
+    <color name="control_bg_muted">#F1F5F9</color>
+    <color name="scene_selected_bg">#1E2430</color>
+    <color name="scene_unselected_border">#E5E7EB</color>
+    <color name="danger_soft">#FEE2E2</color>
+    <color name="danger_text">#EF4444</color>
+</resources>

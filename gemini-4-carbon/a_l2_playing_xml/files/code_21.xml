@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 左侧手机外框 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M14.5,6.2 V4.8 C14.5,3.81 13.69,3 12.7,3 H6.8 C5.81,3 5,3.81 5,4.8 V19.2 C5,20.19 5.81,21 6.8,21 H12.7 C13.69,21 14.5,20.19 14.5,19.2 V17.8"
+        android:strokeWidth="1.8"
+        android:strokeColor="@color/icon_forest_dark"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 右侧扬声器锥体 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M11.2,10.4 H13.1 L16.2,8 V16 L13.1,13.6 H11.2 Z"
+        android:strokeWidth="1.7"
+        android:strokeColor="@color/icon_forest_dark"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 声波弧线 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M18.6,9.8 C19.8,11 19.8,13 18.6,14.2"
+        android:strokeWidth="1.8"
+        android:strokeColor="@color/icon_forest_dark"
+        android:strokeLineCap="round" />
+</vector>

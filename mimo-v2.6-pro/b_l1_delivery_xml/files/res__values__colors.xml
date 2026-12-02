@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF6B35</color>
+    <color name="brand_primary_dark">#E8551C</color>
+    <color name="brand_primary_soft">#FFF1EA</color>
+
+    <color name="accent_green">#16A34A</color>
+    <color name="accent_green_soft">#E8F8EE</color>
+
+    <color name="bg_page">#F4F5F9</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="text_primary">#14161F</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+    <color name="divider">#EFF1F5</color>
+
+    <color name="map_sky_top">#E9F1FA</color>
+    <color name="map_sky_bottom">#DCE8F5</color>
+    <color name="map_block">#D5E3F0</color>
+    <color name="map_park">#CFE7D4</color>
+    <color name="map_water">#CBE1F5</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="map_road_light">#F8FBFF</color>
+    <color name="map_lane">#DFE9F4</color>
+
+    <color name="food_thumb_1_start">#FFB27A</color>
+    <color name="food_thumb_1_end">#FF6B35</color>
+    <color name="food_thumb_2_start">#8FD3A8</color>
+    <color name="food_thumb_2_end">#3FA96C</color>
+    <color name="food_thumb_3_start">#9CC6F5</color>
+    <color name="food_thumb_3_end">#3F7EDB</color>
+    <color name="food_thumb_4_start">#C9B6F2</color>
+    <color name="food_thumb_4_end">#7C5CD6</color>
+</resources>

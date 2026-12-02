@@ -1,0 +1,29 @@
+{
+  "model": "qwen4-max",
+  "task_id": "a_l1_home_xml",
+  "track": "A",
+  "title": "L1 PixelMusic 发现首页",
+  "framework": "xml",
+  "image_file": "modern_l1_music_home.png",
+  "status": "ok",
+  "elapsed_sec": 90.94,
+  "finish_reason": "length",
+  "prompt_tokens": 462,
+  "completion_tokens": 8192,
+  "saved_files": [
+    "res__values__colors.xml",
+    "res__drawable__bg_chip_yellow.xml",
+    "res__drawable__bg_circle_yellow.xml",
+    "res__drawable__bg_arrow_button.xml",
+    "res__drawable__bg_circle_mint.xml",
+    "res__drawable__bg_daily_mix.xml",
+    "res__drawable__bg_song_card.xml",
+    "res__drawable__bg_round_12.xml",
+    "res__drawable__bg_round_8.xml"
+  ],
+  "code_blocks": 9,
+  "total_chars": 3093,
+  "total_code_chars": 2471,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

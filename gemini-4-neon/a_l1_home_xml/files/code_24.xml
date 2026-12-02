@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_page"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="28dp">
+
+        <!-- 顶部品牌胶囊 -->
+        <LinearLayout
+            android:id="@+id/pillBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_pill_yellow"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingEnd="18dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="PixelMusic Logo"
+                android:src="@drawable/ic_pixel_music" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:letterSpacing="0.01"
+                android:text="PixelMusic"
+                android:textColor="@color/text_primary"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 顶部右侧：设置按钮 -->
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/bg_circle_yellow"
+            android:contentDescription="Settings"
+            android:padding="11dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_settings"
+            app:layout_constraintBottom_toBottomOf="@id/pillBrand"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/pillBrand" />
+
+        <!-- 顶部右侧：云端按钮 -->
+        <ImageButton
+            android:id="@+id/btnCloud"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_circle_yellow"
+            android:contentDescription="Cloud Library"
+            android:padding="11dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_cloud"
+            app:layout_constraintBottom_toBottomOf="@id/pillBrand"
+            app:layout_constraintEnd_toStartOf="@id/btnSettings"
+            app:layout_constraintTop_toTopOf="@id/pillBrand" />
+
+        <!-- 欢迎语 -->
+        <TextView
+            android:id="@+id/tvGreeting"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="22dp"
+            android:text="Glad to see you, Yo! ANSHU. 🍕"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/pillBrand" />
+
+        <!-- Quick Picks 标题栏 -->
+        <TextView
+            android:id="@+id/tvQuickPicksTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Quick Picks"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvGreeting" />
+
+        <ImageButton
+            android:id="@+id/btnQuickPicksMore"
+            android:layout_width="54dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/bg_pill_arrow"
+            android:contentDescription="See all Quick Picks"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_arrow_right"
+            app:layout_constraintBottom_toBottomOf="@id/tvQuickPicksTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvQuickPicksTitle" />
+
+        <!-- Quick Picks 横向列表 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvQuickPicks"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            android:overScrollMode="never"
+            android:paddingStart="16dp"
+            android:paddingEnd="4dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvQuickPicksTitle"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_quick_pick" />
+
+        <!-- Your Mix 展示区 -->
+        <TextView
+            android:id="@+id/tvYourMixTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="30dp"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.06"
+            android:lineSpacingMultiplier="0.88"
+            android:text="Your\nMix"
+            android:textColor="@color/text_primary"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rvQuickPicks" />
+
+        <TextView
+            android:id="@+id/tvYourMixSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="8dp"
+            android:text="Today's Mix for you"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tvYourMixTitle"
+            app:layout_constraintTop_toBottomOf="@id/tvYourMixTitle" />
+
+        <ImageButton
+            android:id="@+id/btnShuffleMix"
+            android:layout_width="86dp"
+            android:layout_height="86dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_fab_shuffle"
+            android:contentDescription="Shuffle Your Mix"
+            android:elevation="4dp"
+            android:padding="28dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_shuffle"
+            app:layout_constraintBottom_toBottomOf="@id/tvYourMixSubtitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvYourMixTitle" />
+
+        <!-- Daily Mix 卡片容器 -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardDailyMix"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="28dp"
+            app:cardBackgroundColor="@color/bg_daily_mix_container"
+            app:cardCornerRadius="26dp"
+            app:cardElevation="0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvYourMixSubtitle">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- 渐变色横幅头部 -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:background="@drawable/bg_daily_mix_header"
+                    android:paddingHorizontal="20dp">
+
+                    <TextView
+                        android:id="@+id/tvDailyMixTitle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:letterSpacing="0.08"
+                        android:text="DAILY MIX"
+                        android:textColor="@color/text_on_banner_title"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:layout_constraintBottom_toTopOf="@id/tvDailyMixSub"
+                        app:layout_constraintEnd_toStartOf="@id/thumbGroup"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintVertical_chainStyle="packed" />
+
+                    <TextView
+                        android:id="@+id/tvDailyMixSub"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:text="Based on History"
+                        android:textColor="@color/text_on_banner_sub"
+                        android:textSize="14sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="@id/tvDailyMixTitle"
+                        app:layout_constraintStart_toStartOf="@id/tvDailyMixTitle"
+                        app:layout_constraintTop_toBottomOf="@id/tvDailyMixTitle" />
+
+                    <!-- 右侧三张层叠专辑缩略图 -->
+                    <FrameLayout
+                        android:id="@+id/thumbGroup"
+                        android:layout_width="102dp"
+                        android:layout_height="52dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <!-- 左侧倾斜圆角图 -->
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_gravity="start|center_vertical"
+                            android:rotation="-10"
+                            app:cardBackgroundColor="@color/white"
+                            app:cardCornerRadius="10dp"
+                            app:cardElevation="1dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="2dp"
+                                android:contentDescription="@null"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/cover_attach" />
+                        </androidx.cardview.widget.CardView>
+
+                        <!-- 中间圆形图 -->
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_gravity="center"
+                            android:layout_marginEnd="6dp"
+                            app:cardBackgroundColor="@color/white"
+                            app:cardCornerRadius="21dp"
+                            app:cardElevation="2dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="2dp"
+                                android:contentDescription="@null"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/cover_mangda" />
+                        </androidx.cardview.widget.CardView>
+
+                        <!-- 右侧圆角方形图 -->
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="46dp"
+                            android:layout_height="46dp"
+                            android:layout_gravity="end|center_vertical"
+                            app:cardBackgroundColor="@color/white"
+                            app:cardCornerRadius="12dp"
+                            app:cardElevation="3dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="2dp"
+                                android:contentDescription="@null"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/cover_street_dreams" />
+                        </androidx.cardview.widget.CardView>
+                    </FrameLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Daily Mix 歌曲列表 -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvDailyMix"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never"
+                    android:paddingHorizontal="10dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="2dp"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:itemCount="3"
+                    tools:listitem="@layout/item_daily_mix_track" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

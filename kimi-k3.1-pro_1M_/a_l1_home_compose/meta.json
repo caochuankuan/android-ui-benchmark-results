@@ -1,0 +1,11 @@
+{
+  "model": "kimi-k3.1-pro[1M]",
+  "task_id": "a_l1_home_compose",
+  "track": "A",
+  "title": "L1 PixelMusic 发现首页",
+  "framework": "compose",
+  "image_file": "modern_l1_music_home.png",
+  "status": "error",
+  "error": "HTTP 403: {\"error\":{\"message\":\"This API key is not allowed to use model kimi-k3.1-pro[1M]. Edit the key's allowed models in the console.\",\"type\":\"model_not_allowed\",\"code\":403},\"trace_id\":\"eae0e626-79a7-4d35-a7fe-10685d8d95d7\"}",
+  "elapsed_sec": 1.5
+}

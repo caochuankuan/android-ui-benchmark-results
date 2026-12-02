@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_page_mint"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="14dp"
+        android:paddingBottom="20dp">
+
+        <!-- 左右统一 22dp 基准边距 -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guidelineStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="22dp" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guidelineEnd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_end="22dp" />
+
+        <!-- ==================== 1. 顶部导航栏 ==================== -->
+        <ImageButton
+            android:id="@+id/btnCollapse"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginStart="-4dp"
+            android:background="@drawable/bg_circle_mint_btn"
+            android:contentDescription="Collapse Player"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_chevron_down"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvHeaderTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="12dp"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:text="Now Playing"
+            android:textColor="@color/text_primary_forest"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/btnCollapse"
+            app:layout_constraintEnd_toStartOf="@id/btnMediaOutput"
+            app:layout_constraintStart_toEndOf="@id/btnCollapse"
+            app:layout_constraintTop_toTopOf="@id/btnCollapse" />
+
+        <ImageButton
+            android:id="@+id/btnMediaOutput"
+            android:layout_width="48dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_top_segment_left"
+            android:contentDescription="Audio Output"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_media_output"
+            app:layout_constraintBottom_toBottomOf="@id/btnCollapse"
+            app:layout_constraintEnd_toStartOf="@id/btnQueue"
+            app:layout_constraintTop_toTopOf="@id/btnCollapse" />
+
+        <ImageButton
+            android:id="@+id/btnQueue"
+            android:layout_width="48dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="-4dp"
+            android:background="@drawable/bg_top_segment_right"
+            android:contentDescription="Play Queue"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_queue_music"
+            app:layout_constraintBottom_toBottomOf="@id/btnCollapse"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintTop_toTopOf="@id/btnCollapse" />
+
+        <!-- ==================== 2. 1:1 专辑封面卡片 ==================== -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardAlbumArt"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#4E6F62"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/btnCollapse"
+            app:strokeWidth="0dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/ivAlbumCover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="Album Cover"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_album_husn" />
+
+                <TextView
+                    android:id="@+id/tvCoverArtTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="36dp"
+                    android:fontFamily="serif"
+                    android:letterSpacing="0.45"
+                    android:text="HUSN"
+                    android:textAllCaps="true"
+                    android:textColor="@color/album_title_ivory"
+                    android:textSize="18sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="HUSN" />
+
+                <TextView
+                    android:id="@+id/tvCoverArtArtist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:fontFamily="serif"
+                    android:letterSpacing="0.26"
+                    android:text="ANUV JAIN"
+                    android:textAllCaps="true"
+                    android:textColor="@color/album_artist_ivory"
+                    android:textSize="11sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    tools:text="ANUV JAIN" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ==================== 3. 歌曲标题与操作按钮组 ==================== -->
+        <TextView
+            android:id="@+id/tvSongTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="14dp"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:textColor="@color/text_primary_forest"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/btnLyrics"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/cardAlbumArt"
+            tools:text="Husn" />
+
+        <TextView
+            android:id="@+id/tvArtistName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary_forest"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="@id/tvSongTitle"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/tvSongTitle"
+            tools:text="Anuv Jain" />
+
+        <ImageButton
+            android:id="@+id/btnLyrics"
+            android:layout_width="46dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="2dp"
+            android:background="@drawable/bg_action_segment_left"
+            android:contentDescription="Lyrics"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_lyrics"
+            app:layout_constraintBottom_toBottomOf="@id/tvArtistName"
+            app:layout_constraintEnd_toStartOf="@id/btnMore"
+            app:layout_constraintTop_toTopOf="@id/tvSongTitle" />
+
+        <ImageButton
+            android:id="@+id/btnMore"
+            android:layout_width="46dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_action_segment_right"
+            android:contentDescription="More Options"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_more_vert"
+            app:layout_constraintBottom_toBottomOf="@id/btnLyrics"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintTop_toTopOf="@id/btnLyrics" />
+
+        <!-- ==================== 4. 播放进度条与无损音质标签 ==================== -->
+        <SeekBar
+            android:id="@+id/seekBarProgress"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:max="217"
+            android:maxHeight="16dp"
+            android:minHeight="16dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:progress="4"
+            android:progressDrawable="@drawable/seekbar_progress"
+            android:splitTrack="false"
+            android:thumb="@drawable/seekbar_thumb"
+            android:thumbOffset="8dp"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/tvArtistName" />
+
+        <!-- M3 进度轨道右端停靠指示圆点 -->
+        <View
+            android:id="@+id/viewTrackEndDot"
+            android:layout_width="3dp"
+            android:layout_height="3dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_dot_stop"
+            app:layout_constraintBottom_toBottomOf="@id/seekBarProgress"
+            app:layout_constraintEnd_toEndOf="@id/seekBarProgress"
+            app:layout_constraintTop_toTopOf="@id/seekBarProgress" />
+
+        <TextView
+            android:id="@+id/tvCurrentTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/text_primary_forest"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvAudioQualityBadge"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            tools:text="00:04" />
+
+        <TextView
+            android:id="@+id/tvAudioQualityBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_hires_badge"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.03"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="3dp"
+            android:text="HI-RES LOSSLESS"
+            android:textAllCaps="true"
+            android:textColor="@color/badge_hires_text"
+            android:textSize="10.5sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/seekBarProgress"
+            tools:text="HI-RES LOSSLESS" />
+
+        <TextView
+            android:id="@+id/tvTotalTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/text_primary_forest"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvAudioQualityBadge"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            tools:text="03:37" />
+
+        <!-- ==================== 5. 主播放控制按钮组 ==================== -->
+        <ImageButton
+            android:id="@+id/btnPrevious"
+            android:layout_width="98dp"
+            android:layout_height="86dp"
+            android:layout_marginTop="26dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_btn_skip_oval"
+            android:contentDescription="Previous Track"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_skip_previous"
+            app:layout_constraintEnd_toStartOf="@id/btnPlayPause"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/tvAudioQualityBadge" />
+
+        <ImageButton
+            android:id="@+id/btnPlayPause"
+            android:layout_width="98dp"
+            android:layout_height="86dp"
+            android:background="@drawable/bg_btn_pause_squircle"
+            android:contentDescription="Pause or Play"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_pause"
+            app:layout_constraintBottom_toBottomOf="@id/btnPrevious"
+            app:layout_constraintEnd_toStartOf="@id/btnNext"
+            app:layout_constraintStart_toEndOf="@id/btnPrevious"
+            app:layout_constraintTop_toTopOf="@id/btnPrevious" />
+
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:layout_width="98dp"
+            android:layout_height="86dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_btn_skip_oval"
+            android:contentDescription="Next Track"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_skip_next"
+            app:layout_constraintBottom_toBottomOf="@id/btnPrevious"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toEndOf="@id/btnPlayPause"
+            app:layout_constraintTop_toTopOf="@id/btnPrevious" />
+
+        <!-- ==================== 6. 底部次级控制分段胶囊 ==================== -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutBottomControls"
+            android:layout_width="wrap_content"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_bottom_bar_container"
+            android:padding="6dp"
+            app:layout_constraintBottom_toTopOf="@id/layoutQueueContainer"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/btnPlayPause"
+            app:layout_constraintVertical_bias="0.0">
+
+            <ImageButton
+                android:id="@+id/btnShuffle"
+                android:layout_width="84dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_bottom_segment_left"
+                android:contentDescription="Shuffle"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_shuffle"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageButton
+                android:id="@+id/btnRepeat"
+                android:layout_width="84dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="5dp"
+                android:background="@drawable/bg_bottom_segment_center"
+                android:contentDescription="Repeat"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_repeat"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/btnShuffle"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageButton
+                android:id="@+id/btnFavorite"
+                android:layout_width="84dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="5dp"
+                android:background="@drawable/bg_bottom_segment_right"
+                android:contentDescription="Favorite"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_heart_outline"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/btnRepeat"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- ==================== 7. 可展开播放队列列表（默认隐藏，点击右上角队列按钮展开） ==================== -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutQueueContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_queue_panel"
+            android:padding="14dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toBottomOf="@id/layoutBottomControls"
+            tools:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvQueueHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Up Next Queue"
+                android:textColor="@color/text_primary_forest"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvQueue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:nestedScrollingEnabled="false"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvQueueHeader"
+                tools:itemCount="4"
+                tools:listitem="@layout/item_queue_track" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

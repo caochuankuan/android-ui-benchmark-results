@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/page_scroll" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@color/page"
+    android:fillViewport="true" android:scrollbars="none"
+    tools:context=".MainActivity" tools:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/brand" android:layout_width="wrap_content" android:layout_height="37dp"
+            android:layout_marginStart="12dp" android:layout_marginTop="3dp"
+            android:background="@drawable/bg_brand" android:drawableStart="@drawable/ic_brand"
+            android:drawablePadding="6dp" android:paddingStart="15dp" android:paddingEnd="14dp"
+            android:gravity="center_vertical" android:includeFontPadding="false"
+            android:fontFamily="sans-serif" android:textStyle="bold"
+            android:text="@string/app_name" android:textColor="@color/ink" android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/settings_button" android:layout_width="33dp" android:layout_height="33dp"
+            android:layout_marginEnd="12dp" android:background="@drawable/bg_brand"
+            android:contentDescription="@string/settings" android:scaleType="center"
+            android:src="@drawable/ic_settings"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/brand" app:layout_constraintBottom_toBottomOf="@id/brand" />
+
+        <ImageButton
+            android:id="@+id/cloud_button" android:layout_width="33dp" android:layout_height="33dp"
+            android:layout_marginEnd="7dp" android:background="@drawable/bg_brand"
+            android:contentDescription="@string/cloud" android:scaleType="center"
+            android:src="@drawable/ic_cloud"
+            app:layout_constraintEnd_toStartOf="@id/settings_button"
+            app:layout_constraintTop_toTopOf="@id/brand" app:layout_constraintBottom_toBottomOf="@id/brand" />
+
+        <TextView
+            android:id="@+id/greeting" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="15dp" android:layout_marginTop="12dp"
+            android:fontFamily="sans-serif" android:includeFontPadding="false" android:minHeight="24dp"
+            android:gravity="center_vertical" android:text="@string/greeting"
+            android:textColor="@color/ink" android:textSize="20sp" android:textStyle="bold"
+            app:layout_constrainedWidth="true" app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintHorizontal_bias="0" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/pizza" app:layout_constraintTop_toBottomOf="@id/brand" />
+
+        <TextView
+            android:id="@id/pizza" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="5dp" android:layout_marginEnd="12dp"
+            android:includeFontPadding="false" android:importantForAccessibility="no"
+            android:text="@string/pizza" android:textSize="19sp"
+            app:layout_constraintStart_toEndOf="@id/greeting" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBaseline_toBaselineOf="@id/greeting" />
+
+        <ImageButton
+            android:id="@+id/next_button" android:layout_width="49dp" android:layout_height="32dp"
+            android:layout_marginTop="19dp" android:layout_marginEnd="11dp"
+            android:background="@drawable/bg_soft" android:src="@drawable/ic_arrow"
+            android:contentDescription="@string/next_picks" android:scaleType="center"
+            app:layout_constraintTop_toBottomOf="@id/greeting" app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/quick_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="15dp" android:layout_marginEnd="8dp"
+            android:includeFontPadding="false" android:fontFamily="sans-serif-medium"
+            android:text="@string/quick_picks" android:textColor="@color/ink" android:textSize="19sp"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@id/next_button"
+            app:layout_constraintTop_toTopOf="@id/next_button" app:layout_constraintBottom_toBottomOf="@id/next_button" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/quick_list" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="9dp" android:clipToPadding="false"
+            android:paddingStart="12dp" android:paddingEnd="3dp" android:orientation="horizontal"
+            android:overScrollMode="never" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/next_button"
+            tools:itemCount="4" tools:listitem="@layout/item_quick_pick" />
+
+        <TextView
+            android:id="@+id/mix_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="22dp" android:layout_marginTop="32dp" android:layout_marginEnd="12dp"
+            android:fontFamily="sans-serif-black" android:includeFontPadding="false"
+            android:lineSpacingExtra="-5dp" android:textScaleX="1.22"
+            android:text="@string/your_mix" android:textColor="@color/ink" android:textSize="32sp"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/shuffle_button"
+            app:layout_constraintTop_toBottomOf="@id/quick_list" />
+
+        <ImageButton
+            android:id="@id/shuffle_button" android:layout_width="74dp" android:layout_height="74dp"
+            android:layout_marginEnd="21dp" android:background="@drawable/bg_shuffle"
+            android:elevation="5dp" android:contentDescription="@string/shuffle"
+            android:scaleType="center" android:src="@drawable/ic_shuffle"
+            app:layout_constraintTop_toTopOf="@id/mix_title" app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/mix_caption" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="27dp" android:layout_marginTop="7dp" android:layout_marginEnd="8dp"
+            android:includeFontPadding="false" android:text="@string/mix_caption"
+            android:textColor="@color/secondary" android:textSize="13sp"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@id/shuffle_button"
+            app:layout_constraintTop_toBottomOf="@id/mix_title" />
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/mix_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            app:barrierDirection="bottom" app:constraint_referenced_ids="mix_caption,shuffle_button" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/daily_panel" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
+            android:layout_marginTop="38dp" android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_daily"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/mix_bottom" app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintVertical_bias="0">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/daily_header" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:minHeight="62dp" android:background="@drawable/bg_daily_header"
+                app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/daily_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginStart="17dp" android:layout_marginTop="10dp" android:layout_marginEnd="8dp"
+                    android:fontFamily="sans-serif-black" android:includeFontPadding="false"
+                    android:textScaleX="1.12" android:text="@string/daily_mix"
+                    android:textColor="@color/cream" android:textSize="19sp"
+                    app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/cover_back"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/daily_caption" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:layout_marginEnd="8dp" android:layout_marginBottom="9dp"
+                    android:includeFontPadding="false" android:text="@string/based_on_history"
+                    android:textColor="@color/cream_muted" android:textSize="13sp"
+                    app:layout_constraintStart_toStartOf="@id/daily_title"
+                    app:layout_constraintEnd_toStartOf="@id/cover_back"
+                    app:layout_constraintTop_toBottomOf="@id/daily_title"
+                    app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintVertical_bias="0" />
+
+                <ImageView
+                    android:id="@id/cover_back" android:layout_width="27dp" android:layout_height="27dp"
+                    android:layout_marginEnd="20dp" android:rotation="-12" android:padding="1dp"
+                    android:background="@drawable/bg_disc" android:clipToOutline="true"
+                    android:importantForAccessibility="no" android:scaleType="centerCrop" android:src="@drawable/art_fallback"
+                    app:layout_constraintEnd_toStartOf="@+id/cover_front"
+                    app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+
+                <ImageView
+                    android:id="@+id/cover_middle" android:layout_width="31dp" android:layout_height="31dp"
+                    android:layout_marginEnd="29dp" android:translationY="-3dp" android:padding="1dp"
+                    android:background="@drawable/bg_disc" android:clipToOutline="true"
+                    android:importantForAccessibility="no" android:scaleType="centerCrop" android:src="@drawable/art_fallback"
+                    app:layout_constraintEnd_toEndOf="@id/cover_front"
+                    app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+
+                <ImageView
+                    android:id="@id/cover_front" android:layout_width="38dp" android:layout_height="38dp"
+                    android:layout_marginEnd="12dp" android:padding="1dp"
+                    android:background="@drawable/bg_disc" android:clipToOutline="true"
+                    android:importantForAccessibility="no" android:scaleType="centerCrop" android:src="@drawable/art_fallback"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/daily_list" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:paddingStart="7dp" android:paddingEnd="7dp" android:paddingTop="7dp" android:paddingBottom="2dp"
+                android:nestedScrollingEnabled="false" android:orientation="vertical"
+                android:overScrollMode="never" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/daily_header" app:layout_constraintBottom_toBottomOf="parent"
+                tools:itemCount="3" tools:listitem="@layout/item_daily_track" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

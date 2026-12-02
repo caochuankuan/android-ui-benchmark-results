@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#FBF9EF</color>
+    <color name="text_primary">#201F19</color>
+    <color name="text_secondary">#6D6B63</color>
+
+    <color name="brand_background">#FFF0B7</color>
+    <color name="brand_foreground">#75600F</color>
+    <color name="soft_button">#EBE8DF</color>
+
+    <color name="shuffle_background">#BCE5C0</color>
+    <color name="shuffle_foreground">#15482E</color>
+
+    <color name="mix_gradient_start">#796609</color>
+    <color name="mix_gradient_end">#386047</color>
+    <color name="mix_header_text">#FFFEF5</color>
+    <color name="mix_header_secondary">#E8E3CC</color>
+
+    <color name="mix_body">#F1EFE6</color>
+    <color name="track_background">#F8F5EC</color>
+    <color name="track_selected">#E4EEDB</color>
+    <color name="divider">#E8E4DA</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

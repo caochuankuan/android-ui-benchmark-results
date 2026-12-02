@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <!-- 顶部标题 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="48dp"
+            android:paddingBottom="12dp"
+            android:text="我的资产"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- 总资产核心卡片 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:background="@drawable/bg_asset_card"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvTotalAssetLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/total_asset"
+                android:textColor="#B8C4FF"
+                android:textSize="13sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/ivEye"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="切换资产可见性"
+                android:padding="2dp"
+                android:src="@drawable/ic_eye_open"
+                app:layout_constraintBottom_toBottomOf="@id/tvTotalAssetLabel"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvTotalAssetLabel"
+                app:tint="#B8C4FF" />
+
+            <TextView
+                android:id="@+id/tvTotalAsset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:includeFontPadding="false"
+                android:textColor="@color/white"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTotalAssetLabel"
+                tools:text="¥ 286,540.28" />
+
+            <TextView
+                android:id="@+id/tvYesterdayLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/yesterday_profit"
+                android:textColor="#B8C4FF"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTotalAsset" />
+
+            <TextView
+                android:id="@+id/tvYesterdayProfit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvYesterdayLabel"
+                tools:text="+128.66" />
+
+            <TextView
+                android:id="@+id/tvTotalRateLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/total_profit_rate"
+                android:textColor="#B8C4FF"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="@id/tvYesterdayLabel"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvYesterdayLabel" />
+
+            <TextView
+                android:id="@+id/tvTotalProfitRate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTotalRateLabel"
+                tools:text="+5.32%" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 快捷功能入口栏 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/quickTransferIn"
+                style="@style/QuickActionStyle">
+
+                <ImageView
+                    style="@style/QuickActionIcon"
+                    android:contentDescription="@string/quick_transfer_in"
+                    android:src="@drawable/ic_transfer_in" />
+
+                <TextView
+                    style="@style/QuickActionText"
+                    android:text="@string/quick_transfer_in" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/quickTransferOut"
+                style="@style/QuickActionStyle">
+
+                <ImageView
+                    style="@style/QuickActionIcon"
+                    android:contentDescription="@string/quick_transfer_out"
+                    android:src="@drawable/ic_transfer_out" />
+
+                <TextView
+                    style="@style/QuickActionText"
+                    android:text="@string/quick_transfer_out" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/quickPlan"
+                style="@style/QuickActionStyle">
+
+                <ImageView
+                    style="@style/QuickActionIcon"
+                    android:contentDescription="@string/quick_plan"
+                    android:src="@drawable/ic_plan" />
+
+                <TextView
+                    style="@style/QuickActionText"
+                    android:text="@string/quick_plan" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/quickBill"
+                style="@style/QuickActionStyle">
+
+                <ImageView
+                    style="@style/QuickActionIcon"
+                    android:contentDescription="@string/quick_bill"
+                    android:src="@drawable/ic_bill" />
+
+                <TextView
+                    style="@style/QuickActionText"
+                    android:text="@string/quick_bill" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- 收益走势图卡片 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvTrendTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/trend_title"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvPeriodWeek"
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_period_tab"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="@string/period_week"
+                android:textSize="12sp"
+                app:layout_constraintEnd_toStartOf="@id/tvPeriodMonth"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvPeriodMonth"
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_period_tab"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="@string/period_month"
+                android:textSize="12sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.example.assetdashboard.view.LineChartView
+                android:id="@+id/lineChartView"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tvTrendTitle" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 资产分布环形图卡片 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvDistributionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/distribution_title"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.example.assetdashboard.view.DonutChartView
+                android:id="@+id/donutChartView"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_marginTop="12dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvDistributionTitle" />
+
+            <LinearLayout
+                android:id="@+id/legendContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="@id/donutChartView"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/donutChartView"
+                app:layout_constraintTop_toTopOf="@id/donutChartView">
+
+                <LinearLayout style="@style/LegendRowStyle">
+
+                    <View
+                        android:id="@+id/dotCash"
+                        style="@style/LegendDotStyle"
+                        android:background="@color/chart_cash" />
+
+                    <TextView
+                        style="@style/LegendLabelStyle"
+                        android:text="@string/cash" />
+
+                    <TextView
+                        android:id="@+id/tvCashRatio"
+                        style="@style/LegendValueStyle"
+                        tools:text="20.0%" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/LegendRowStyle">
+
+                    <View
+                        android:id="@+id/dotFixed"
+                        style="@style/LegendDotStyle"
+                        android:background="@color/chart_fixed" />
+
+                    <TextView
+                        style="@style/LegendLabelStyle"
+                        android:text="@string/fixed_income" />
+
+                    <TextView
+                        android:id="@+id/tvFixedRatio"
+                        style="@style/LegendValueStyle"
+                        tools:text="45.0%" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/LegendRowStyle">
+
+                    <View
+                        android:id="@+id/dotEquity"
+                        style="@style/LegendDotStyle"
+                        android:background="@color/chart_equity" />
+
+                    <TextView
+                        style="@style/LegendLabelStyle"
+                        android:text="@string/equity" />
+
+                    <TextView
+                        android:id="@+id/tvEquityRatio"
+                        style="@style/LegendValueStyle"
+                        tools:text="35.0%" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 持仓列表标题 + 排序 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:id="@+id/tvHoldingsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/holdings_title"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvSortProfit"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_sort_tab"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="@string/sort_by_profit"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tvSortAmount"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvSortAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_sort_tab"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="@string/sort_by_amount"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 持仓列表（NestedScrollView 内禁止嵌套滚动） -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvHoldings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:nestedScrollingEnabled="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_holding" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

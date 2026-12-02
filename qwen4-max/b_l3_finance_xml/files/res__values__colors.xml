@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#0C111D</color>
+    <color name="bg_card">#151C2C</color>
+    <color name="bg_card_elevated">#1B2336</color>
+    <color name="stroke_card">#232D45</color>
+
+    <color name="text_primary">#F4F7FC</color>
+    <color name="text_label">#C3CBDC</color>
+    <color name="text_secondary">#98A2B8</color>
+    <color name="text_tertiary">#5C6780</color>
+
+    <color name="gold">#EAC57E</color>
+    <color name="gold_deep">#C89B4B</color>
+    <color name="gold_on">#1A1408</color>
+    <color name="teal">#4FD1C5</color>
+    <color name="blue">#6C8CFF</color>
+    <color name="purple">#B48CFF</color>
+
+    <color name="gain">#F6465D</color>
+    <color name="loss">#2EBD85</color>
+    <color name="gain_bg">#26F6465D</color>
+    <color name="loss_bg">#262EBD85</color>
+
+    <color name="teal_bg">#264FD1C5</color>
+    <color name="blue_bg">#266C8CFF</color>
+    <color name="gold_bg">#26EAC57E</color>
+    <color name="purple_bg">#26B48CFF</color>
+
+    <color name="grid_line">#223049</color>
+    <color name="donut_track">#1E2740</color>
+    <color name="bubble_bg">#2A3550</color>
+</resources>

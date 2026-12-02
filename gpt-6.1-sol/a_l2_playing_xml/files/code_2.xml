@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="player_background">#83C9B7</color>
+    <color name="player_background_top">#8BCDBD</color>
+    <color name="player_background_bottom">#79C1AE</color>
+    <color name="player_dark">#14594D</color>
+    <color name="player_text">#155C50</color>
+    <color name="player_muted">#286E62</color>
+    <color name="player_control_surface">#DCECE6</color>
+    <color name="player_control_surface_alt">#D4E6E0</color>
+    <color name="player_primary">#11745F</color>
+    <color name="player_progress_track">#438E7D</color>
+    <color name="player_light_blue">#A9C9E5</color>
+    <color name="player_white">#F4FBF8</color>
+    <color name="player_black">#173B35</color>
+    <color name="player_album_top">#193D35</color>
+    <color name="player_album_bottom">#638E7F</color>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面与卡片基础色 -->
+    <color name="bg_page">#F4F6F9</color>
+    <color name="bg_card_surface">#FFFFFF</color>
+    <color name="stroke_card_subtle">#E8EDF5</color>
+    <color name="divider_line">#EEF2F6</color>
+
+    <!-- 顶部总资产深色卡片渐变与内嵌色 -->
+    <color name="hero_start">#0F172A</color>
+    <color name="hero_center">#172554</color>
+    <color name="hero_end">#1E293B</color>
+    <color name="hero_glass_fill">#1FFFFFFF</color>
+    <color name="hero_glass_stroke">#29FFFFFF</color>
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#94A3B8</color>
+    <color name="hero_gold_accent">#FBBF24</color>
+
+    <!-- 文本层级色 -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+
+    <!-- 品牌与交互主色 -->
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_primary_soft">#EFF6FF</color>
+    <color name="tab_track_bg">#F1F5F9</color>
+
+    <!-- 金融涨跌语义色（红涨绿跌） -->
+    <color name="profit_positive">#EF4444</color>
+    <color name="profit_positive_hero">#FF6B6B</color>
+    <color name="profit_positive_bg">#FEF2F2</color>
+    <color name="profit_negative">#10B981</color>
+    <color name="profit_negative_hero">#34D399</color>
+    <color name="profit_negative_bg">#ECFDF5</color>
+
+    <!-- 图表与资产分布专属色 -->
+    <color name="chart_line_blue">#2563EB</color>
+    <color name="chart_fill_start">#402563EB</color>
+    <color name="chart_fill_end">#002563EB</color>
+    <color name="chart_grid_line">#E2E8F0</color>
+    <color name="asset_cash">#3B82F6</color>
+    <color name="asset_fixed_income">#F59E0B</color>
+    <color name="asset_equity">#8B5CF6</color>
+
+    <!-- 风险等级标签语义色 -->
+    <color name="risk_low_text">#0284C7</color>
+    <color name="risk_low_bg">#E0F2FE</color>
+    <color name="risk_med_low_text">#0D9488</color>
+    <color name="risk_med_low_bg">#CCFBF1</color>
+    <color name="risk_med_text">#D97706</color>
+    <color name="risk_med_bg">#FEF3C7</color>
+    <color name="risk_med_high_text">#EA580C</color>
+    <color name="risk_med_high_bg">#FFEDD5</color>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="254dp"
+    android:viewportWidth="240"
+    android:viewportHeight="254">
+
+    <!-- 水面 -->
+    <path android:fillColor="@color/album_water" android:pathData="M0,190 L240,190 L240,254 L0,254 Z" />
+    <!-- 倒影 -->
+    <path android:fillColor="@color/album_figure" android:alpha="0.2" android:pathData="M110,192 L124,192 L130,235 L104,235 Z" />
+    <path android:fillColor="@color/album_smoke_dark" android:alpha="0.35" android:pathData="M116,192 L126,192 L132,245 L110,245 Z" />
+    <!-- 水波纹 -->
+    <path android:strokeColor="@color/album_ripple" android:strokeWidth="1" android:alpha="0.5" android:pathData="M0,200 L240,200 M0,215 L240,215 M20,228 L220,228" />
+
+    <!-- 左侧烟雾 -->
+    <path android:fillColor="@color/album_smoke_light" android:pathData="M0,35 C22,32 34,52 28,76 C22,98 0,92 0,92 Z" />
+    <path android:fillColor="@color/album_smoke_dark" android:pathData="M14,52 A11,9 0 1,0 14,70 A11,9 0 1,0 14,52" />
+    <path android:fillColor="@color/album_smoke_mid" android:pathData="M0,70 C12,68 18,80 12,90 C6,98 0,95 0,95 Z" />
+
+    <!-- 右侧烟雾 -->
+    <path android:fillColor="@color/album_smoke_dark" android:pathData="M155,0 C168,22 198,8 212,28 C226,48 240,38 240,62 L240,0 Z" />
+    <path android:fillColor="@color/album_smoke_mid" android:pathData="M178,8 A20,15 0 1,0 178,38 A20,15 0 1,0 178,8" />
+    <path android:fillColor="@color/album_smoke_dark" android:pathData="M208,22 A15,13 0 1,0 208,48 A15,13 0 1,0 208,22" />
+    <!-- 垂坠墨滴 -->
+    <path android:fillColor="@color/album_smoke_dark" android:pathData="M224,42 C222,68 229,88 225,112 C223,124 232,124 234,112 C238,88 231,68 233,42 Z" />
+    <path android:fillColor="@color/album_smoke_mid" android:pathData="M196,35 C195,55 199,70 196,88 C194,98 201,98 203,88 C206,70 202,55 203,35 Z" />
+
+    <!-- 漂浮黑色几何体 -->
+    <path android:fillColor="@color/album_floating" android:pathData="M44,104 L66,99 L61,114 L73,122 L51,129 L47,117 Z" />
+
+    <!-- 灰色石像 -->
+    <path android:fillColor="@color/album_statue" android:pathData="M120,64 A4.5,5.5 0 1,0 120,75 A4.5,5.5 0 1,0 120,64 M116.5,75 L125.5,75 L126.5,192 L115.5,192 Z" />
+    <path android:fillColor="@color/album_statue_shade" android:pathData="M118,75 L122,75 L122,192 L118,192 Z" />
+
+    <!-- 粉色人物 -->
+    <path android:fillColor="@color/album_figure" android:pathData="M111,72 A6,6 0 1,0 111,84 A6,6 0 1,0 111,72 M105,86 C103,101 105,121 109,136 C111,146 113,156 112,168 L120,168 C121,151 120,136 122,121 C124,106 122,92 117,86 Z" />
+    <path android:fillColor="@color/album_figure_shade" android:pathData="M117,91 C126,89 131,96 128,105 C125,111 119,108 117,104 Z" />
+    <path android:fillColor="@color/album_figure" android:pathData="M112,168 L109,192 L113.5,192 L116.5,170 Z M116.5,170 L120,192 L124.5,192 L120.5,168 Z" />
+</vector>

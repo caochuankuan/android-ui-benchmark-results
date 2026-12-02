@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="220dp"
+    android:padding="16dp"
+    android:background="@drawable/bg_card">
+
+    <TextView
+        android:id="@+id/tvCurtainIcon"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:gravity="center"
+        android:text="▥"
+        android:textColor="@color/color_orange"
+        android:textSize="22sp"
+        android:background="@drawable/bg_icon_orange"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvCurtainTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="电动窗帘"
+        android:textColor="@color/color_text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/tvCurtainIcon"
+        app:layout_constraintTop_toTopOf="@id/tvCurtainIcon" />
+
+    <TextView
+        android:id="@+id/tvCurtainSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:text="南侧落地窗"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="11sp"
+        app:layout_constraintStart_toEndOf="@id/tvCurtainIcon"
+        app:layout_constraintTop_toBottomOf="@id/tvCurtainTitle" />
+
+    <TextView
+        android:id="@+id/tvCurtainState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="当前状态：已打开"
+        android:textColor="@color/color_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvCurtainIcon" />
+
+    <LinearLayout
+        android:id="@+id/curtainActions"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginTop="18dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/tvCurtainState">
+
+        <TextView
+            android:id="@+id/btnCurtainOpen"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_small_button"
+            android:gravity="center"
+            android:text="打开"
+            android:textColor="@color/color_text_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btnCurtainPause"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_small_button"
+            android:gravity="center"
+            android:text="暂停"
+            android:textColor="@color/color_text_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btnCurtainClose"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_small_button"
+            android:gravity="center"
+            android:text="关闭"
+            android:textColor="@color/color_text_primary"
+            android:textSize="12sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

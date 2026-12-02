@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background">#FAF7FA</color>
+    <color name="color_toolbar">#F0E7F0</color>
+    <color name="color_panel">#F7F0F8</color>
+    <color name="color_card">#F8F1F8</color>
+    <color name="color_purple">#824689</color>
+    <color name="color_purple_dark">#763B7E</color>
+    <color name="color_purple_light">#EABCEB</color>
+    <color name="color_purple_very_light">#F2D4F2</color>
+    <color name="color_track">#E6E0E6</color>
+    <color name="color_text">#252127</color>
+    <color name="color_text_secondary">#484248</color>
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_border">#DED8DE</color>
+    <color name="color_gray">#777177</color>
+</resources>

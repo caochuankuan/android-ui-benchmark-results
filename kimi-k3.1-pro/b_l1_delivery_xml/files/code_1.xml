@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="page_background">#F5F7F4</color>
+
+    <color name="primary">#173F35</color>
+    <color name="primary_variant">#245B4A</color>
+    <color name="accent">#F27A4B</color>
+    <color name="accent_pressed">#D96136</color>
+
+    <color name="text_primary">#17241F</color>
+    <color name="text_secondary">#748079</color>
+    <color name="text_tertiary">#9AA49E</color>
+
+    <color name="card_stroke">#E9EEE9</color>
+    <color name="divider">#EBEFEB</color>
+    <color name="map_pill">#EFFFFFFF</color>
+
+    <color name="status_soft">#E5F2EA</color>
+    <color name="countdown_soft">#FFF0E7</color>
+    <color name="rating_soft">#FFF3E8</color>
+    <color name="rating_text">#C96335</color>
+
+    <color name="step_pending">#E7ECE8</color>
+    <color name="avatar_bg">#DDEEE4</color>
+    <color name="contact_bg">#F3F6F3</color>
+    <color name="contact_pressed">#E5ECE7</color>
+    <color name="contact_stroke">#DCE5DE</color>
+    <color name="store_bg">#FFF0E8</color>
+
+    <color name="dish_rice_bg">#F3E9D8</color>
+    <color name="dish_egg_bg">#FFF1D5</color>
+    <color name="dish_tea_bg">#E2F0E5</color>
+    <color name="dish_fries_bg">#F8E7D3</color>
+
+    <color name="map_background_start">#EAF2EC</color>
+    <color name="map_background_end">#DDE9E2</color>
+    <color name="map_block">#DCE7DE</color>
+    <color name="map_block_alt">#E4EDE5</color>
+    <color name="map_park">#D4E6D5</color>
+    <color name="map_road_border">#D6E0D8</color>
+    <color name="map_road">#FBFCFA</color>
+    <color name="map_lane">#E9EEEA</color>
+
+    <color name="route_completed">#2F7D60</color>
+    <color name="route_pending">#8BA99A</color>
+</resources>

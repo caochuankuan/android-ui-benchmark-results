@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#FAF8EF</color>
+    <color name="device_frame">#252426</color>
+
+    <color name="text_primary">#191A15</color>
+    <color name="text_secondary">#64635B</color>
+
+    <color name="brand_background">#FFF0B7</color>
+    <color name="brand_icon">#82701D</color>
+    <color name="toolbar_button_background">#FFF1BC</color>
+
+    <color name="arrow_button_background">#EAE7DE</color>
+    <color name="arrow_icon">#69695B</color>
+
+    <color name="shuffle_background">#BDE5C2</color>
+    <color name="shuffle_icon">#163D24</color>
+
+    <color name="daily_gradient_start">#75640A</color>
+    <color name="daily_gradient_center">#596426</color>
+    <color name="daily_gradient_end">#365F46</color>
+    <color name="daily_subtitle">#F1EED4</color>
+
+    <color name="song_background">#F6F3EA</color>
+    <color name="more_background">#ECE9E0</color>
+
+    <color name="cover_placeholder">#E4DFCF</color>
+    <color name="art_outline">#FFFFFF</color>
+    <color name="art_red">#D84335</color>
+    <color name="art_dark">#242923</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

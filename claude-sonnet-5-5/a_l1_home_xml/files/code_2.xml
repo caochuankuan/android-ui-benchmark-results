@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelMusic</string>
+    <string name="settings">Settings</string>
+    <string name="offline_mode">Offline mode</string>
+    <string name="greeting">Glad to see you, Yo! ANSHU. 🍕</string>
+    <string name="quick_picks">Quick Picks</string>
+    <string name="your_mix">Your\nMix</string>
+    <string name="your_mix_sub">Today\'s Mix for you</string>
+    <string name="daily_mix">DAILY MIX</string>
+    <string name="daily_mix_sub">Based on History</string>
+    <string name="more_options">More options</string>
+    <string name="open_more">Open more</string>
+</resources>

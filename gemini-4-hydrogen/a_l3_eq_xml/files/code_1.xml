@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#FBF7FC</color>
+    <color name="bg_card">#F4EEF7</color>
+    <color name="bg_top_icon">#F2ECF6</color>
+    <color name="bg_pill_lavender">#E6DCEA</color>
+    <color name="bg_badge_pink">#F5D6FA</color>
+
+    <color name="purple_primary">#773F88</color>
+    <color name="track_inactive">#E2DCE6</color>
+    <color name="dot_inactive">#DFD8E3</color>
+
+    <color name="text_primary">#1A151E</color>
+    <color name="text_secondary">#3A3340</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="switch_off_stroke">#79747E</color>
+    <color name="knob_off_thumb">#49444D</color>
+</resources>

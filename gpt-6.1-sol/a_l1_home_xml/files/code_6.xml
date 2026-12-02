@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelMusic</string>
+    <string name="greeting">Glad to see you, Yo! ANSHU.</string>
+    <string name="greeting_emoji">🍕</string>
+    <string name="quick_picks">Quick Picks</string>
+    <string name="your_mix">Your\nMix</string>
+    <string name="your_mix_subtitle">Today\'s Mix for you</string>
+    <string name="daily_mix">DAILY MIX</string>
+    <string name="based_on_history">Based on History</string>
+    <string name="open_library">打开音乐库</string>
+    <string name="open_settings">打开设置</string>
+    <string name="show_more_picks">查看更多推荐</string>
+    <string name="shuffle_mix">随机播放今日推荐</string>
+    <string name="song_options">歌曲选项</string>
+</resources>

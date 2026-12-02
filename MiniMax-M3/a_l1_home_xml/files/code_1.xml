@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_white">#FFFFFFFF</color>
+    <color name="app_black">#FF080808</color>
+    <color name="text_primary">#FF0B0B0B</color>
+    <color name="text_secondary">#FF7D7D7D</color>
+    <color name="text_tertiary">#FF989898</color>
+    <color name="icon_gold">#FF9D8430</color>
+
+    <color name="logo_pill">#FFF4F5C8</color>
+    <color name="header_action">#FFF7F7DE</color>
+    <color name="arrow_button">#FFEFEFEF</color>
+    <color name="shuffle_button">#FFB7F3CC</color>
+    <color name="shuffle_icon">#FF17452D</color>
+
+    <color name="daily_mix_start">#FF3E5421</color>
+    <color name="daily_mix_center">#FF4D6634</color>
+    <color name="daily_mix_end">#FF5C744A</color>
+    <color name="daily_mix_title">#FFF8F8F2</color>
+    <color name="daily_mix_subtitle">#FFE2E5D9</color>
+
+    <color name="more_button">#FFF4F4F4</color>
+    <color name="album_border">#FFE7E7E7</color>
+</resources>

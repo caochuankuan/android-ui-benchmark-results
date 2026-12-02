@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 头盔主体 -->
+    <path
+        android:fillColor="#FF5A26"
+        android:pathData="M12,22c0,-6.63 5.37,-12 12,-12s12,5.37 12,12v3H12v-3z" />
+    <!-- 护目镜与帽檐 -->
+    <path
+        android:fillColor="#1A1F29"
+        android:pathData="M14,21h20v4H14z" />
+    <!-- 脸部 -->
+    <path
+        android:fillColor="#FFD4B8"
+        android:pathData="M15,25h18c0,5.52 -4.03,10 -9,10s-9,-4.48 -9,-10z" />
+    <!-- 微笑眼睛与嘴 -->
+    <path
+        android:fillColor="#1A1F29"
+        android:pathData="M20,28.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#1A1F29"
+        android:pathData="M28,28.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#E04514"
+        android:pathData="M21.5,31.5c1.5,1.3 3.5,1.3 5,0"
+        android:strokeColor="#E04514"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+    <!-- 领口工服 -->
+    <path
+        android:fillColor="#FF5A26"
+        android:pathData="M12,42c0,-4.42 5.37,-7 12,-7s12,2.58 12,7H12z" />
+</vector>

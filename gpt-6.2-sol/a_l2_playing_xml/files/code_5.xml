@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="frame">#162B26</color>
+    <color name="surface_top">#83BFAE</color>
+    <color name="surface_center">#9DC6B9</color>
+    <color name="surface_bottom">#85BFAE</color>
+    <color name="ink">#064E41</color>
+    <color name="ink_secondary">#2D645A</color>
+    <color name="ink_segment">#142E2A</color>
+    <color name="ink_play">#102B37</color>
+    <color name="mint_key">#C2E5DA</color>
+    <color name="blue_key">#A5C9DF</color>
+    <color name="green_key">#106651</color>
+    <color name="on_green">#F1FFF9</color>
+    <color name="track">#629F90</color>
+    <color name="chip">#82B5A7</color>
+    <color name="group">#DAEEE8</color>
+    <color name="segment">#C6DCD6</color>
+    <color name="cover_light">#537B71</color>
+    <color name="cover_dark">#193C35</color>
+    <color name="ripple_dark">#24064E41</color>
+    <color name="ripple_light">#33F1FFF9</color>
+</resources>

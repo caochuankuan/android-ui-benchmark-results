@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+    <!-- 背景渐变底色 -->
+    <path
+        android:fillColor="#4E7367"
+        android:pathData="M0,0h320v320h-320z" />
+    <!-- 地面倒影区域 -->
+    <path
+        android:fillColor="#2D4840"
+        android:pathData="M0,210h320v110h-320z" />
+    <!-- 左侧小屋轮廓 -->
+    <path
+        android:fillColor="#6C9285"
+        android:pathData="M18,145 L62,145 L72,162 L72,210 L18,210 Z" />
+    <!-- 右侧大树树冠 -->
+    <path
+        android:fillColor="#3A5C51"
+        android:pathData="M210,30 C245,10 300,25 315,75 C325,110 295,140 265,135 C255,170 250,210 250,210 L232,210 C232,175 235,130 220,110 C185,100 175,55 210,30 Z" />
+    <!-- 中心人物剪影（右侧深绿） -->
+    <path
+        android:fillColor="#315247"
+        android:pathData="M158,85 C166,85 172,92 172,102 L175,165 L170,225 L154,225 L150,150 Z" />
+    <!-- 中心人物剪影（左侧粉红裙） -->
+    <path
+        android:fillColor="#E982A5"
+        android:pathData="M148,96 C154,96 158,102 156,110 L153,132 L162,172 L132,172 L140,136 L138,108 C138,100 142,96 148,96 Z" />
+    <!-- 粉色人物双腿 -->
+    <path
+        android:fillColor="#DF6D93"
+        android:pathData="M142,172 L150,172 L152,228 L143,228 Z" />
+</vector>

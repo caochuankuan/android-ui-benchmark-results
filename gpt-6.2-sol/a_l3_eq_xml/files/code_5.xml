@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eq_background">#FCF8FC</color>
+    <color name="eq_toolbar">#EDE4EE</color>
+    <color name="eq_surface">#F4EEF6</color>
+    <color name="eq_button">#FFFDFF</color>
+    <color name="eq_toolbar_button">#FAF4FA</color>
+    <color name="eq_accent">#75447F</color>
+    <color name="eq_badge">#E9D9ED</color>
+    <color name="eq_gain_badge">#F6D6F8</color>
+    <color name="eq_track">#E6DCE5</color>
+    <color name="eq_text">#211923</color>
+    <color name="eq_secondary">#463F48</color>
+    <color name="eq_outline">#817582</color>
+    <color name="eq_white">#FFFFFF</color>
+</resources>

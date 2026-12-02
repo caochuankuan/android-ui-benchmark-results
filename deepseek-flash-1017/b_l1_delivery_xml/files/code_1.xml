@@ -1,0 +1,34 @@
+文件：res/values/colors.xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F7F5F2</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="brand_orange">#FF6B35</color>
+    <color name="brand_orange_dark">#E95520</color>
+    <color name="brand_orange_light">#FFF0E8</color>
+    <color name="brand_orange_border">#FFC6B4</color>
+    <color name="brand_yellow">#FFC34D</color>
+
+    <color name="ink">#1F2937</color>
+    <color name="ink_secondary">#6B7280</color>
+    <color name="ink_tertiary">#9CA3AF</color>
+
+    <color name="line">#ECE8E3</color>
+    <color name="soft_gray">#F3F4F6</color>
+
+    <color name="success_green">#10B981</color>
+    <color name="success_bg">#E9F9F2</color>
+    <color name="danger_red">#E5484D</color>
+
+    <color name="bg_map_top">#FFF2E8</color>
+    <color name="bg_map_mid">#F7F0E8</color>
+    <color name="bg_map_bottom">#EAF4EE</color>
+    <color name="map_street">#FFFFFF</color>
+    <color name="map_street_line">#E9E0D8</color>
+    <color name="map_block">#F6E4D8</color>
+    <color name="map_block_alt">#E8F1EB</color>
+    <color name="shadow">#14000000</color>
+</resources>

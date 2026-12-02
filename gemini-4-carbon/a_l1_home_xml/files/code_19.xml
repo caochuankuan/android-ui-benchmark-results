@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="#F7F7F5"
+        android:pathData="M0,0H64V64H0Z" />
+    <!-- 顶部红色标题条纹 -->
+    <path
+        android:fillColor="#D93223"
+        android:pathData="M8,8H14V22H8ZM17,8H23V22H17ZM26,8H32V22H26ZM35,8H41V22H35ZM44,8H50V22H44ZM52,8H56V22H52Z" />
+    <!-- 三人黑白剪影 -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M14,34C18,34 22,38 22,46V64H6V46C6,38 10,34 14,34ZM32,32C37,32 40,37 40,45V64H24V45C24,37 27,32 32,32ZM50,35C54,35 58,39 58,47V64H42V47C42,39 46,35 50,35Z" />
+    <path
+        android:fillColor="#D6A98A"
+        android:pathData="M14,28m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0M32,26m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0M50,29m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#EFEFEF"
+        android:pathData="M27,36H37V52H27Z" />
+</vector>

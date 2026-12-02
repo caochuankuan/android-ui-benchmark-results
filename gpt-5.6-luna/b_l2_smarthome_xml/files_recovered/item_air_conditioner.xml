@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="220dp"
+    android:padding="16dp"
+    android:background="@drawable/bg_card">
+
+    <TextView
+        android:id="@+id/tvAcIcon"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:gravity="center"
+        android:text="❄"
+        android:textColor="@color/color_teal"
+        android:textSize="23sp"
+        android:background="@drawable/bg_icon_teal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAcTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="空调"
+        android:textColor="@color/color_text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/tvAcIcon"
+        app:layout_constraintTop_toTopOf="@id/tvAcIcon" />
+
+    <TextView
+        android:id="@+id/tvAcSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:text="客厅中央空调"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="11sp"
+        app:layout_constraintStart_toEndOf="@id/tvAcIcon"
+        app:layout_constraintTop_toBottomOf="@id/tvAcTitle" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/swAc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvAcIcon" />
+
+    <TextView
+        android:id="@+id/tvAcTemp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:text="24°C"
+        android:textColor="@color/color_text_primary"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAcIcon" />
+
+    <TextView
+        android:id="@+id/btnAcMinus"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_small_button"
+        android:gravity="center"
+        android:text="−"
+        android:textColor="@color/color_text_primary"
+        android:textSize="21sp"
+        app:layout_constraintBottom_toBottomOf="@id/tvAcTemp"
+        app:layout_constraintEnd_toStartOf="@id/btnAcPlus"
+        app:layout_constraintTop_toTopOf="@id/tvAcTemp" />
+
+    <TextView
+        android:id="@+id/btnAcPlus"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_small_button"
+        android:gravity="center"
+        android:text="+"
+        android:textColor="@color/color_text_primary"
+        android:textSize="21sp"
+        app:layout_constraintBottom_toBottomOf="@id/tvAcTemp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvAcTemp" />
+
+    <TextView
+        android:id="@+id/tvAcMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="制冷 · 自动风"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAcTemp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

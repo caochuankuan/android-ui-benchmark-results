@@ -1,0 +1,21 @@
+{
+  "model": "claude-fable-5-2",
+  "task_id": "a_l3_eq_compose",
+  "track": "A",
+  "title": "L3 Equalizer 频段与波浪旋钮",
+  "framework": "compose",
+  "image_file": "modern_l3_equalizer.png",
+  "status": "ok",
+  "elapsed_sec": 233.09,
+  "finish_reason": "stop",
+  "prompt_tokens": 708,
+  "completion_tokens": 26320,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 20816,
+  "total_code_chars": 20188,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

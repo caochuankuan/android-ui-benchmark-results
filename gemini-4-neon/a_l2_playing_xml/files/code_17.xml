@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+
+    <!-- 雾感青绿天空背景 -->
+    <path android:pathData="M0,0h320v320h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:angle="270"
+                android:startColor="#557A6E"
+                android:centerColor="#3E5D53"
+                android:endColor="#21352F"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- 水面反射层 -->
+    <path
+        android:fillColor="#263E36"
+        android:pathData="M0,218 Q160,208 320,218 L320,320 L0,320 Z" />
+
+    <!-- 左侧小屋轮廓 -->
+    <path
+        android:fillColor="#3A5B50"
+        android:pathData="M0,158 L46,144 L80,174 L80,224 L0,224 Z" />
+    <path
+        android:fillColor="#5B8275"
+        android:pathData="M0,158 L46,144 L80,174 L0,174 Z" />
+
+    <!-- 右侧抽象树冠与树干 -->
+    <path
+        android:fillColor="#2F4D43"
+        android:pathData="M276,82 C250,80 232,62 238,40 C244,18 272,8 298,18 C312,24 320,36 320,52 L320,104 C306,104 290,94 276,82 Z" />
+    <path
+        android:fillColor="#486E61"
+        android:pathData="M278,96 L296,96 L302,232 L280,232 Z" />
+
+    <!-- 中心深绿人物剪影 -->
+    <path
+        android:fillColor="#4F7467"
+        android:pathData="M164,96 C172,96 177,102 177,110 C177,117 173,122 173,126 L180,180 L176,248 L158,248 L156,182 L154,126 C154,112 156,96 164,96 Z" />
+
+    <!-- 中心粉色人物剪影（呼应设计图视觉焦点） -->
+    <path
+        android:fillColor="#E37B9E"
+        android:pathData="M148,112 C154,112 159,117 159,123 C159,128 156,132 156,136 L162,164 L168,196 L128,196 L138,164 L141,134 C141,122 142,112 148,112 Z" />
+    <path
+        android:fillColor="#D9688E"
+        android:pathData="M142,196 L156,196 L159,254 L144,254 Z" />
+
+    <!-- 水面柔和粉色倒影 -->
+    <path
+        android:fillAlpha="0.28"
+        android:fillColor="#E37B9E"
+        android:pathData="M142,256 L160,256 L164,302 L138,302 Z" />
+</vector>

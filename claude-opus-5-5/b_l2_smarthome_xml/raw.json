@@ -1,0 +1,14 @@
+{
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": null,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": ""
+      }
+    }
+  ],
+  "usage": {}
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主背景与基础色 -->
+    <color name="bg_player_mint">#86D2B4</color>
+    <color name="bg_player_mint_deep">#72BC9E</color>
+
+    <!-- 表面色与分段按钮底色 -->
+    <color name="surface_top_pill">#CBE9DC</color>
+    <color name="surface_top_segment">#CDE8DC</color>
+    <color name="surface_action_segment">#D5ECE2</color>
+    <color name="surface_bottom_bar_outer">#E8F3EE</color>
+    <color name="surface_bottom_segment">#D6E2DD</color>
+    <color name="surface_bottom_segment_active">#B8D9CC</color>
+    <color name="surface_queue_card">#BCE6D4</color>
+    <color name="surface_queue_item_active">#D5ECE2</color>
+
+    <!-- 文字与图标前景色 -->
+    <color name="text_primary_forest">#0A4A33</color>
+    <color name="text_secondary_forest">#195943</color>
+    <color name="text_badge_lossless">#16533D</color>
+    <color name="icon_dark_forest">#0D4933</color>
+    <color name="icon_bottom_charcoal">#0B1F20</color>
+    <color name="icon_pause_navy">#081D24</color>
+    <color name="icon_white">#FFFFFF</color>
+    <color name="icon_favorite_active">#C94A6A</color>
+
+    <!-- 控制按钮与进度条 -->
+    <color name="btn_skip_emerald">#0B573E</color>
+    <color name="btn_play_pause_periwinkle">#BFD5F2</color>
+    <color name="seekbar_active">#005A40</color>
+    <color name="seekbar_inactive">#63AE93</color>
+
+    <!-- 按压波纹与分割线 -->
+    <color name="ripple_dark_mint">#330A4A33</color>
+    <color name="ripple_light">#40FFFFFF</color>
+    <color name="divider_subtle">#260A4A33</color>
+
+    <!-- 封面阴影与底色 -->
+    <color name="cover_placeholder_bg">#2F4F44</color>
+</resources>

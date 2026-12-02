@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main_gradient"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <ImageButton
+                android:id="@+id/btnCollapse"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_circle_light"
+                android:contentDescription="Collapse"
+                android:padding="11dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_arrow_down"
+                android:tint="@color/deep_green"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvNowPlaying"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="18dp"
+                android:layout_marginEnd="12dp"
+                android:fontFamily="sans-serif"
+                android:text="Now Playing"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/btnCollapse"
+                app:layout_constraintEnd_toStartOf="@id/btnQueue"
+                app:layout_constraintStart_toEndOf="@id/btnCollapse"
+                app:layout_constraintTop_toTopOf="@id/btnCollapse" />
+
+            <ImageButton
+                android:id="@+id/btnQueue"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_circle_light"
+                android:contentDescription="Queue"
+                android:padding="11dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_queue_music"
+                android:tint="@color/deep_green"
+                app:layout_constraintEnd_toStartOf="@id/btnEqualizer"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageButton
+                android:id="@+id/btnEqualizer"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_circle_light"
+                android:contentDescription="Equalizer"
+                android:padding="11dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_equalizer"
+                android:tint="@color/deep_green"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <FrameLayout
+                android:id="@+id/albumCoverContainer"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_album_cover"
+                android:clipToOutline="true"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnCollapse">
+
+                <ImageView
+                    android:id="@+id/ivAlbumArt"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="Album cover"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/album_cover_art"
+                    tools:src="@drawable/album_cover_art" />
+
+                <TextView
+                    android:id="@+id/tvCoverTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top|center_horizontal"
+                    android:layout_marginTop="22dp"
+                    android:fontFamily="sans-serif-light"
+                    android:letterSpacing="0.55"
+                    android:text="H U S N"
+                    android:textColor="@color/cover_text"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvCoverArtist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginBottom="20dp"
+                    android:fontFamily="sans-serif-light"
+                    android:letterSpacing="0.38"
+                    android:text="ANUV JAIN"
+                    android:textColor="@color/cover_text"
+                    android:textSize="8sp" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvSongTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginEnd="14dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:text="Husn"
+                android:textColor="@color/deep_green"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/btnEdit"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/albumCoverContainer" />
+
+            <TextView
+                android:id="@+id/tvSongArtist"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:alpha="0.72"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:text="Anuv Jain"
+                android:textColor="@color/deep_green"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toStartOf="@id/btnEdit"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvSongTitle" />
+
+            <ImageButton
+                android:id="@+id/btnEdit"
+                android:layout_width="46dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_info_button"
+                android:contentDescription="Edit"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_edit"
+                android:tint="@color/deep_green"
+                app:layout_constraintEnd_toStartOf="@id/btnMore"
+                app:layout_constraintTop_toTopOf="@id/tvSongTitle" />
+
+            <ImageButton
+                android:id="@+id/btnMore"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_info_button"
+                android:contentDescription="More"
+                android:padding="9dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_more_vert"
+                android:tint="@color/deep_green"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvSongTitle" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/progressArea"
+                android:layout_width="0dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="18dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvSongArtist">
+
+                <View
+                    android:id="@+id/progressTrack"
+                    android:layout_width="0dp"
+                    android:layout_height="2dp"
+                    android:background="@drawable/bg_progress_track"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@+id/progressFill"
+                    android:layout_width="4dp"
+                    android:layout_height="2dp"
+                    android:background="@drawable/bg_progress_fill"
+                    app:layout_constraintBottom_toBottomOf="@id/progressTrack"
+                    app:layout_constraintStart_toStartOf="@id/progressTrack"
+                    app:layout_constraintTop_toTopOf="@id/progressTrack" />
+
+                <View
+                    android:id="@+id/progressDot"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:background="@drawable/bg_progress_dot"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="@id/progressTrack"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@+id/tvElapsed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="00:04"
+                android:textColor="@color/deep_green"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/progressArea" />
+
+            <TextView
+                android:id="@+id/tvHiRes"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:background="@drawable/bg_hi_res_pill"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:letterSpacing="0.08"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:text="HI-RES LOSSLESS"
+                android:textColor="@color/hi_res_text"
+                android:textSize="8sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/progressArea" />
+
+            <TextView
+                android:id="@+id/tvDuration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="03:37"
+                android:textColor="@color/deep_green"
+                android:textSize="12sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/progressArea" />
+
+            <LinearLayout
+                android:id="@+id/controlsRow"
+                android:layout_width="0dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="22dp"
+                android:baselineAligned="false"
+                android:gravity="center"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvHiRes">
+
+                <ImageButton
+                    android:id="@+id/btnPrevious"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_control_dark"
+                    android:contentDescription="Previous"
+                    android:padding="20dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_previous"
+                    android:tint="@color/light_surface" />
+
+                <ImageButton
+                    android:id="@+id/btnPlayPause"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pause_button"
+                    android:contentDescription="Pause"
+                    android:padding="21dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_pause"
+                    android:tint="@color/deep_green" />
+
+                <ImageButton
+                    android:id="@+id/btnNext"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_control_dark"
+                    android:contentDescription="Next"
+                    android:padding="20dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_next"
+                    android:tint="@color/light_surface" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/bottomBar"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_bottom_bar"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/controlsRow">
+
+                <ImageButton
+                    android:id="@+id/btnShuffle"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:contentDescription="Shuffle"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_shuffle"
+                    android:tint="@color/deep_green" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="24dp"
+                    android:background="@color/divider" />
+
+                <ImageButton
+                    android:id="@+id/btnRepeat"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:contentDescription="Repeat"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_repeat"
+                    android:tint="@color/deep_green" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="24dp"
+                    android:background="@color/divider" />
+
+                <ImageButton
+                    android:id="@+id/btnFavorite"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:contentDescription="Favorite"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_heart_outline"
+                    android:tint="@color/deep_green" />
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

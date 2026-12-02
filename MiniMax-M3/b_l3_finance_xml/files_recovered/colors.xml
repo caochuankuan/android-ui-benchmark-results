@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1A2B3C</color>
+    <color name="text_secondary">#8A94A6</color>
+    <color name="text_tertiary">#B9C0CC</color>
+    <color name="brand_primary">#0E7C66</color>
+    <color name="brand_dark">#0A5C4D</color>
+    <color name="brand_light">#E6F4F1</color>
+    <color name="profit_red">#E5484D</color>
+    <color name="loss_green">#1BA954</color>
+    <color name="card_cash">#0E7C66</color>
+    <color name="card_fixed">#3E8FC4</color>
+    <color name="card_equity">#E8A13C</color>
+    <color name="divider">#EEF1F5</color>
+    <color name="chip_selected_bg">#0E7C66</color>
+    <color name="chip_normal_bg">#F0F2F5</color>
+    <color name="icon_bg_1">#E6F4F1</color>
+    <color name="icon_bg_2">#E9F1FA</color>
+    <color name="icon_bg_3">#FBF1E4</color>
+    <color name="icon_bg_4">#F3E9F7</color>
+</resources>

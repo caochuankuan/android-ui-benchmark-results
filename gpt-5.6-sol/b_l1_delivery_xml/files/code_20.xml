@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/tvFoodThumb"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_food_thumb"
+        android:gravity="center"
+        android:textColor="@color/delivery_orange_dark"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="饭" />
+
+    <TextView
+        android:id="@+id/tvFoodName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvFoodPrice"
+        app:layout_constraintStart_toEndOf="@id/tvFoodThumb"
+        app:layout_constraintTop_toTopOf="@id/tvFoodThumb"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        tools:text="招牌黑椒牛肉饭" />
+
+    <TextView
+        android:id="@+id/tvFoodSpec"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/tvFoodThumb"
+        app:layout_constraintEnd_toStartOf="@id/tvFoodQuantity"
+        app:layout_constraintStart_toStartOf="@id/tvFoodName"
+        tools:text="标准份 · 微辣" />
+
+    <TextView
+        android:id="@+id/tvFoodQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvFoodSpec"
+        app:layout_constraintEnd_toStartOf="@id/tvFoodPrice"
+        android:layout_marginEnd="16dp"
+        tools:text="×1" />
+
+    <TextView
+        android:id="@+id/tvFoodPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvFoodName"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="¥32.00" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

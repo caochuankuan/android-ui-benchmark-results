@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="160dp" android:padding="10dp" android:orientation="vertical" android:background="@drawable/device_surface">
+    <TextView android:id="@+id/category" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="12sp" tools:text="01 / 照明"/>
+    <Switch android:id="@+id/power" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:textColor="@color/ink" android:textStyle="bold" android:textSize="16sp" tools:text="主灯"/>
+    <TextView android:id="@+id/value" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/pine" android:textSize="15sp" tools:text="亮度 75%"/>
+    <LinearLayout android:id="@+id/controls" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical"/>
+</LinearLayout>

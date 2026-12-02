@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HusnPlayer" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">@color/frame</item>
+        <item name="android:statusBarColor">@color/frame</item>
+        <item name="android:navigationBarColor">@color/frame</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">@color/green_key</item>
+    </style>
+    <style name="PlayerIcon">
+        <item name="android:padding">0dp</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="PlayerTime">
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+</resources>

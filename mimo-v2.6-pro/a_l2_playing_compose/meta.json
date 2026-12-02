@@ -1,0 +1,21 @@
+{
+  "model": "mimo-v2.6-pro",
+  "task_id": "a_l2_playing_compose",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "compose",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 132.94,
+  "finish_reason": "stop",
+  "prompt_tokens": 805,
+  "completion_tokens": 18027,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 26018,
+  "total_code_chars": 25532,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

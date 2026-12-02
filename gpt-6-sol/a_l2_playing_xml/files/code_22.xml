@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_page"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    tools:context="com.example.husnplayer.MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="18dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:id="@+id/collapseButton"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_toolbar_circle"
+            android:contentDescription="收起播放器"
+            android:padding="7dp"
+            android:src="@drawable/ic_down"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/toolbarTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Now Playing"
+            android:textColor="@color/ink"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/collapseButton"
+            app:layout_constraintStart_toEndOf="@id/collapseButton"
+            app:layout_constraintTop_toTopOf="@id/collapseButton"
+            android:layout_marginStart="16dp" />
+
+        <ImageView
+            android:id="@+id/libraryButton"
+            android:layout_width="36dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_toolbar_button"
+            android:contentDescription="音乐库"
+            android:padding="8dp"
+            android:src="@drawable/ic_library"
+            android:layout_marginEnd="4dp"
+            app:layout_constraintEnd_toStartOf="@id/queueButton"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/queueButton"
+            android:layout_width="36dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_toolbar_button"
+            android:contentDescription="播放队列"
+            android:padding="8dp"
+            android:src="@drawable/ic_queue"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <FrameLayout
+            android:id="@+id/coverFrame"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_cover"
+            android:clipToOutline="true"
+            android:elevation="2dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/collapseButton">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Husn 专辑封面"
+                android:scaleType="fitXY"
+                android:src="@drawable/cover_scene" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top"
+                android:layout_marginTop="29dp"
+                android:gravity="center"
+                android:letterSpacing="0.46"
+                android:text="H U S N"
+                android:textColor="#D6E4D7"
+                android:textSize="12sp"
+                android:typeface="serif" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_marginBottom="14dp"
+                android:gravity="center"
+                android:letterSpacing="0.35"
+                android:text="A N U V  J A I N"
+                android:textColor="#CADCCF"
+                android:textSize="6sp" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/songTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="21dp"
+            android:text="Husn"
+            android:textColor="@color/ink"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/librarySongButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/coverFrame"
+            tools:text="Husn" />
+
+        <TextView
+            android:id="@+id/artistName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Anuv Jain"
+            android:textColor="@color/muted_ink"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@id/librarySongButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/songTitle"
+            tools:text="Anuv Jain" />
+
+        <ImageView
+            android:id="@+id/librarySongButton"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_marginEnd="2dp"
+            android:background="@drawable/bg_toolbar_button"
+            android:contentDescription="查看音乐库"
+            android:padding="8dp"
+            android:src="@drawable/ic_library"
+            app:layout_constraintBottom_toBottomOf="@id/artistName"
+            app:layout_constraintEnd_toStartOf="@id/moreButton"
+            app:layout_constraintTop_toTopOf="@id/songTitle" />
+
+        <TextView
+            android:id="@+id/moreButton"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:background="@drawable/bg_toolbar_button"
+            android:contentDescription="更多选项"
+            android:gravity="center"
+            android:text="⋮"
+            android:textColor="@color/ink"
+            android:textSize="21sp"
+            app:layout_constraintBottom_toBottomOf="@id/librarySongButton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/librarySongButton" />
+
+        <SeekBar
+            android:id="@+id/progressBar"
+            android:layout_width="0dp"
+            android:layout_height="19dp"
+            android:layout_marginStart="-6dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="-6dp"
+            android:max="217"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:progress="4"
+            android:progressDrawable="@drawable/bg_seek_track"
+            android:splitTrack="false"
+            android:thumb="@drawable/bg_seek_thumb"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/artistName" />
+
+        <TextView
+            android:id="@+id/currentTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="00:04"
+            android:textColor="@color/ink"
+            android:textSize="11sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/progressBar" />
+
+        <TextView
+            android:id="@+id/qualityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_toolbar_button"
+            android:paddingStart="8dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="2dp"
+            android:text="HI-RES LOSSLESS"
+            android:textColor="@color/muted_ink"
+            android:textSize="9sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/progressBar" />
+
+        <TextView
+            android:id="@+id/totalTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="03:37"
+            android:textColor="@color/ink"
+            android:textSize="11sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/progressBar" />
+
+        <LinearLayout
+            android:id="@+id/playbackControls"
+            android:layout_width="wrap_content"
+            android:layout_height="58dp"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/totalTime">
+
+            <ImageView
+                android:id="@+id/previousButton"
+                android:layout_width="74dp"
+                android:layout_height="58dp"
+                android:background="@drawable/bg_control_primary"
+                android:contentDescription="上一首"
+                android:padding="25dp"
+                android:src="@drawable/ic_previous" />
+
+            <ImageView
+                android:id="@+id/playPauseButton"
+                android:layout_width="74dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/bg_control_play"
+                android:contentDescription="暂停"
+                android:padding="17dp"
+                android:src="@drawable/ic_pause" />
+
+            <ImageView
+                android:id="@+id/nextButton"
+                android:layout_width="74dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/bg_control_primary"
+                android:contentDescription="下一首"
+                android:padding="25dp"
+                android:rotation="180"
+                android:src="@drawable/ic_previous" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/secondaryControls"
+            android:layout_width="208dp"
+            android:layout_height="49dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_segments"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/playbackControls">
+
+            <ImageView
+                android:id="@+id/shuffleButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_segment_selected"
+                android:contentDescription="随机播放：关闭"
+                android:padding="11dp"
+                android:src="@drawable/ic_shuffle" />
+
+            <ImageView
+                android:id="@+id/repeatButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_segment_selected"
+                android:contentDescription="循环播放：关闭"
+                android:padding="11dp"
+                android:src="@drawable/ic_repeat" />
+
+            <ImageView
+                android:id="@+id/favoriteButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_segment_selected"
+                android:contentDescription="收藏歌曲"
+                android:padding="10dp"
+                android:src="@drawable/ic_heart" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

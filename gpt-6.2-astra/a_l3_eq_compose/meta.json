@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.2-astra",
+  "task_id": "a_l3_eq_compose",
+  "track": "A",
+  "title": "L3 Equalizer 频段与波浪旋钮",
+  "framework": "compose",
+  "image_file": "modern_l3_equalizer.png",
+  "status": "ok",
+  "elapsed_sec": 63.38,
+  "finish_reason": "stop",
+  "prompt_tokens": 4909,
+  "completion_tokens": 2277,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 7823,
+  "total_code_chars": 7518,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

@@ -1,0 +1,41 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="116dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="10dp"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/art"
+        android:layout_width="116dp"
+        android:layout_height="116dp"
+        android:background="@drawable/bg_cover"
+        android:clipToOutline="true"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        tools:src="@drawable/cover_jind" />
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/MusicTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="5dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="13.5sp"
+        tools:text="Jind Mahi (Remix)" />
+
+    <TextView
+        android:id="@+id/artist"
+        style="@style/MusicCaption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="1dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="11.5sp"
+        tools:text="Mastane, Raaginder" />
+</LinearLayout>

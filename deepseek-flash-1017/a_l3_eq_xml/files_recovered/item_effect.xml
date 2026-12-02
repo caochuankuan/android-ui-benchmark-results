@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="112dp"
+    android:layout_height="192dp"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_effect_card">
+
+    <com.example.equalizer.RingProgressView
+        android:id="@+id/ringProgress"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/percentText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:includeFontPadding="false"
+        android:text="0%"
+        android:textColor="@color/effect_primary_text"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/ringProgress"
+        app:layout_constraintEnd_toEndOf="@id/ringProgress"
+        app:layout_constraintStart_toStartOf="@id/ringProgress"
+        app:layout_constraintTop_toTopOf="@id/ringProgress" />
+
+    <ImageView
+        android:id="@+id/waveIcon"
+        android:layout_width="18dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="28dp"
+        android:contentDescription="Bass wave"
+        android:src="@drawable/ic_bass_wave"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/effectDot"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_marginStart="7dp"
+        android:layout_marginTop="54dp"
+        android:background="@drawable/bg_effect_dot"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/effectSwitch"
+        android:layout_width="42dp"
+        android:layout_height="26dp"
+        android:layout_marginTop="6

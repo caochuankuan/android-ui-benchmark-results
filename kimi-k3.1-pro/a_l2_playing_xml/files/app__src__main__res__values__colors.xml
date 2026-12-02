@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_top">#7ABAA5</color>
+    <color name="screen_center">#7EBAA2</color>
+    <color name="screen_bottom">#B4DDBF</color>
+
+    <color name="text_primary">#103D2E</color>
+    <color name="text_secondary">#315F4D</color>
+
+    <color name="soft_surface">#B9DCCB</color>
+    <color name="soft_surface_strong">#C8E5D5</color>
+
+    <color name="control_green_top">#0E7052</color>
+    <color name="control_green_bottom">#0A5F45</color>
+    <color name="control_icon">#DDF3E6</color>
+
+    <color name="pause_surface_top">#B4DDE0</color>
+    <color name="pause_surface_bottom">#A1CCCF</color>
+
+    <color name="bottom_pill_top">#E0EFE2</color>
+    <color name="bottom_pill_bottom">#CDE5D3</color>
+    <color name="bottom_pill_stroke">#EAF5EB</color>
+    <color name="bottom_divider">#AACBB8</color>
+
+    <color name="seek_track">#4B886F</color>
+    <color name="seek_progress">#0E5B43</color>
+
+    <color name="quality_background">#6B987F</color>
+    <color name="quality_text">#D0E4D3</color>
+
+    <color name="album_top">#1D3A31</color>
+    <color name="album_center">#4E6E5E</color>
+    <color name="album_bottom">#78917C</color>
+    <color name="album_stroke">#557465</color>
+    <color name="album_title">#C2D0C2</color>
+    <color name="album_artist">#A8BCAD</color>
+</resources>

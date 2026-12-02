@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Husn Player</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="close_player">Close player</string>
+    <string name="audio_output">Audio output</string>
+    <string name="queue">Play queue</string>
+    <string name="track_info">Track information</string>
+    <string name="more_options">More options</string>
+    <string name="seek">Playback position</string>
+    <string name="previous">Previous track</string>
+    <string name="next">Next track</string>
+    <string name="pause">Pause</string>
+    <string name="play">Play</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat track</string>
+    <string name="favorite">Favorite</string>
+    <string name="quality">HI-RES LOSSLESS</string>
+    <string name="close">Close</string>
+    <string name="restart">Restart track</string>
+    <string name="output_phone">This device</string>
+    <string name="output_headphones">Headphones (demo)</string>
+    <string name="track_details">%1$s\n%2$s · %3$s</string>
+</resources>

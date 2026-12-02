@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AssetDashboard</string>
+    <string name="total_asset">总资产 (元)</string>
+    <string name="yesterday_profit">昨日收益</string>
+    <string name="total_profit_rate">累计收益率</string>
+    <string name="trend_title">收益走势</string>
+    <string name="period_week">近7日</string>
+    <string name="period_month">近1月</string>
+    <string name="distribution_title">资产分布</string>
+    <string name="quick_transfer_in">转入</string>
+    <string name="quick_transfer_out">转出</string>
+    <string name="quick_plan">定投计划</string>
+    <string name="quick_bill">收益账单</string>
+    <string name="holdings_title">我的持仓</string>
+    <string name="sort_by_profit">按收益</string>
+    <string name="sort_by_amount">按金额</string>
+    <string name="cash">现金</string>
+    <string name="fixed_income">固收</string>
+    <string name="equity">权益</string>
+</resources>

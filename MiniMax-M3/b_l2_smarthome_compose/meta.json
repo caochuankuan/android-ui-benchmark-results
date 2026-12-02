@@ -1,0 +1,19 @@
+{
+  "model": "MiniMax-M3",
+  "task_id": "b_l2_smarthome_compose",
+  "track": "B",
+  "title": "L2 智能家居客厅控制中心",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 175.79,
+  "finish_reason": "length",
+  "prompt_tokens": 542,
+  "completion_tokens": 8192,
+  "saved_files": [],
+  "code_blocks": 0,
+  "total_chars": 41401,
+  "total_code_chars": 0,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

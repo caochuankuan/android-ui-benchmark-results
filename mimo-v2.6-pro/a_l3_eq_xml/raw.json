@@ -1,0 +1,35 @@
+{
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": null,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "The user wants me to recreate this UI in Android XML + Kotlin. Let me analyze the design.\n\nLooking at the screenshot:\n- Dark background (very dark plum/black) with a rounded card that appears to be a light lavender/white panel.\n- Top bar: back arrow in a white circular button, title \"Equalizer\" bold dark text, a waveform icon in a rounded square, and a purple circular button with a power icon.\n- Below: horizontally scrollable pills: FLAT, ROCK, POP (selected, purple), HIP HOP, JAZZ (cut off).\n- A light lavender rounded card containing:\n  - \"POP\" pill label centered (light purple background, dark purple text)\n  - 5 vertical sliders with:\n    - small pink circle with value above (+4 etc.)\n    - track: light gray rounded bar, filled portion purple gradient, knob white flower/gear-ish circle\n    - frequency labels below: 31Hz, 62Hz, 125Hz, 250Hz, 500Hz\n  - Page indicator dots (purple active, gray inactive)\n- Bottom: horizontally scrollable cards: Bass Boost with a squiggly line, circular arc progress, \"29%\", toggle switch on; Virtualizer \"0%\" with toggle off; Loudness \"0%\" with toggle off.\n\nSince the image is cut off at the right, I'll produce a horizontal scroll for presets, the equalizer card, and a horizontally scrolling RecyclerView for the effect cards.\n\nLet me design colors:\n- Background dark: #1A0F1A or #150A14. Looking at image edges, it's near-black with slight purple: #160B16 maybe. Let's use #17101A.\n- Card panel light: #F7F3F9 / #F6F1F7 (very light lavender). Let's use #F8F4FA.\n- Purple accent: #7B2E6E? Looking at the POP pill and slider fill, it's a deep plum purple: maybe #7A2D6B or #6E2765. Let's say #722F62... I'll pick #7A2C67. Hmm. The toggle and knob are purple #7B2E6A. Let's use primary #7B2F6B, and gradient from lighter #9A4A87 to #6E2660.\n- Value circle pink: #F3D5EC with text purple #7B2F6B. Actually the circles look light pink #F5D9EE.\n- Track"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 808,
+    "completion_tokens": 640,
+    "total_tokens": 1448,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

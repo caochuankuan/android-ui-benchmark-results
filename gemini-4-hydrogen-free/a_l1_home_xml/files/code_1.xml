@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_cream">#FCF9F0</color>
+    <color name="bg_top_pill">#F7EBB7</color>
+    <color name="bg_arrow_pill">#EBE8DF</color>
+    <color name="bg_mint_circle">#B4E3B9</color>
+    <color name="bg_daily_mix_card">#EFECE2</color>
+    <color name="bg_track_item">#FAF8F1</color>
+    <color name="bg_more_circle">#ECE9DF</color>
+
+    <color name="banner_olive_start">#8A7C1A</color>
+    <color name="banner_olive_center">#6E6313</color>
+    <color name="banner_olive_end">#524B0A</color>
+
+    <color name="logo_badge_olive">#6D5D0A</color>
+    <color name="text_primary">#1D1B16</color>
+    <color name="text_secondary">#656157</color>
+    <color name="text_banner_title">#FFFFFF</color>
+    <color name="text_banner_subtitle">#E6E1C3</color>
+    <color name="icon_dark">#1D1B16</color>
+    <color name="icon_arrow">#3B3830</color>
+    <color name="white">#FFFFFF</color>
+</resources>

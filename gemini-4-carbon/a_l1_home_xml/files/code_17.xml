@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- 复古紫红描边外框与奶油黄底色 -->
+    <path
+        android:fillColor="#B92A58"
+        android:pathData="M0,0H140V140H0Z" />
+    <path
+        android:fillColor="#FBF6C8"
+        android:pathData="M8,8H132V132H8Z" />
+    <!-- 顶部霓虹桃红艺术字色块 -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M40,22H58V48H40ZM64,18H72V50H64ZM78,24H98V46H78Z" />
+    <!-- 复古电视机柜 -->
+    <path
+        android:fillColor="#3A2318"
+        android:pathData="M24,78H68V112H24Z" />
+    <path
+        android:fillColor="#232323"
+        android:pathData="M28,58H64V80H28Z" />
+    <path
+        android:fillColor="#CFCFCF"
+        android:pathData="M32,62H56V76H32Z" />
+    <!-- 墨绿西装人物坐姿 -->
+    <path
+        android:fillColor="#172A1C"
+        android:pathData="M98,58C112,60 124,72 126,98L114,98L108,82L104,108L118,122L94,126L72,110L34,118L36,104L74,94L80,68Z" />
+    <!-- 头部与浅色衬衫 -->
+    <path
+        android:fillColor="#F2DFCE"
+        android:pathData="M92,64L104,68L98,96L86,92Z" />
+    <path
+        android:fillColor="#D99B78"
+        android:pathData="M98,52m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path
+        android:fillColor="#1B1918"
+        android:pathData="M87,50C88,40 106,38 110,50C106,46 94,46 87,50Z" />
+</vector>

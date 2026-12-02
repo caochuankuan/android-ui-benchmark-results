@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/playerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_player_gradient"
+    android:clipToOutline="true"
+    android:paddingStart="18dp"
+    android:paddingEnd="18dp"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/ivCollapse"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:background="@drawable/bg_round_button"
+        android:contentDescription="收起播放器"
+        android:padding="7dp"
+        android:src="@drawable/ic_chevron_down"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="14dp" />
+
+    <TextView
+        android:id="@+id/tvNowPlaying"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:gravity="center_vertical"
+        android:text="Now Playing"
+        android:textColor="@color/player_dark"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivCollapse"
+        app:layout_constraintEnd_toStartOf="@id/ivDevices"
+        app:layout_constraintTop_toTopOf="@id/ivCollapse"
+        app:layout_constraintBottom_toBottomOf="@id/ivCollapse"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp" />
+
+    <ImageView
+        android:id="@+id/ivDevices"
+        android:layout_width="36dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_header_button"
+        android:contentDescription="播放设备"
+        android:padding="7dp"
+        android:src="@drawable/ic_devices"
+        app:layout_constraintEnd_toStartOf="@id/ivQueue"
+        app:layout_constraintTop_toTopOf="@id/ivCollapse"
+        app:layout_constraintBottom_toBottomOf="@id/ivCollapse"
+        android:layout_marginEnd="5dp" />
+
+    <ImageView
+        android:id="@+id/ivQueue"
+        android:layout_width="36dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_header_button"
+        android:contentDescription="播放队列"
+        android:padding="7dp"
+        android:src="@drawable/ic_queue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ivCollapse"
+        app:layout_constraintBottom_toBottomOf="@id/ivCollapse" />
+
+    <ImageView
+        android:id="@+id/ivAlbumArt"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:contentDescription="Husn 专辑封面"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_album_placeholder"
+        android:src="@drawable/bg_album_placeholder"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivCollapse"
+        app:layout_constraintWidth_max="360dp"
+        tools:ignore="ContentDescription" />
+
+    <TextView
+        android:id="@+id/tvSongTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="Husn"
+        android:textColor="@color/player_dark"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/ivAddToQueue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivAlbumArt"
+        android:layout_marginEnd="8dp" />
+
+    <TextView
+        android:id="@+id/tvArtist"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Anuv Jain"
+        android:textColor="@color/player_muted"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@id/ivAddToQueue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSongTitle"
+        android:layout_marginEnd="8dp" />
+
+    <ImageView
+        android:id="@+id/ivAddToQueue"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:background="@drawable/bg_header_button"
+        android:contentDescription="添加到队列"
+        android:padding="8dp"
+        android:src="@drawable/ic_add_queue"
+        app:layout_constraintEnd_toStartOf="@id/ivMore"
+        app:layout_constraintTop_toTopOf="@id/tvSongTitle" />
+
+    <ImageView
+        android:id="@+id/ivMore"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:background="@drawable/bg_round_button"
+        android:contentDescription="更多选项"
+        android:padding="7dp"
+        android:src="@drawable/ic_more"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ivSongTitle" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:layout_marginTop="12dp"
+        android:max="217"
+        android:progress="4"
+        android:progressTint="@color/player_primary"
+        android:progressBackgroundTint="@color/player_progress_track"
+        android:thumbTint="@color/player_primary"
+        android:splitTrack="false"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvArtist" />
+
+    <TextView
+        android:id="@+id/tvCurrentTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:04"
+        android:textColor="@color/player_dark"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/seekBar"
+        android:layout_marginTop="6dp" />
+
+    <TextView
+        android:id="@+id/tvQuality"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_quick_action_item"
+        android:paddingStart="9dp"
+        android:paddingTop="3dp"
+        android:paddingEnd="9dp"
+        android:paddingBottom="3dp"
+        android:text="HI-RES LOSSLESS"
+        android:textColor="@color/player_muted"
+        android:textSize="8sp"
+        android:letterSpacing="0.04"
+        app:layout_constraintBottom_toBottomOf="@id/tvCurrentTime"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvCurrentTime" />
+
+    <TextView
+        android:id="@+id/tvDuration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="03:37"
+        android:textColor="@color/player_dark"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvCurrentTime" />
+
+    <ImageView
+        android:id="@+id/ivPrevious"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="5dp"
+        android:background="@drawable/bg_play_button"
+        android:contentDescription="上一首"
+        android:padding="17dp"
+        android:src="@drawable/ic_previous"
+        app:layout_constraintEnd_toStartOf="@id/ivPause"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvCurrentTime" />
+
+    <ImageView
+        android:id="@+id/ivPause"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginEnd="0dp"
+        android:background="@drawable/bg_pause_button"
+        android:contentDescription="暂停"
+        android:padding="18dp"
+        android:src="@drawable/ic_pause"
+        app:layout_constraintEnd_toStartOf="@id/ivNext"
+        app:layout_constraintHorizontal_weight="1.1"
+        app:layout_constraintStart_toEndOf="@id/ivPrevious"
+        app:layout_constraintTop_toTopOf="@id/ivPrevious" />
+
+    <ImageView
+        android:id="@+id/ivNext"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_play_button"
+        android:contentDescription="下一首"
+        android:padding="17dp"
+        android:src="@drawable/ic_next"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/ivPause"
+        app:layout_constraintTop_toTopOf="@id/ivPrevious" />
+
+    <LinearLayout
+        android:id="@+id/quickActions"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="18dp"
+        android:background="@drawable/bg_quick_actions"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivPrevious">
+
+        <ImageView
+            android:id="@+id/ivShuffle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action_item"
+            android:contentDescription="随机播放"
+            android:padding="12dp"
+            android:src="@drawable/ic_shuffle" />
+
+        <ImageView
+            android:id="@+id/ivRepeat"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action_item"
+            android:contentDescription="循环播放"
+            android:padding="12dp"
+            android:src="@drawable/ic_repeat" />
+
+        <ImageView
+            android:id="@+id/ivFavorite"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action_item"
+            android:contentDescription="收藏歌曲"
+            android:padding="12dp"
+            android:src="@drawable/ic_heart" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

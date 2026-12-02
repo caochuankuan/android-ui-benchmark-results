@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eq_purple">#7B3F9D</color>
+    <color name="eq_purple_dark">#6A3489</color>
+    <color name="eq_bubble_text">#9C4DCC</color>
+    <color name="eq_bubble_bg">#F8D8F0</color>
+    <color name="eq_top_bg">#EEE8F3</color>
+    <color name="eq_card_bg">#F5EFF8</color>
+    <color name="eq_pill_bg">#E9DCEF</color>
+    <color name="eq_chip_border">#ECE6F0</color>
+    <color name="eq_track_bg">#E5DFE7</color>
+    <color name="eq_arc_track">#DED7E2</color>
+    <color name="eq_text_primary">#17131C</color>
+    <color name="eq_text_secondary">#6E6873</color>
+    <color name="eq_dot_inactive">#CFC8D4</color>
+    <color name="eq_dot_dark">#3E3A42</color>
+    <color name="eq_switch_off_track">#D9D3DD</color>
+    <color name="eq_switch_off_thumb">#8B8792</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FF7A00</color>
+    <color name="colorPrimaryDark">#E66D00</color>
+    <color name="colorBackground">#F4F6F9</color>
+    <color name="colorCard">#FFFFFF</color>
+    <color name="colorTextPrimary">#1C1E21</color>
+    <color name="colorTextSecondary">#8A9099</color>
+    <color name="colorTextHint">#B0B5BE</color>
+    <color name="colorDivider">#EEF0F3</color>
+    <color name="colorTagBg">#FFF3E6</color>
+    <color name="colorSuccess">#00B578</color>
+    <color name="colorMapBgStart">#E8F1F8</color>
+    <color name="colorMapBgEnd">#D4E4F0</color>
+    <color name="colorMapPathBg">#FFE0C2</color>
+</resources>

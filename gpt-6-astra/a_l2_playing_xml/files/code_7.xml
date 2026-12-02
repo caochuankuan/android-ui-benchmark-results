@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Husn Player</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="collapse">收起播放器</string>
+    <string name="audio_output">音频输出</string>
+    <string name="play_queue">播放队列</string>
+    <string name="album_cover_description">Husn 专辑封面</string>
+    <string name="lyrics">歌词</string>
+    <string name="more_options">更多选项</string>
+    <string name="previous_track">上一首</string>
+    <string name="next_track">下一首</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="shuffle">随机播放</string>
+    <string name="repeat">循环播放</string>
+    <string name="favorite">收藏</string>
+    <string name="seek_position">播放进度</string>
+    <string name="lossless">HI-RES LOSSLESS</string>
+</resources>

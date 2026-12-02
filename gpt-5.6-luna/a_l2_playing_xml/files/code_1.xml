@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#153F3A</color>
+    <color name="page_mint">#9CD8C8</color>
+    <color name="page_mint_dark">#8CCBBB</color>
+    <color name="primary_green">#075849</color>
+    <color name="primary_green_2">#0B6655</color>
+    <color name="text_dark">#075849</color>
+    <color name="text_muted">#367B6D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B8E1D7</color>
+    <color name="white_85">#D9EEE9</color>
+    <color name="track_background">#61B9A8</color>
+    <color name="track_progress">#0A5E4E</color>
+    <color name="button_blue">#B3D5EA</color>
+    <color name="album_dark">#244F4A</color>
+    <color name="album_green">#487B70</color>
+    <color name="album_light">#9AC4B2</color>
+    <color name="album_pink">#E75D8A</color>
+    <color name="album_pink_dark">#AF3E67</color>
+</resources>

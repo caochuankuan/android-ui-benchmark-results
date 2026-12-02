@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面与卡片背景 -->
+    <color name="bg_page">#F4F6FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_subtle">#F8FAFC</color>
+    <color name="stroke_card">#E8EEF5</color>
+    <color name="divider_line">#EDF2F7</color>
+
+    <!-- 总资产主卡渐变 -->
+    <color name="hero_gradient_start">#121B2E</color>
+    <color name="hero_gradient_center">#1C2B45</color>
+    <color name="hero_gradient_end">#243B61</color>
+
+    <!-- 品牌主色 -->
+    <color name="primary_blue">#2F6BFF</color>
+    <color name="primary_blue_light">#EEF4FF</color>
+
+    <!-- 文字层级 -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_on_dark_muted">#B8C7E0</color>
+
+    <!-- 涨跌语义色（红涨绿跌） -->
+    <color name="gain_red">#E5484D</color>
+    <color name="gain_red_bg">#FEF2F2</color>
+    <color name="gain_red_on_dark">#FF7B7F</color>
+    <color name="loss_green">#12B76A</color>
+    <color name="loss_green_bg">#ECFDF5</color>
+    <color name="loss_green_on_dark">#4ADE80</color>
+
+    <!-- 资产分布图表色 -->
+    <color name="chart_cash">#38BDF8</color>
+    <color name="chart_fixed">#2F6BFF</color>
+    <color name="chart_equity">#F59E0B</color>
+
+    <!-- 风险标签色 -->
+    <color name="risk_low_text">#0284C7</color>
+    <color name="risk_low_bg">#E0F2FE</color>
+    <color name="risk_mid_low_text">#2563EB</color>
+    <color name="risk_mid_low_bg">#DBEAFE</color>
+    <color name="risk_mid_text">#D97706</color>
+    <color name="risk_mid_bg">#FEF3C7</color>
+    <color name="risk_high_text">#DC2626</color>
+    <color name="risk_high_bg">#FEE2E2</color>
+</resources>

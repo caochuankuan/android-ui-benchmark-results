@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#FBF7EA</color>
+    <color name="header_capsule">#F5EDCB</color>
+    <color name="icon_background">#F3EBCB</color>
+    <color name="quick_arrow_background">#F0EBDD</color>
+
+    <color name="text_primary">#1C1C18</color>
+    <color name="text_secondary">#858276</color>
+    <color name="text_on_green">#FFFDF3</color>
+    <color name="daily_subtitle">#D8DDC5</color>
+
+    <color name="mix_green_start">#D1ECDA</color>
+    <color name="mix_green_end">#98D2AE</color>
+    <color name="daily_green_start">#394318</color>
+    <color name="daily_green_end">#657330</color>
+    <color name="cover_accent_red">#C65359</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="collage_background">#F8F6ED</color>
+    <color name="collage_pink">#E5B4B7</color>
+    <color name="collage_green">#CAD7AA</color>
+    <color name="collage_dark">#262821</color>
+
+    <color name="field_sky">#E8D9B4</color>
+    <color name="field_light">#D2B768</color>
+    <color name="field_dark">#77712E</color>
+    <color name="field_sun">#F3DE9D</color>
+    <color name="field_person">#B28A61</color>
+
+    <color name="zikar_light">#D9DB76</color>
+    <color name="zikar_dark">#A9B04F</color>
+    <color name="zikar_red">#C8495E</color>
+    <color name="zikar_black">#181B14</color>
+
+    <color name="dark_cover_start">#0B0D0C</color>
+    <color name="dark_cover_end">#34342E</color>
+    <color name="skull_bone">#D1C8A8</color>
+
+    <color name="attach_red">#A23B3A</color>
+    <color name="attach_black">#191917</color>
+</resources>

@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_page"
+    tools:context=".MainActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_root"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingBottom="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 1. 顶部实时配送模拟地图区域 -->
+            <com.example.deliverytracker.DeliveryMapView
+                android:id="@+id/delivery_map_view"
+                android:layout_width="0dp"
+                android:layout_height="290dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- 地图右上角：模拟状态推进胶囊按钮 -->
+            <TextView
+                android:id="@+id/btn_simulate_step"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="36dp"
+                android:background="@drawable/bg_floating_sim_btn"
+                android:gravity="center"
+                android:paddingHorizontal="14dp"
+                android:text="模拟推进进度 ▸"
+                android:textColor="@color/text_white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/delivery_map_view"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- 2. 订单状态核心卡片（向上微叠在地图底部） -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/card_order_status"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="14dp"
+                android:layout_marginTop="-24dp"
+                android:background="@drawable/bg_card_surface"
+                android:elevation="3dp"
+                android:padding="18dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/delivery_map_view">
+
+                <!-- 当前配送主状态 -->
+                <TextView
+                    android:id="@+id/tv_order_status"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:text="骑手正在火速配送中"
+                    android:textColor="@color/text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/ll_eta_badge"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- 辅助说明文案 -->
+                <TextView
+                    android:id="@+id/tv_status_desc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginEnd="8dp"
+                    android:text="由美团专送提供准时保障，超时自动赔付"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    app:layout_constraintEnd_toStartOf="@id/ll_eta_badge"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_order_status" />
+
+                <!-- 右侧预计送达高亮倒计时徽章 -->
+                <LinearLayout
+                    android:id="@+id/ll_eta_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_eta_badge"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="7dp"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_status_desc"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/tv_order_status">
+
+                    <TextView
+                        android:id="@+id/tv_eta_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="预计送达"
+                        android:textColor="@color/brand_orange"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_eta_countdown"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:text="12:48 (11分)"
+                        android:textColor="@color/brand_orange"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:text="12:48 (11分)" />
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/divider_status"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@color/divider_line"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_status_desc" />
+
+                <!-- 4 段式订单进度条（支持点击任意节点切换预览） -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/cl_progress_stepper"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/divider_status">
+
+                    <!-- 连接线 1-2 -->
+                    <View
+                        android:id="@+id/line_step_1_2"
+                        android:layout_width="0dp"
+                        android:layout_height="3dp"
+                        android:background="@color/brand_orange"
+                        app:layout_constraintBottom_toBottomOf="@id/node_step_1"
+                        app:layout_constraintEnd_toStartOf="@id/node_step_2"
+                        app:layout_constraintStart_toEndOf="@id/node_step_1"
+                        app:layout_constraintTop_toTopOf="@id/node_step_1" />
+
+                    <!-- 连接线 2-3 -->
+                    <View
+                        android:id="@+id/line_step_2_3"
+                        android:layout_width="0dp"
+                        android:layout_height="3dp"
+                        android:background="@color/brand_orange"
+                        app:layout_constraintBottom_toBottomOf="@id/node_step_1"
+                        app:layout_constraintEnd_toStartOf="@id/node_step_3"
+                        app:layout_constraintStart_toEndOf="@id/node_step_2"
+                        app:layout_constraintTop_toTopOf="@id/node_step_1" />
+
+                    <!-- 连接线 3-4 -->
+                    <View
+                        android:id="@+id/line_step_3_4"
+                        android:layout_width="0dp"
+                        android:layout_height="3dp"
+                        android:background="@color/progress_inactive"
+                        app:layout_constraintBottom_toBottomOf="@id/node_step_1"
+                        app:layout_constraintEnd_toStartOf="@id/node_step_4"
+                        app:layout_constraintStart_toEndOf="@id/node_step_3"
+                        app:layout_constraintTop_toTopOf="@id/node_step_1" />
+
+                    <!-- 节点 1 -->
+                    <View
+                        android:id="@+id/node_step_1"
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:background="@drawable/bg_step_dot_active"
+                        app:layout_constraintEnd_toStartOf="@id/node_step_2"
+                        app:layout_constraintHorizontal_chainStyle="spread_inside"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <!-- 节点 2 -->
+                    <View
+                        android:id="@+id/node_step_2"
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:background="@drawable/bg_step_dot_active"
+                        app:layout_constraintBottom_toBottomOf="@id/node_step_1"
+                        app:layout_constraintEnd_toStartOf="@id/node_step_3"
+                        app:layout_constraintStart_toEndOf="@id/node_step_1"
+                        app:layout_constraintTop_toTopOf="@id/node_step_1" />
+
+                    <!-- 节点 3 -->
+                    <View
+                        android:id="@+id/node_step_3"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:background="@drawable/bg_step_dot_active"
+                        app:layout_constraintBottom_toBottomOf="@id/node_step_1"
+                        app:layout_constraintEnd_toStartOf="@id/node_step_4"
+                        app:layout_constraintStart_toEndOf="@id/node_step_2"
+                        app:layout_constraintTop_toTopOf="@id/node_step_1" />
+
+                    <!-- 节点 4 -->
+                    <View
+                        android:id="@+id/node_step_4"
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:background="@drawable/bg_step_dot_inactive"
+                        app:layout_constraintBottom_toBottomOf="@id/node_step_1"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/node_step_3"
+                        app:layout_constraintTop_toTopOf="@id/node_step_1" />
+
+                    <!-- 4 段式文字标签 -->
+                    <TextView
+                        android:id="@+id/tv_step_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:paddingVertical="2dp"
+                        android:text="已下单"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/node_step_1" />
+
+                    <TextView
+                        android:id="@+id/tv_step_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="2dp"
+                        android:text="商家备餐"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        app:layout_constraintEnd_toEndOf="@id/node_step_2"
+                        app:layout_constraintStart_toStartOf="@id/node_step_2"
+                        app:layout_constraintTop_toTopOf="@id/tv_step_1" />
+
+                    <TextView
+                        android:id="@+id/tv_step_3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="2dp"
+                        android:text="配送中"
+                        android:textColor="@color/brand_orange"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="@id/node_step_3"
+                        app:layout_constraintStart_toStartOf="@id/node_step_3"
+                        app:layout_constraintTop_toTopOf="@id/tv_step_1" />
+
+                    <TextView
+                        android:id="@+id/tv_step_4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="2dp"
+                        android:text="已送达"
+                        android:textColor="@color/text_tertiary"
+                        android:textSize="12sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/tv_step_1" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 3. 骑手信息卡片 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/card_rider_info"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="14dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:elevation="2dp"
+                android:padding="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_order_status">
+
+                <ImageView
+                    android:id="@+id/iv_rider_avatar"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:contentDescription="骑手头像"
+                    android:src="@drawable/ic_rider_avatar"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tv_rider_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="林晓峰"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toEndOf="@id/iv_rider_avatar"
+                    app:layout_constraintTop_toTopOf="@id/iv_rider_avatar" />
+
+                <!-- 评分标签 -->
+                <TextView
+                    android:id="@+id/tv_rider_rating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_tag_amber"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="2dp"
+                    android:text="★ 4.9 超赞骑手"
+                    android:textColor="@color/accent_amber"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_rider_name"
+                    app:layout_constraintStart_toEndOf="@id/tv_rider_name"
+                    app:layout_constraintTop_toTopOf="@id/tv_rider_name" />
+
+                <!-- 准时率与健康标签 -->
+                <TextView
+                    android:id="@+id/tv_rider_safety_tag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_tag_green"
+                    android:paddingHorizontal="7dp"
+                    android:paddingVertical="2dp"
+                    android:text="准时率 99.6% · 餐箱已消毒"
+                    android:textColor="@color/accent_green"
+                    android:textSize="11sp"
+                    app:layout_constraintStart_toStartOf="@id/tv_rider_name"
+                    app:layout_constraintTop_toBottomOf="@id/tv_rider_name" />
+
+                <!-- 快捷操作按钮行：打赏 + 联系骑手 -->
+                <LinearLayout
+                    android:id="@+id/ll_rider_actions"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/iv_rider_avatar">
+
+                    <LinearLayout
+                        android:id="@+id/btn_tip_rider"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_outline_pill"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:contentDescription="打赏"
+                            android:src="@drawable/ic_gift_tip" />
+
+                        <TextView
+                            android:id="@+id/tv_tip_btn_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:text="打赏骑手"
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btn_call_rider"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1.2"
+                        android:background="@drawable/bg_btn_primary_pill"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:contentDescription="联系骑手"
+                            android:src="@drawable/ic_phone_call" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:text="联系骑手"
+                            android:textColor="@color/text_white"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 内嵌快捷打赏选择面板（默认折叠） -->
+                <LinearLayout
+                    android:id="@+id/ll_tip_selector"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_fee_detail_box"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ll_rider_actions"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="温暖鼓励，金额将 100% 转入骑手钱包"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/chip_tip_2"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_tip_chip_selected"
+                            android:gravity="center"
+                            android:text="¥2"
+                            android:textColor="@color/brand_orange"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/chip_tip_5"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_tip_chip_normal"
+                            android:gravity="center"
+                            android:text="¥5"
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/chip_tip_8"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_marginEnd="10dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_tip_chip_normal"
+                            android:gravity="center"
+                            android:text="¥8"
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/btn_confirm_tip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="34dp"
+                            android:background="@drawable/bg_btn_primary_pill"
+                            android:gravity="center"
+                            android:paddingHorizontal="16dp"
+                            android:text="确认打赏"
+                            android:textColor="@color/text_white"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 4. 餐品明细与费用卡片 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/card_food_details"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="14dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:elevation="2dp"
+                android:padding="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_rider_info">
+
+                <!-- 店铺头部 -->
+                <ImageView
+                    android:id="@+id/iv_store_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="店铺图标"
+                    android:src="@drawable/ic_store"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_store_name"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/tv_store_name" />
+
+                <TextView
+                    android:id="@+id/tv_store_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="炙味炭火烧肉饭（科技园旗舰店）"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/iv_store_icon"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@+id/divider_store"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@color/divider_line"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_store_name" />
+
+                <!-- 4 道餐品动态列表容器 -->
+                <LinearLayout
+                    android:id="@+id/ll_food_list"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:orientation="vertical"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/divider_store" />
+
+                <View
+                    android:id="@+id/divider_fees"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@color/divider_line"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ll_food_list" />
+
+                <!-- 基础配送费常驻行 -->
+                <TextView
+                    android:id="@+id/tv_delivery_fee_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="准时达配送费"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/divider_fees" />
+
+                <TextView
+                    android:id="@+id/tv_delivery_fee_brief"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="¥3.50"
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_delivery_fee_label"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/tv_delivery_fee_label" />
+
+                <!-- 展开/收起详细费用触发器 -->
+                <LinearLayout
+                    android:id="@+id/ll_fee_toggle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_delivery_fee_label">
+
+                    <TextView
+                        android:id="@+id/tv_fee_toggle_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="展开完整费用与优惠明细"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
+
+                    <ImageView
+                        android:id="@+id/iv_fee_chevron"
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_marginStart="4dp"
+                        android:contentDescription="展开箭头"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- 可展开的详细费用明细面板 -->
+                <LinearLayout
+                    android:id="@+id/ll_fee_detail_container"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_fee_detail_box"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ll_fee_toggle"
+                    tools:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="餐品小计（共4件）"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_detail_subtotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="¥92.50"
+                            android:textColor="@color/text_primary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="环保保温打包费"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_detail_pack_fee"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="¥2.00"
+                            android:textColor="@color/text_primary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="店铺满减优惠"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_detail_store_promo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="-¥12.00"
+                            android:textColor="@color/brand_orange"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="尊享会员无门槛红包"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_detail_vip_coupon"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="-¥5.00"
+                            android:textColor="@color/brand_orange"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ll_detail_tip_row"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="骑手暖心打赏"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_detail_tip_amount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="¥0.00"
+                            android:textColor="@color/text_primary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/divider_total"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@color/divider_line"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ll_fee_detail_container" />
+
+                <!-- 底部实付总计栏 -->
+                <TextView
+                    android:id="@+id/tv_discount_summary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="已优惠 ¥17.00"
+                    android:textColor="@color/brand_orange"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_total_paid"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/tv_total_paid" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:text="实付"
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp"
+                    app:layout_constraintBaseline_toBaselineOf="@id/tv_total_paid"
+                    app:layout_constraintEnd_toStartOf="@id/tv_total_paid" />
+
+                <TextView
+                    android:id="@+id/tv_total_paid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="¥81.00"
+                    android:textColor="@color/text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/divider_total" />
+
+                <!-- 订单编号信息 -->
+                <TextView
+                    android:id="@+id/tv_order_meta"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="订单编号：2026120188392041  ·  在线支付"
+                    android:textColor="@color/text_tertiary"
+                    android:textSize="11sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_total_paid" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- 顶部悬浮导航栏（返回 & 客服） -->
+    <ImageButton
+        android:id="@+id/btn_back"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_circle_translucent"
+        android:contentDescription="返回"
+        android:elevation="4dp"
+        android:src="@drawable/ic_arrow_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btn_customer_service"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_circle_translucent"
+        android:contentDescription="联系客服"
+        android:elevation="4dp"
+        android:src="@drawable/ic_headset"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

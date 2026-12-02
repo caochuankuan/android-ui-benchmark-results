@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_root">#F6EFEF</color>
+    <color name="bg_card">#FBF7F7</color>
+    <color name="bg_top_bar">#F1ECEC</color>
+    <color name="chip_bg">#F0E9E9</color>
+    <color name="chip_bg_active">#8B4B9E</color>
+    <color name="text_dark">#3B3234</color>
+    <color name="text_secondary">#6E6467</color>
+    <color name="purple_primary">#8B4B9E</color>
+    <color name="purple_knob">#7C3F8F</color>
+    <color name="purple_pill_bg">#EBDDEE</color>
+    <color name="purple_pill_text">#8B4B9E</color>
+    <color name="track_top">#E3DBDB</color>
+    <color name="track_bottom">#F0E9E9</color>
+    <color name="power_bg">#332E30</color>
+    <color name="dot_dark">#4A4446</color>
+    <color="dot_inactive">#D8CFCF</color>
+    <color="arc_bg">#E5DCDC</color>
+    <color="white">#FFFFFF</color>
+    <color="switch_off_track">#E0D8D8</color>
+</resources>

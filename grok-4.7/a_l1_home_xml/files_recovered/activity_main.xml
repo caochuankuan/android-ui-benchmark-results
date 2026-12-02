@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    tools:context=".MainActivity">
+    <!-- Yellow Header -->
+    <View
+        android:id="@+id/headerView"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="@drawable/header_background"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <!-- PixelMusic Logo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PixelMusic"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/headerView"
+        app:layout_constraintStart_toStartOf="@id/headerView"
+        app:layout_constraintBottom_toBottomOf="@id/headerView"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="20dp" />
+    <!-- Cloud icon -->
+    <TextView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:text="☁️"
+        app:layout_constraintTop_toTopOf="@id/headerView"
+        app:layout_constraintEnd_toStartOf="@id/gearIcon"
+        app:layout_constraintBottom_toBottomOf="@id/headerView"
+        android:layout_marginEnd="16dp"
+        android:textSize="20sp" />
+    <!-- Gear icon -->
+    <TextView
+        android:id="@+id/gearIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:text="⚙️"
+        app:layout_constraintTop_toTopOf="@id/headerView"
+        app:layout_constraintEnd_toEndOf="@id/headerView"
+        app:layout_constraintBottom_toBottomOf="@id/headerView"
+        android:layout_marginEnd="16dp"
+        android:textSize="20sp" />
+    <!-- Greeting Text -->
+    <TextView
+        android:id="@+id/greetingText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Glad to see you, Yo! ANSHU 🍕"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        app:layout_constraintTop_toBottomOf="@id/headerView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="20dp" />
+    <!-- Quick Picks Title -->
+    <TextView
+        android:id="@+id/quickPicksTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quick Picks"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/greetingText"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="16dp" />
+    <!-- Quick Picks Arrow -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="→"
+        android:textSize="18sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintTop_toBottomOf="@id/greetingText"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp" />
+    <!-- Quick Picks RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/quickPicksRv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintTop_toBottomOf="@id/quickPicksTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" />
+    <!-- Your Mix Title -->
+    <TextView
+        android:id="@+id/yourMixTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Mix"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/quickPicksRv"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp" />
+    <!-- Refresh Button -->
+    <View
+        android:id="@+id/refreshButton"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/green_circle"
+        app:layout_constraintTop_toBottomOf="@id/yourMixTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="20dp" />
+    <!-- Your Mix Card -->
+    <View
+        android:id="@+id/yourMixCardView"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:background="@drawable/rounded_card"
+        app:layout_constraintTop_toBottomOf="@id/yourMixTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" />
+    <!-- DAILY MIX Title -->
+    <TextView
+        android:id="@+id/dailyMixTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DAILY MIX"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/yourMixCardView"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp" />
+    <!-- DAILY MIX Subtitle -->
+    <TextView
+        android:id="@+id/dailyMixSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Based on History"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintTop_toBottomOf="@id/dailyMixTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp" />
+    <!-- DAILY MIX RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/dailyMixRv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintTop_toBottomOf="@id/dailyMixSubtitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

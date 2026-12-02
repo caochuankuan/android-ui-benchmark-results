@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_horizontal_padding">15dp</dimen>
+    <dimen name="toolbar_height">40dp</dimen>
+    <dimen name="preset_height">57dp</dimen>
+    <dimen name="equalizer_panel_height">304dp</dimen>
+    <dimen name="effect_card_width">115dp</dimen>
+    <dimen name="effect_card_height">170dp</dimen>
+</resources>

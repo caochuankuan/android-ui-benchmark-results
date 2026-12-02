@@ -1,0 +1,31 @@
+{
+  "model": "claude-fable-5-2",
+  "task_id": "b_l3_finance_xml",
+  "track": "B",
+  "title": "L3 个人资产与理财仪表盘",
+  "framework": "xml",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 51.28,
+  "finish_reason": "length",
+  "prompt_tokens": 745,
+  "completion_tokens": 8192,
+  "saved_files": [
+    "res__values__colors.xml",
+    "res__values__strings.xml",
+    "res__drawable__bg_card.xml",
+    "res__drawable__bg_card_elevated.xml",
+    "res__drawable__bg_gradient_accent.xml",
+    "res__drawable__bg_action_button.xml",
+    "res__drawable__bg_tab_selected.xml",
+    "res__drawable__bg_tab_unselected.xml",
+    "res__drawable__bg_risk_badge.xml",
+    "res__drawable__ic_eye_open.xml",
+    "res__drawable__ic_eye_closed.xml"
+  ],
+  "code_blocks": 11,
+  "total_chars": 19127,
+  "total_code_chars": 5530,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

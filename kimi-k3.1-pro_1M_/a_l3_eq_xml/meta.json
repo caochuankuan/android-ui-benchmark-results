@@ -1,0 +1,11 @@
+{
+  "model": "kimi-k3.1-pro[1M]",
+  "task_id": "a_l3_eq_xml",
+  "track": "A",
+  "title": "L3 Equalizer 频段与波浪旋钮",
+  "framework": "xml",
+  "image_file": "modern_l3_equalizer.png",
+  "status": "error",
+  "error": "HTTP 403: {\"error\":{\"message\":\"This API key is not allowed to use model kimi-k3.1-pro[1M]. Edit the key's allowed models in the console.\",\"type\":\"model_not_allowed\",\"code\":403},\"trace_id\":\"f927bc85-1a8b-4be5-920c-07ad53959490\"}",
+  "elapsed_sec": 1.37
+}

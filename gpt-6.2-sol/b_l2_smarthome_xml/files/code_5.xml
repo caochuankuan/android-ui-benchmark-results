@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#F5F6F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#182822</color>
+    <color name="muted">#4D6157</color>
+    <color name="outline">#D9E1DA</color>
+    <color name="pine">#173F35</color>
+    <color name="accent">#17664F</color>
+    <color name="mint">#D5EDE1</color>
+    <color name="lime">#E3EDAE</color>
+    <color name="press">#2417664F</color>
+    <color name="press_light">#30FFFFFF</color>
+</resources>

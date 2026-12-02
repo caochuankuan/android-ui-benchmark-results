@@ -1,0 +1,6 @@
+<resources>
+    <color name="ink">#182D29</color><color name="muted">#586D68</color>
+    <color name="brand">#12564C</color><color name="mint">#B9EFE0</color>
+    <color name="gain">#AA383C</color><color name="loss">#137257</color>
+    <color name="cash">#258578</color><color name="bond">#BC812B</color><color name="equity">#5877BC</color>
+</resources>

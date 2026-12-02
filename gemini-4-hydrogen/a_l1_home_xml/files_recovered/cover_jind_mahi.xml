@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- 天空暖霞背景 -->
+    <path
+        android:fillColor="#F0D0B0"
+        android:pathData="M0,0H140V60H0Z" />
+    <!-- 远山/林线 -->
+    <path
+        android:fillColor="#9B7542"
+        android:pathData="M0,45 Q35,32 70,42 T140,38 L140,65 L0,65 Z" />
+    <!-- 金黄麦田/花田 -->
+    <path
+        android:fillColor="#D99C2B"
+        android:pathData="M0,55H140V140H0Z" />
+    <path
+        android:fillColor="#E9B742"
+        android:pathData="M0,78 Q45,65 95,82 T140,75 L140,140 L0,140 Z" />
+    <!-- 人物剪影轮廓 -->
+    <path
+        android:fillColor="#A46444"
+        android:pathData="M36,68 C48,68 58,78 58,95 C58,112 66,125 60,135 L20,135 C18,112 24,78 36,68 Z" />
+    <path
+        android:fillColor="#C68863"
+        android:pathData="M34,56 C41,56 46,62 46,70 C46,78 40,84 34,84 C27,84 22,78 22,70 C22,62 27,56 34,56 Z" />
+    <path
+        android:fillColor="#8C5932"
+        android:pathData="M72,112 Q88,104 102,114 L96,134 L76,134 Z" />
+</vector>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:paddingVertical="14dp">
+
+    <!-- 产品名称 -->
+    <TextView
+        android:id="@+id/tvProductName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvHoldingAmount"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="安盈纯债30天持有A" />
+
+    <!-- 风险标签 -->
+    <TextView
+        android:id="@+id/tvRiskTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_risk_tag"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvProductName"
+        tools:backgroundTint="@color/risk_medium_low_bg"
+        tools:text="R2 中低风险"
+        tools:textColor="@color/risk_medium_low_text" />
+
+    <!-- 资产类别副标 -->
+    <TextView
+        android:id="@+id/tvCategoryTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:textColor="@color/text_tertiary"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toBottomOf="@id/tvRiskTag"
+        app:layout_constraintStart_toEndOf="@id/tvRiskTag"
+        app:layout_constraintTop_toTopOf="@id/tvRiskTag"
+        tools:text="固收" />
+
+    <!-- 持有金额 -->
+    <TextView
+        android:id="@+id/tvHoldingAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="14dp"
+        android:fontFeatureSettings="tnum"
+        android:gravity="end"
+        android:minWidth="86dp"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tvProductName"
+        app:layout_constraintEnd_toStartOf="@id/tvDailyProfit"
+        app:layout_constraintTop_toTopOf="@id/tvProductName"
+        tools:text="145,200.00" />
+
+    <!-- 占比提示 -->
+    <TextView
+        android:id="@+id/tvHoldingShare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFeatureSettings="tnum"
+        android:textColor="@color/text_tertiary"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toBottomOf="@id/tvRiskTag"
+        app:layout_constraintEnd_toEndOf="@id/tvHoldingAmount"
+        app:layout_constraintTop_toTopOf="@id/tvRiskTag"
+        tools:text="占比 39.4%" />
+
+    <!-- 最新日收益 -->
+    <TextView
+        android:id="@+id/tvDailyProfit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFeatureSettings="tnum"
+        android:gravity="end"
+        android:minWidth="78dp"
+        android:textColor="@color/profit_up"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tvProductName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvProductName"
+        tools:text="+168.40" />
+
+    <!-- 最新日收益率 -->
+    <TextView
+        android:id="@+id/tvDailyRate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_risk_tag"
+        android:fontFeatureSettings="tnum"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="1dp"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tvRiskTag"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvRiskTag"
+        tools:backgroundTint="@color/profit_up_bg"
+        tools:text="+0.12%"
+        tools:textColor="@color/profit_up" />
+
+    <!-- 底部分隔线 -->
+    <View
+        android:id="@+id/itemDivider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="@color/divider_subtle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvRiskTag" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

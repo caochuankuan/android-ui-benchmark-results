@@ -1,0 +1,11 @@
+{
+  "model": "grok-4.7",
+  "task_id": "a_l3_eq_xml",
+  "track": "A",
+  "title": "L3 Equalizer 频段与波浪旋钮",
+  "framework": "xml",
+  "image_file": "modern_l3_equalizer.png",
+  "status": "error",
+  "error": "HTTP 504: {\"error\":{\"message\":\"请求超时\",\"type\":\"timeout\",\"code\":504},\"trace_id\":\"02624787-71ff-4808-999e-7f8f0e04a600\"}",
+  "elapsed_sec": 244.01
+}

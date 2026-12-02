@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#75A08E</color>
+    <color name="panel_background">#9CC0AD</color>
+    <color name="cover_background">#557166</color>
+    <color name="cover_deep">#294E42</color>
+    <color name="cover_mid">#789386</color>
+    <color name="cover_light">#A0B8A7</color>
+    <color name="dark_green">#075C43</color>
+    <color name="dark_green_pressed">#064D39</color>
+    <color name="light_blue">#B4D2ED</color>
+    <color name="light_blue_pressed">#A5C7E6</color>
+    <color name="button_fill">#F1F5F3</color>
+    <color name="button_fill_pressed">#E2EBE7</color>
+    <color name="button_stroke">#F7FBF9</color>
+    <color name="black">#050A08</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

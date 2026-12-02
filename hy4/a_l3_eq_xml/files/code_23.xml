@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/tvGain"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_gain"
+        android:gravity="center"
+        android:textColor="@color/purple_primary"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        tools:text="+4" />
+
+    <FrameLayout
+        android:id="@+id/trackContainer"
+        android:layout_width="36dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="8dp">
+
+        <View
+            android:id="@+id/viewTrack"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_slider_track" />
+
+        <View
+            android:id="@+id/viewProgress"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/bg_slider_progress" />
+
+        <ImageView
+            android:id="@+id/ivThumb"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="78dp"
+            android:src="@drawable/ic_thumb" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvFreq"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/text_gray"
+        android:textSize="10sp"
+        tools:text="125Hz" />
+
+</LinearLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- 暖雾天空 -->
+    <path
+        android:fillColor="#EAD3B8"
+        android:pathData="M0,0H140V56H0Z" />
+    <!-- 远景树木与田野地平线 -->
+    <path
+        android:fillColor="#9E7E53"
+        android:pathData="M0,42Q38,36 78,44T140,40V62H0Z" />
+    <!-- 金黄色油菜花海 -->
+    <path
+        android:fillColor="#DF9B1B"
+        android:pathData="M0,52H140V140H0Z" />
+    <path
+        android:fillColor="#F0B92B"
+        android:pathData="M0,58Q35,50 75,60T140,56V110Q95,118 45,106T0,114Z" />
+    <!-- 田间小径 -->
+    <path
+        android:fillColor="#D9AD7C"
+        android:pathData="M95,62Q118,86 140,95V140H65Q88,110 95,62Z" />
+    <!-- 人物剪影与披肩细节 -->
+    <path
+        android:fillColor="#B86B43"
+        android:pathData="M48,65C56,65 62,74 65,86L76,118C56,128 32,128 24,116L34,82C37,71 42,65 48,65Z" />
+    <path
+        android:fillColor="#D18E68"
+        android:pathData="M46,66C52,66 56,74 58,88L50,122C36,122 28,116 28,106L36,78C39,70 42,66 46,66Z" />
+    <!-- 竹篮 -->
+    <path
+        android:fillColor="#8C4A20"
+        android:pathData="M72,108H110C108,123 98,128 89,128C79,128 74,121 72,108Z" />
+    <path
+        android:fillColor="#6D7A24"
+        android:pathData="M74,104Q91,94 108,105Z" />
+</vector>

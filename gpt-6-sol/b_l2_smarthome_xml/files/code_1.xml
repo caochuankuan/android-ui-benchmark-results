@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F4F7F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="forest">#183D3A</color>
+    <color name="forest_soft">#2B514D</color>
+    <color name="ink">#19312F</color>
+    <color name="muted">#71817E</color>
+    <color name="line">#E4EBE8</color>
+    <color name="control_idle">#EDF2F0</color>
+    <color name="coral">#F28B70</color>
+    <color name="coral_dark">#A84931</color>
+    <color name="white">#FFFFFF</color>
+</resources>

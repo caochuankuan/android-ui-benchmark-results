@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#0E1420</color>
+    <color name="card_bg">#1A2233</color>
+    <color name="card_bg_active">#22304A</color>
+    <color name="primary">#4FC3F7</color>
+    <color name="primary_dark">#1E6E92</color>
+    <color name="accent_amber">#FFB74D</color>
+    <color name="text_primary">#F2F6FA</color>
+    <color name="text_secondary">#8FA3BF</color>
+    <color name="divider">#26314A</color>
+    <color name="danger">#EF5350</color>
+    <color name="good">#66BB6A</color>
+    <color name="scene_normal_bg">#1E2840</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black40">#66000000</color>
+</resources>

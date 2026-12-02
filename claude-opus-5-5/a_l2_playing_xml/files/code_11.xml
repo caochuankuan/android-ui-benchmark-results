@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 底色：湿地暮绿 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#3C6E5D"
+                android:endColor="#12302A"
+                android:startColor="#7CA890" />
+        </shape>
+    </item>
+
+    <!-- 右侧树影 -->
+    <item
+        android:width="150dp"
+        android:height="150dp"
+        android:end="4dp"
+        android:gravity="top|end"
+        android:top="4dp">
+        <shape android:shape="oval">
+            <solid android:color="#4D1B3F36" />
+        </shape>
+    </item>
+
+    <!-- 左侧树影 -->
+    <item
+        android:width="110dp"
+        android:height="110dp"
+        android:gravity="top|start"
+        android:start="8dp"
+        android:top="32dp">
+        <shape android:shape="oval">
+            <solid android:color="#334F8574" />
+        </shape>
+    </item>
+
+    <!-- 地面倒影 -->
+    <item
+        android:width="320dp"
+        android:height="90dp"
+        android:bottom="6dp"
+        android:gravity="bottom|center_horizontal">
+        <shape android:shape="oval">
+            <solid android:color="#33122E28" />
+        </shape>
+    </item>
+
+    <!-- 粉色人影 -->
+    <item
+        android:width="18dp"
+        android:height="52dp"
+        android:gravity="center">
+        <shape android:shape="rectangle">
+            <corners android:radius="9dp" />
+            <solid android:color="@color/art_pink" />
+        </shape>
+    </item>
+
+</layer-list>

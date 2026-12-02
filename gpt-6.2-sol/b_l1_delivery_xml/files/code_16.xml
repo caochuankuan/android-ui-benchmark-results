@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:id="@+id/order_scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:scrollbars="none"
+        app:layout_constraintWidth_max="600dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TrackHeading"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="订单追踪"
+                        android:textSize="24sp" />
+
+                    <TextView
+                        android:id="@+id/order_number"
+                        style="@style/TrackCaption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="订单 #0528" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/stage_button"
+                    style="@style/TrackButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="配送节点" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="216dp"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_mint"
+                android:clipToOutline="true">
+
+                <com.example.deliverytrack.DeliveryMapView
+                    android:id="@+id/delivery_map"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="yes" />
+
+                <TextView
+                    style="@style/TrackCaption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top|start"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/bg_card"
+                    android:paddingStart="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="4dp"
+                    android:text="模拟定位"
+                    android:textColor="@color/brand_dark" />
+            </FrameLayout>
+
+            <LinearLayout
+                style="@style/TrackCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingEnd="8dp">
+
+                        <TextView
+                            android:id="@+id/status_title"
+                            style="@style/TrackHeading"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:accessibilityLiveRegion="polite"
+                            android:textSize="22sp"
+                            tools:text="骑手配送中" />
+
+                        <TextView
+                            android:id="@+id/status_detail"
+                            style="@style/TrackCaption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            tools:text="骑手已取餐，正在前往收货点" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_mint"
+                        android:backgroundTint="@color/peach"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:paddingStart="10dp"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="6dp">
+
+                        <TextView
+                            android:id="@+id/countdown"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="monospace"
+                            android:textColor="@color/eta"
+                            android:textSize="25sp"
+                            android:textStyle="bold"
+                            tools:text="18:00" />
+
+                        <TextView
+                            android:id="@+id/eta_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:textColor="@color/eta"
+                            android:textSize="12sp"
+                            tools:text="预计 12:48 送达" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="17dp"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <TextView android:id="@+id/step_placed" style="@style/TrackStep" android:text="已下单" />
+                    <TextView android:id="@+id/step_preparing" style="@style/TrackStep" android:text="商家备餐" />
+                    <TextView android:id="@+id/step_delivering" style="@style/TrackStep" android:text="配送中" />
+                    <TextView android:id="@+id/step_delivered" style="@style/TrackStep" android:text="已送达" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/TrackCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_mint"
+                        android:importantForAccessibility="no"
+                        android:scaleType="center"
+                        android:src="@drawable/ic_avatar" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/rider_name"
+                            style="@style/TrackHeading"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="周师傅" />
+
+                        <TextView
+                            style="@style/TrackCaption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="本单配送骑手" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/rider_rating"
+                        style="@style/TrackCaption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_mint"
+                        android:backgroundTint="@color/yellow"
+                        android:paddingStart="8dp"
+                        android:paddingTop="4dp"
+                        android:paddingEnd="8dp"
+                        android:paddingBottom="4dp"
+                        android:textColor="@color/yellow_ink"
+                        tools:text="评分 4.9" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/contact_button"
+                        style="@style/TrackButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:drawableStart="@drawable/ic_message"
+                        android:text="联系骑手" />
+
+                    <Button
+                        android:id="@+id/tip_button"
+                        style="@style/TrackButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:drawableStart="@drawable/ic_tip"
+                        android:text="打赏" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/TrackCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:id="@+id/store_name"
+                    style="@style/TrackHeading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="禾日小馆 · 梧桐路店" />
+
+                <TextView
+                    android:id="@+id/order_summary"
+                    style="@style/TrackCaption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginBottom="6dp"
+                    tools:text="4 种餐品 · 共 5 件" />
+
+                <include android:id="@+id/food_one" layout="@layout/item_food" />
+                <include android:id="@+id/food_two" layout="@layout/item_food" />
+                <include android:id="@+id/food_three" layout="@layout/item_food" />
+                <include android:id="@+id/food_four" layout="@layout/item_food" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/line"
+                    android:importantForAccessibility="no" />
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:shrinkColumns="0"
+                    android:stretchColumns="0">
+
+                    <TableRow>
+                        <TextView style="@style/FeeLabel" android:text="配送费" />
+                        <TextView
+                            android:id="@+id/delivery_fee"
+                            style="@style/FeeValue"
+                            tools:text="¥4.00" />
+                    </TableRow>
+
+                    <TableRow android:id="@+id/subtotal_row" android:visibility="gone" tools:visibility="visible">
+                        <TextView style="@style/FeeLabel" android:text="餐品小计" />
+                        <TextView android:id="@+id/subtotal" style="@style/FeeValue" tools:text="¥66.00" />
+                    </TableRow>
+
+                    <TableRow android:id="@+id/discount_row" android:visibility="gone" tools:visibility="visible">
+                        <TextView style="@style/FeeLabel" android:text="店铺优惠" />
+                        <TextView android:id="@+id/discount" style="@style/FeeValue" tools:text="−¥8.00" />
+                    </TableRow>
+
+                    <TableRow android:id="@+id/tip_row" android:visibility="gone">
+                        <TextView style="@style/FeeLabel" android:text="骑手打赏" />
+                        <TextView android:id="@+id/tip_fee" style="@style/FeeValue" tools:text="¥5.00" />
+                    </TableRow>
+                </TableLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingEnd="8dp">
+
+                        <TextView
+                            android:id="@+id/paid_label"
+                            style="@style/TrackCaption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="实付总价" />
+
+                        <TextView
+                            android:id="@+id/paid_total"
+                            style="@style/TrackHeading"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:accessibilityLiveRegion="polite"
+                            android:textColor="@color/brand_dark"
+                            android:textSize="22sp"
+                            tools:text="¥62.00" />
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/fee_toggle"
+                        style="@style/TrackButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableEnd="@drawable/ic_expand"
+                        android:text="费用明细"
+                        tools:text="收起明细" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

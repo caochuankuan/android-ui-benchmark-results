@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面 -->
+    <color name="bg_page">#FBF8F1</color>
+    <color name="text_primary">#121212</color>
+    <color name="text_secondary">#7B7770</color>
+    <color name="divider">#EDEAE4</color>
+
+    <!-- 品牌 / 顶部 -->
+    <color name="logo_bg">#C3E4A4</color>
+    <color name="logo_ink">#1F2B14</color>
+    <color name="logo_accent">#E9A33C</color>
+    <color name="circle_dark">#14261B</color>
+    <color name="circle_light">#ECE8DF</color>
+
+    <!-- Your Mix -->
+    <color name="circle_green">#B9E2AC</color>
+    <color name="icon_deep_green">#14532D</color>
+
+    <!-- Daily Mix 卡片 -->
+    <color name="daily_container">#EFEBE3</color>
+    <color name="daily_grad_start">#38460F</color>
+    <color name="daily_grad_end">#5F7122</color>
+    <color name="daily_sub">#CCD9A7</color>
+
+    <!-- 封面 Mock 色 -->
+    <color name="cover1_start">#D8AC4A</color>
+    <color name="cover1_end">#7C5E1B</color>
+    <color name="cover2_start">#B03A2E</color>
+    <color name="cover2_end">#6E1F16</color>
+    <color name="cover2_border">#2E5B32</color>
+    <color name="cover3_start">#333333</color>
+    <color name="cover3_end">#0D0D0D</color>
+    <color name="cover4_start">#3E3160</color>
+    <color name="cover4_end">#191228</color>
+
+    <color name="thumb_attach">#C0392B</color>
+    <color name="thumb_2">#1B2A38</color>
+    <color name="thumb_3">#4A1F5C</color>
+
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#F5F6F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#EEF2ED</color>
+    <color name="forest">#244E42</color>
+    <color name="forest_dark">#193A31</color>
+    <color name="mint">#D9E8D9</color>
+    <color name="mint_text">#E3EEE4</color>
+    <color name="text_primary">#202D27</color>
+    <color name="text_secondary">#66746B</color>
+    <color name="outline">#DCE3DA</color>
+    <color name="disabled">#A5AFA7</color>
+    <color name="ripple">#26244E42</color>
+    <color name="transparent">#00000000</color>
+</resources>

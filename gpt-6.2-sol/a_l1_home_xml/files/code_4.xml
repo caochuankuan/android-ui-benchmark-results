@@ -1,0 +1,20 @@
+<resources>
+    <color name="page">#F9F7ED</color>
+    <color name="ink">#1C1A13</color>
+    <color name="secondary">#59574D</color>
+    <color name="yellow">#F8EDBA</color>
+    <color name="olive">#655510</color>
+    <color name="soft">#EAE7DC</color>
+    <color name="mint">#B8E4C0</color>
+    <color name="mint_ink">#163A26</color>
+    <color name="daily_left">#6D5E0C</color>
+    <color name="daily_right">#355D43</color>
+    <color name="daily_body">#F1EFE5</color>
+    <color name="row">#F6F4EA</color>
+    <color name="cream">#FFFBE9</color>
+    <color name="cream_muted">#EFE4BD</color>
+    <color name="cover_gold">#F5C47B</color>
+    <color name="cover_rose">#EFACB5</color>
+    <color name="cover_blue">#A5BEC9</color>
+    <color name="cover_green">#BBD4AC</color>
+</resources>

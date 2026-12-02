@@ -1,0 +1,19 @@
+{
+  "model": "deepseek-flash-1017",
+  "task_id": "b_l3_finance_compose",
+  "track": "B",
+  "title": "L3 个人资产与理财仪表盘",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 175.09,
+  "finish_reason": "length",
+  "prompt_tokens": 409,
+  "completion_tokens": 32768,
+  "saved_files": [],
+  "code_blocks": 0,
+  "total_chars": 33536,
+  "total_code_chars": 0,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/DeviceCard">
+
+    <ImageView
+        style="@style/DeviceIcon"
+        android:src="@drawable/ic_purifier" />
+
+    <TextView
+        style="@style/DeviceTitle"
+        android:text="空气净化器" />
+
+    <Switch
+        android:id="@+id/switchPower"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:contentDescription="空气净化器电源"
+        android:showText="false"
+        android:text="已开启"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        tools:checked="true" />
+
+    <TextView
+        android:id="@+id/tvGear"
+        style="@style/DeviceValue"
+        android:layout_marginTop="0dp"
+        tools:text="自动" />
+
+    <TextView
+        android:id="@+id/tvGearDescription"
+        style="@style/SecondaryText"
+        tools:text="随空气质量调节" />
+
+    <Button
+        android:id="@+id/btnGear"
+        style="@style/ControlButton"
+        android:layout_marginTop="16dp"
+        android:contentDescription="切换空气净化器档位"
+        android:text="切换档位" />
+
+    <TextView
+        style="@style/SecondaryText"
+        android:layout_marginTop="12dp"
+        android:text="自动 / 低速 / 高速 / 睡眠" />
+
+</LinearLayout>

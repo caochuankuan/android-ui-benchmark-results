@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#FAF7FC</color>
+    <color name="bg_top_bar">#EFEAF2</color>
+    <color name="bg_card">#F3EEF6</color>
+    <color name="bg_circle_btn">#F8F4FB</color>
+    <color name="bg_chip_unselected">#FFFFFF</color>
+    <color name="bg_preset_badge">#E5DCEB</color>
+    <color name="bg_value_pill">#F2D2F7</color>
+
+    <color name="purple_primary">#7C4487</color>
+    <color name="purple_primary_disabled">#B89EC0</color>
+    <color name="slider_track_inactive">#E6DFE9</color>
+    <color name="knob_track_inactive">#DFD9E3</color>
+    <color name="knob_thumb_inactive">#49454F</color>
+
+    <color name="switch_track_off">#E6E0E9</color>
+    <color name="switch_outline_off">#79747E</color>
+    <color name="dot_inactive">#DDD6E1</color>
+
+    <color name="text_primary">#1D1B20</color>
+    <color name="text_secondary">#2B2330</color>
+    <color name="white">#FFFFFF</color>
+</resources>

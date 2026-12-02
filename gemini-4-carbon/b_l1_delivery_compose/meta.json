@@ -1,0 +1,19 @@
+{
+  "model": "gemini-4-carbon",
+  "task_id": "b_l1_delivery_compose",
+  "track": "B",
+  "title": "L1 外卖订单追踪页",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 136.26,
+  "finish_reason": "length",
+  "prompt_tokens": 461,
+  "completion_tokens": 8192,
+  "saved_files": [],
+  "code_blocks": 0,
+  "total_chars": 18608,
+  "total_code_chars": 0,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

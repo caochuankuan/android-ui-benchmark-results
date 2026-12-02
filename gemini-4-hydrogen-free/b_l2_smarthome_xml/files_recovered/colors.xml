@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Canvas & Surface -->
+    <color name="bg_canvas">#F4F6FA</color>
+    <color name="surface_card_active">#FFFFFF</color>
+    <color name="surface_card_inactive">#F8FAFC</color>
+    <color name="surface_bottom_bar">#FFFFFF</color>
+    <color name="surface_segment_track">#EEF2F6</color>
+
+    <!-- Hero Environment Card -->
+    <color name="hero_gradient_start">#24344D</color>
+    <color name="hero_gradient_end">#151E2E</color>
+    <color name="hero_divider">#2B3D5B</color>
+    <color name="hero_pill_bg">#2A3B57</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#18202C</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_on_dark_muted">#9FB0C7</color>
+
+    <!-- Borders & Dividers -->
+    <color name="border_subtle">#E5EAF2</color>
+    <color name="border_active_card">#D6E0F5</color>
+
+    <!-- Brand & Semantic Accents -->
+    <color name="accent_indigo">#3B5BDB</color>
+    <color name="accent_indigo_soft">#EDF2FF</color>
+
+    <!-- Device Functional Colors -->
+    <color name="light_amber">#F59E0B</color>
+    <color name="light_amber_soft">#FEF3C7</color>
+
+    <color name="ac_blue">#0EA5E9</color>
+    <color name="ac_blue_soft">#E0F2FE</color>
+
+    <color name="curtain_teal">#0D9488</color>
+    <color name="curtain_teal_soft">#CCFBF1</color>
+
+    <color name="purifier_emerald">#10B981</color>
+    <color name="purifier_emerald_soft">#D1FAE5</color>
+
+    <color name="status_good">#34D399</color>
+    <color name="danger_red">#EF4444</color>
+    <color name="danger_red_soft">#FEE2E2</color>
+
+    <!-- Controls -->
+    <color name="switch_track_off">#CBD5E1</color>
+    <color name="switch_track_on">#3B5BDB</color>
+    <color name="seekbar_track_bg">#E2E8F0</color>
+</resources>

@@ -1,0 +1,11 @@
+{
+  "model": "kimi-k3.1-pro[1M]",
+  "task_id": "a_l2_playing_compose",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "compose",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "error",
+  "error": "HTTP 403: {\"error\":{\"message\":\"This API key is not allowed to use model kimi-k3.1-pro[1M]. Edit the key's allowed models in the console.\",\"type\":\"model_not_allowed\",\"code\":403},\"trace_id\":\"13056415-1003-4489-a304-a4b6effd6852\"}",
+  "elapsed_sec": 2.73
+}

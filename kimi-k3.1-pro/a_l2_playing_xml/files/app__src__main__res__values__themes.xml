@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NowPlaying" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/control_green_top</item>
+        <item name="colorPrimaryDark">@color/control_green_bottom</item>
+        <item name="colorAccent">@color/control_green_top</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@color/screen_top</item>
+        <item name="android:navigationBarColor">@color/screen_bottom</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

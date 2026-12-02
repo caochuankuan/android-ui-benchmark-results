@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#1A1D2E</color>
+    <color name="bg_card">#242837</color>
+    <color name="bg_card_elevated">#2C3041</color>
+    
+    <color name="accent_primary">#4FACFE</color>
+    <color name="accent_secondary">#00F2FE</color>
+    
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9BA3B7</color>
+    <color name="text_tertiary">#5F6679</color>
+    
+    <color name="profit_up">#00D68F</color>
+    <color name="profit_down">#FF4F5A</color>
+    
+    <color name="asset_cash">#FFB84D</color>
+    <color name="asset_fixed">#667EEA</color>
+    <color name="asset_equity">#4FACFE</color>
+    
+    <color name="divider">#363A4D</color>
+    
+    <color name="risk_low">#00D68F</color>
+    <color name="risk_medium">#FFB84D</color>
+    <color name="risk_high">#FF4F5A</color>
+</resources>

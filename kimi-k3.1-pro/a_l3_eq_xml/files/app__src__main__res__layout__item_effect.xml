@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="122dp"
+    android:layout_height="180dp"
+    android:layout_marginEnd="14dp"
+    android:background="@drawable/bg_effect_card"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="4dp"
+    android:paddingBottom="12dp">
+
+    <FrameLayout
+        android:id="@+id/effectArcContainer"
+        android:layout_width="104dp"
+        android:layout_height="104dp">
+
+        <ImageView
+            android:id="@+id/ivArc"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="4dp"
+            android:contentDescription="Effect progress"
+            android:src="@drawable/ic_effect_arc" />
+
+        <TextView
+            android:id="@+id/tvPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="sans-serif"
+            android:includeFontPadding="false"
+            android:textColor="@color/effect_text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="29%" />
+
+        <View
+            android:id="@+id/viewDot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="top|start"
+            android:layout_marginStart="11dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/dot_effect_active" />
+
+        <ImageView
+            android:id="@+id/ivWave"
+            android:layout_width="16dp"
+            android:layout_height="62dp"
+            android:layout_gravity="top|start"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="24dp"
+            android:contentDescription="Bass waveform"
+            android:src="@drawable/ic_wave" />
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/ivToggle"
+        android:layout_width="36dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="4dp"
+        android:contentDescription="Effect switch"
+        android:scaleType="fitXY"
+        tools:src="@drawable/toggle_on" />
+
+    <TextView
+        android:id="@+id/tvEffectName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:textColor="@color/effect_text"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="Bass Boost" />
+</LinearLayout>

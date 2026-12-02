@@ -1,0 +1,19 @@
+{
+  "model": "claude-sonnet-5-5",
+  "task_id": "b_l3_finance_xml",
+  "track": "B",
+  "title": "L3 个人资产与理财仪表盘",
+  "framework": "xml",
+  "image_file": null,
+  "status": "empty",
+  "elapsed_sec": 257.63,
+  "finish_reason": "length",
+  "prompt_tokens": null,
+  "completion_tokens": null,
+  "saved_files": [],
+  "code_blocks": 0,
+  "total_chars": 0,
+  "total_code_chars": 0,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

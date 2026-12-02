@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+    <!-- 背景渐变 -->
+    <path android:pathData="M0,0h320v320H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="160"
+                android:endY="320"
+                android:startX="160"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#749C8C"
+                    android:offset="0" />
+                <item
+                    android:color="#4A6B5F"
+                    android:offset="0.58" />
+                <item
+                    android:color="#22362F"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 远景地平线与反光水面 -->
+    <path
+        android:fillColor="#273D35"
+        android:pathData="M0,210 Q160,198 320,212 L320,320 L0,320 Z" />
+    <path
+        android:fillColor="#48685B"
+        android:pathData="M0,224 Q160,218 320,226 L320,262 Q160,256 0,264 Z" />
+
+    <!-- 左侧小屋 -->
+    <path
+        android:fillColor="#4F7467"
+        android:pathData="M0,152 L44,122 L88,152 L88,205 L0,205 Z" />
+    <path
+        android:fillColor="#82A99A"
+        android:pathData="M0,148 L44,120 L88,148 L76,154 L44,132 L0,158 Z" />
+    <path
+        android:fillColor="#0E1714"
+        android:pathData="M42,162 C55,154 70,162 66,176 C62,188 46,188 40,176 Z" />
+
+    <!-- 左侧云朵树冠 -->
+    <path
+        android:fillColor="#557D6E"
+        android:pathData="M18,74 C12,56 38,44 52,58 C68,48 84,66 72,82 C80,96 62,110 44,102 C28,110 10,92 18,74 Z" />
+    <path
+        android:fillColor="#0B1310"
+        android:pathData="M34,68 C46,64 58,72 52,82 C44,86 30,80 34,68 Z" />
+
+    <!-- 右侧大树 -->
+    <path
+        android:fillColor="#416357"
+        android:pathData="M244,116 L266,116 L272,226 L238,226 Z" />
+    <path
+        android:fillColor="#6A9484"
+        android:pathData="M168,26 C188,6 226,12 242,32 C268,14 316,28 320,66 L320,136 C284,142 246,128 228,108 C204,114 178,94 188,70 C166,64 156,40 168,26 Z" />
+    <path
+        android:fillColor="#09110E"
+        android:pathData="M224,42 C248,36 278,52 272,78 C266,94 234,92 222,74 C214,62 214,46 224,42 Z" />
+    <path
+        android:fillColor="#0B1310"
+        android:pathData="M250,152 C260,150 264,174 256,184 C248,186 244,162 250,152 Z" />
+
+    <!-- 中心拥抱人物剪影（绿衣人 + 粉裙女孩） -->
+    <path
+        android:fillColor="#4C7365"
+        android:pathData="M156,82 C164,82 170,89 170,98 C170,104 166,109 166,114 L174,146 L172,216 L160,216 L158,164 L152,216 L142,216 L146,136 L144,102 C144,89 149,82 156,82 Z" />
+    <path
+        android:fillColor="#E981A0"
+        android:pathData="M148,102 C154,102 159,108 158,116 C157,122 152,126 154,138 L162,166 L124,166 L138,138 C134,128 136,114 142,106 Z" />
+    <path
+        android:fillColor="#F49CB5"
+        android:pathData="M138,166 L148,166 L152,218 L142,218 Z" />
+    <path
+        android:fillColor="#D8698A"
+        android:pathData="M130,166 L140,166 L142,216 L133,216 Z" />
+
+    <!-- 水面投影 -->
+    <path
+        android:fillColor="#66F49CB5"
+        android:pathData="M134,218 L158,218 L152,262 L138,262 Z" />
+</vector>

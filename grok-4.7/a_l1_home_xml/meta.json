@@ -1,0 +1,27 @@
+{
+  "model": "grok-4.7",
+  "task_id": "a_l1_home_xml",
+  "track": "A",
+  "title": "L1 PixelMusic 发现首页",
+  "framework": "xml",
+  "image_file": "modern_l1_music_home.png",
+  "status": "ok",
+  "elapsed_sec": 296.84,
+  "finish_reason": "stop",
+  "prompt_tokens": 681,
+  "completion_tokens": 17820,
+  "saved_files": [
+    "res__values__colors.xml",
+    "res__drawable__header_background.xml",
+    "res__drawable__green_circle.xml",
+    "res__drawable__rounded_card.xml",
+    "res__layout__quick_pick_item.xml",
+    "res__layout__daily_mix_item.xml",
+    "res__layout__activity_main.xml"
+  ],
+  "code_blocks": 8,
+  "total_chars": 15633,
+  "total_code_chars": 15281,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

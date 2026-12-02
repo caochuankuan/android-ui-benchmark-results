@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面主背景：暖米色 -->
+    <color name="bg_cream">#F9F5EA</color>
+
+    <!-- 顶部品牌胶囊 -->
+    <color name="brand_yellow">#F5EFA6</color>
+    <color name="brand_yellow_stroke">#E7DF92</color>
+    <color name="brand_yellow_deep">#EDE79B</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#111110</color>
+    <color name="text_secondary">#6E6C63</color>
+
+    <!-- 图标按钮 -->
+    <color name="icon_yellow">#F7D24A</color>
+    <color name="icon_dark">#1B1B19</color>
+
+    <!-- 通用 -->
+    <color name="white">#FFFFFF</color>
+    <color name="pill_grey">#E9E5D8</color>
+    <color name="mint">#B8E4C3</color>
+
+    <!-- 封面占位 -->
+    <color name="cover_placeholder">#E6E1D2</color>
+
+    <!-- Daily Mix 卡片 -->
+    <color name="daily_mix_sub">#D7D8B2</color>
+    <color name="card_cream">#FBF8EC</color>
+    <color name="track_grey">#EAE6D9</color>
+    <color name="thumb_dark">#3A3A38</color>
+</resources>

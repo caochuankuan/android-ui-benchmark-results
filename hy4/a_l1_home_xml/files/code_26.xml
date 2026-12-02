@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    tools:context=".MainActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_main"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="24dp"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <!-- ===== Top Bar ===== -->
+            <TextView
+                android:id="@+id/tvLogo"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_pill_yellow"
+                android:drawableStart="@drawable/ic_logo"
+                android:drawablePadding="6dp"
+                android:gravity="center_vertical"
+                android:paddingStart="10dp"
+                android:paddingEnd="14dp"
+                android:text="PixelMusic"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageButton
+                android:id="@+id/btnSettings"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="20dp"
+                android:background="@drawable/bg_circle_yellow"
+                android:src="@drawable/ic_settings"
+                android:scaleType="centerInside"
+                android:contentDescription="Settings"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvLogo"
+                app:layout_constraintBottom_toBottomOf="@id/tvLogo" />
+
+            <ImageButton
+                android:id="@+id/btnCloud"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_circle_yellow"
+                android:src="@drawable/ic_cloud"
+                android:scaleType="centerInside"
+                android:contentDescription="Cloud"
+                app:layout_constraintEnd_toStartOf="@id/btnSettings"
+                app:layout_constraintTop_toTopOf="@id/tvLogo"
+                app:layout_constraintBottom_toBottomOf="@id/tvLogo" />
+
+            <!-- ===== Greeting ===== -->
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginTop="24dp"
+                android:text="Glad to see you, Yo! ANSHU. 🍕"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvLogo"
+                tools:text="Glad to see you, Yo! ANSHU. 🍕" />
+
+            <!-- ===== Quick Picks Header ===== -->
+            <TextView
+                android:id="@+id/tvQuickPicks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="28dp"
+                android:text="Quick Picks"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvGreeting" />
+
+            <ImageButton
+                android:id="@+id/btnQuickArrow"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="20dp"
+                android:background="@drawable/bg_circle_gray"
+                android:src="@drawable/ic_arrow_right"
+                android:scaleType="centerInside"
+                android:contentDescription="See all"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvQuickPicks"
+                app:layout_constraintBottom_toBottomOf="@id/tvQuickPicks" />
+
+            <!-- ===== Quick Picks List ===== -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvQuickPicks"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvQuickPicks"
+                tools:listitem="@layout/item_quick_pick"
+                tools:orientation="horizontal" />
+
+            <!-- ===== Your Mix ===== -->
+            <TextView
+                android:id="@+id/tvYourMix"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="36dp"
+                android:text="Your\nMix"
+                android:textColor="@color/text_primary"
+                android:textSize="46sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif"
+                android:letterSpacing="-0.02"
+                android:lineSpacingMultiplier="0.92"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/rvQuickPicks" />
+
+            <TextView
+                android:id="@+id/tvMixSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="8dp"
+                android:text="Today's Mix for you"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvYourMix" />
+
+            <ImageButton
+                android:id="@+id/btnShuffle"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_marginEnd="28dp"
+                android:background="@drawable/bg_fab_gradient"
+                android:src="@drawable/ic_shuffle"
+                android:scaleType="centerInside"
+                android:elevation="8dp"
+                android:outlineProvider="background"
+                android:contentDescription="Shuffle Mix"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvYourMix"
+                app:layout_constraintBottom_toBottomOf="@id/tvMixSub" />
+
+            <!-- ===== Daily Mix Card ===== -->
+            <FrameLayout
+                android:id="@+id/cardDaily"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/bg_daily_outer"
+                android:padding="1dp"
+                android:clipToOutline="true"
+                android:outlineProvider="background"
+                android:elevation="3dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvMixSub">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <!-- Green Header -->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/headerDaily"
+                        android:layout_width="match_parent"
+                        android:layout_height="76dp"
+                        android:background="@color/olive_green">
+
+                        <TextView
+                            android:id="@+id/tvDailyTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginTop="14dp"
+                            android:text="DAILY MIX"
+                            android:textColor="@color/white"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:fontFamily="sans-serif"
+                            android:letterSpacing="0.04"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/tvDailySub"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginTop="2dp"
+                            android:text="Based on History"
+                            android:textColor="@color/olive_sub"
+                            android:textSize="12sp"
+                            android:fontFamily="sans-serif"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/tvDailyTitle" />
+
+                        <FrameLayout
+                            android:id="@+id/collagePill"
+                            android:layout_width="80dp"
+                            android:layout_height="40dp"
+                            android:layout_marginEnd="16dp"
+                            android:background="@drawable/bg_collage_pill"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent">
+
+                            <FrameLayout
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:layout_gravity="center_vertical|end"
+                                android:layout_marginEnd="42dp"
+                                android:background="@drawable/bg_collage_item"
+                                android:padding="1.5dp"
+                                android:clipToOutline="true"
+                                android:outlineProvider="background">
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:src="@drawable/mock_c1"
+                                    android:scaleType="centerCrop" />
+                            </FrameLayout>
+
+                            <FrameLayout
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:layout_gravity="center_vertical|end"
+                                android:layout_marginEnd="28dp"
+                                android:background="@drawable/bg_collage_item"
+                                android:padding="1.5dp"
+                                android:clipToOutline="true"
+                                android:outlineProvider="background">
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:src="@drawable/mock_c2"
+                                    android:scaleType="centerCrop" />
+                            </FrameLayout>
+
+                            <FrameLayout
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:layout_gravity="center_vertical|end"
+                                android:layout_marginEnd="14dp"
+                                android:background="@drawable/bg_collage_item"
+                                android:padding="1.5dp"
+                                android:clipToOutline="true"
+                                android:outlineProvider="background">
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:src="@drawable/mock_c3"
+                                    android:scaleType="centerCrop" />
+                            </FrameLayout>
+
+                        </FrameLayout>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <!-- White Footer -->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/footerDaily"
+                        android:layout_width="match_parent"
+                        android:layout_height="68dp"
+                        android:background="@color/white">
+
+                        <FrameLayout
+                            android:id="@+id/ivAttach"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="12dp"
+                            android:background="@drawable/bg_round_6"
+                            android:clipToOutline="true"
+                            android:outlineProvider="background"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/mock_attach"
+                                android:scaleType="centerCrop" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvAttachTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_marginTop="14dp"
+                            android:text="Attach"
+                            android:textColor="@color/text_primary"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:fontFamily="sans-serif"
+                            app:layout_constraintStart_toEndOf="@id/ivAttach"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/tvAttachSub"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_marginTop="2dp"
+                            android:text="Sidhu Moose Wala, Steel Bangl..."
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp"
+                            android:fontFamily="sans-serif"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            app:layout_constraintStart_toEndOf="@id/ivAttach"
+                            app:layout_constraintEnd_toStartOf="@id/btnMore"
+                            app:layout_constraintTop_toBottomOf="@id/tvAttachTitle" />
+
+                        <ImageButton
+                            android:id="@+id/btnMore"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_marginEnd="12dp"
+                            android:background="@drawable/bg_dots_circle"
+                            android:src="@drawable/ic_more_vert"
+                            android:scaleType="centerInside"
+                            android:contentDescription="More options"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </LinearLayout>
+
+            </FrameLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</FrameLayout>

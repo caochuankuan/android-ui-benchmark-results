@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F5F6F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#192E34</color>
+    <color name="text_secondary">#7D8B8E</color>
+    <color name="text_tertiary">#A5AFB0</color>
+
+    <color name="hero_start">#173F46</color>
+    <color name="hero_end">#0C2932</color>
+    <color name="hero_muted">#ABC1C3</color>
+    <color name="hero_decoration">#154C56</color>
+    <color name="hero_divider">#315159</color>
+
+    <color name="accent">#288777</color>
+    <color name="accent_soft">#EAF4EF</color>
+    <color name="accent_dark">#246C60</color>
+
+    <color name="profit_up">#D75A51</color>
+    <color name="profit_up_on_dark">#FFB2A4</color>
+    <color name="profit_down">#26836B</color>
+    <color name="profit_down_on_dark">#8DD9BB</color>
+
+    <color name="divider">#EEF1EE</color>
+    <color name="tab_track">#F2F4F1</color>
+    <color name="chip_background">#F0F3F0</color>
+
+    <color name="cash">#70BCA2</color>
+    <color name="fixed_income">#2D716E</color>
+    <color name="equity">#D8B578</color>
+
+    <color name="risk_low_text">#387965</color>
+    <color name="risk_low_background">#EAF3EC</color>
+    <color name="risk_medium_text">#9B783D</color>
+    <color name="risk_medium_background">#F7F0E3</color>
+    <color name="risk_high_text">#B76853</color>
+    <color name="risk_high_background">#FAEDE7</color>
+</resources>

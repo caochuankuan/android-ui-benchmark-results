@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#FAF6FB</color>
+    <color name="top_bar_bg">#ECE3EE</color>
+    <color name="primary_purple">#7A3D8C</color>
+    <color name="eq_card_bg">#F4EDF6</color>
+    <color name="eq_track_bg">#E0D8E2</color>
+    <color name="bubble_bg">#F4C7F1</color>
+    <color name="text_primary">#1A101F</color>
+    <color name="text_secondary">#55495A</color>
+    <color name="preset_selected_text">#FFFFFF</color>
+    <color name="preset_tag_bg">#E4D8E7</color>
+    <color name="effect_card_bg">#FBF8FC</color>
+    <color name="arc_bg_color">#E3DCE5</color>
+    <color name="switch_off_track">#E9E3EB</color>
+    <color name="switch_off_border">#D3CCD5</color>
+    <color name="switch_off_thumb">#7A727D</color>
+    <color name="indicator_inactive">#E0D8E2</color>
+    <color name="dark_thumb">#444047</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.1-sol",
+  "task_id": "b_l2_smarthome_compose",
+  "track": "B",
+  "title": "L2 智能家居客厅控制中心",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 210.57,
+  "finish_reason": "stop",
+  "prompt_tokens": 4667,
+  "completion_tokens": 9613,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 41923,
+  "total_code_chars": 41585,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

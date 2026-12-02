@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Page & surfaces -->
+    <color name="bg_screen">#F6F3EC</color>
+    <color name="ink">#111111</color>
+    <color name="ink_pill">#141414</color>
+    <color name="white">#FFFFFF</color>
+    <color name="chip_bg">#E9E5D9</color>
+    <color name="menu_bg">#EFEBE0</color>
+
+    <!-- Text -->
+    <color name="text_secondary">#8B8B84</color>
+    <color name="daily_sub">#DCDCC6</color>
+
+    <!-- Accents -->
+    <color name="lime">#D6E96B</color>
+    <color name="mint">#C6E7C8</color>
+    <color name="accent_red">#C63A2E</color>
+
+    <!-- Daily mix gradient -->
+    <color name="mix_start">#6E6D22</color>
+    <color name="mix_mid">#544520</color>
+    <color name="mix_end">#3E2C1E</color>
+
+    <!-- Cover placeholders -->
+    <color name="cover_one_a">#D9C173</color>
+    <color name="cover_one_b">#7C8A4C</color>
+    <color name="cover_two_a">#E8A5B8</color>
+    <color name="cover_two_b">#A9526F</color>
+    <color name="cover_three_a">#454B52</color>
+    <color name="cover_three_b">#0E1114</color>
+    <color name="cover_four_a">#C9A85E</color>
+    <color name="cover_four_b">#5E6B33</color>
+    <color name="cover_five_a">#8CA9C4</color>
+    <color name="cover_five_b">#2E4763</color>
+    <color name="cover_six_a">#B33A2E</color>
+    <color name="cover_six_b">#4E1A16</color>
+    <color name="cover_daily_a">#EDE7D8</color>
+    <color name="cover_daily_b">#BEB6A0</color>
+</resources>

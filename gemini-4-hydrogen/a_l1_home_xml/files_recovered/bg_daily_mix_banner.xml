@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="0"
+        android:centerColor="@color/banner_gradient_center"
+        android:endColor="@color/banner_gradient_end"
+        android:startColor="@color/banner_gradient_start"
+        android:type="linear" />
+    <corners
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="0dp"
+        android:topLeftRadius="22dp"
+        android:topRightRadius="22dp" />
+</shape>

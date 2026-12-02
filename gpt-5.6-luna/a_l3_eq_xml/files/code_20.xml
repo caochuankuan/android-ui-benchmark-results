@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/effect_card_width"
+    android:layout_height="@dimen/effect_card_height"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/bg_effect_card"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="8dp">
+
+    <com.example.equalizer.GaugeView
+        android:id="@+id/gaugeView"
+        android:layout_width="105dp"
+        android:layout_height="108dp" />
+
+    <TextView
+        android:id="@+id/effectName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-27dp"
+        android:gravity="center"
+        android:textColor="@color/color_text"
+        android:textSize="14sp" />
+
+    <FrameLayout
+        android:id="@+id/switchContainer"
+        android:layout_width="35dp"
+        android:layout_height="22dp"
+        android:layout_marginTop="8dp">
+
+        <View
+            android:id="@+id/switchBackground"
+            android:layout_width="35dp"
+            android:layout_height="22dp"
+            android:background="@drawable/bg_switch_off" />
+
+        <View
+            android:id="@+id/switchThumb"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_switch_thumb" />
+
+    </FrameLayout>
+
+</LinearLayout>

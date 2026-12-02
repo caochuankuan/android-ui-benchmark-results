@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_mint_top">#B6E7DC</color>
+    <color name="bg_mint_bottom">#A4D8CC</color>
+
+    <color name="deep_green">#0A6C5D</color>
+    <color name="deep_green_dark">#00695A</color>
+    <color name="text_primary">#0A6A5B</color>
+
+    <color name="light_surface">#D9F3EA</color>
+    <color name="light_surface_2">#D6F0E7</color>
+
+    <color name="pause_blue_start">#B9C9F8</color>
+    <color name="pause_blue_end">#AABAF4</color>
+
+    <color name="control_green_start">#0B7766</color>
+    <color name="control_green_end">#006657</color>
+
+    <color name="progress_track">#7CB9A7</color>
+    <color name="hi_res_bg">#8FCCBA</color>
+    <color name="hi_res_text">#DDF4ED</color>
+
+    <color name="cover_text">#D7EFE8</color>
+    <color name="cover_bg_start">#739C8F</color>
+    <color name="cover_bg_end">#3D695C</color>
+
+    <color name="divider">#B7DFD4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

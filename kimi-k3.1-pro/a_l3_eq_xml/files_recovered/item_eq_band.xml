@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvValue"
+        android:layout_width="32dp"
+        android:layout_height="28dp"
+        android:background="@drawable/bg_eq_value"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="@color/eq_value_text"
+        android:textSize="11sp"
+        tools:text="+4" />
+
+    <FrameLayout
+        android:id="@+id/sliderContainer"
+        android:layout_width="32dp"
+        android:layout_height="162dp"
+        android:layout_marginTop="10dp">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_eq_track" />
+
+        <View
+            android:id="@+id/viewFill"
+            android:layout_width="match_parent"
+            android:layout_height="116dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/bg_eq_fill" />
+
+        <ImageView
+            android:id="@+id/ivThumb"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="46dp"
+            android:contentDescription="Equalizer level"
+            android:src="@drawable/ic_eq_thumb" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvFrequency"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif"
+        android:includeFontPadding="false"
+        android:textColor="@color/frequency_text"
+        android:textSize="11sp"
+        tools:text="125Hz" />
+</LinearLayout>

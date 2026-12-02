@@ -1,0 +1,11 @@
+{
+  "model": "kimi-k3.1-pro[1M]",
+  "task_id": "b_l1_delivery_compose",
+  "track": "B",
+  "title": "L1 外卖订单追踪页",
+  "framework": "compose",
+  "image_file": null,
+  "status": "error",
+  "error": "HTTP 403: {\"error\":{\"message\":\"This API key is not allowed to use model kimi-k3.1-pro[1M]. Edit the key's allowed models in the console.\",\"type\":\"model_not_allowed\",\"code\":403},\"trace_id\":\"868c8b5f-74d0-4e78-a5e4-88983b94b9be\"}",
+  "elapsed_sec": 0.89
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面渐变背景 -->
+    <color name="screen_gradient_start">#7FC8B4</color>
+    <color name="screen_gradient_end">#C9EFE1</color>
+
+    <!-- 浅色控件表面（顶部按钮 / 右侧圆形按钮） -->
+    <color name="surface_light">#E6F7F0</color>
+
+    <!-- 主文字 / 图标深绿 -->
+    <color name="ink_dark">#175E4C</color>
+    <color name="title_dark">#16483A</color>
+    <color name="subtitle_green">#47806E</color>
+
+    <!-- 播放控制 -->
+    <color name="control_dark">#1A6B52</color>
+    <color name="pause_bg">#B9C7F1</color>
+    <color name="pause_icon">#232936</color>
+    <color name="control_icon_light">#FFFFFF</color>
+
+    <!-- 音质徽章 -->
+    <color name="badge_bg">#A5DCC9</color>
+    <color name="badge_text">#2F6B59</color>
+
+    <!-- 进度条 -->
+    <color name="progress_track">#66AE9B</color>
+    <color name="progress_active">#1A6B52</color>
+
+    <!-- 底部工具条 -->
+    <color name="bottom_bar_bg">#D9F2E8</color>
+    <color name="bottom_bar_divider">#BFE4D6</color>
+
+    <!-- 专辑封面占位渐变与文字 -->
+    <color name="album_top">#9DBBB0</color>
+    <color name="album_mid">#5E8478</color>
+    <color name="album_bottom">#33544B</color>
+    <color name="album_text">#DCEDE6</color>
+
+    <color name="transparent">#00000000</color>
+</resources>

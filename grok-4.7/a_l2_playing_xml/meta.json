@@ -1,0 +1,25 @@
+{
+  "model": "grok-4.7",
+  "task_id": "a_l2_playing_xml",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "xml",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 146.7,
+  "finish_reason": "stop",
+  "prompt_tokens": 643,
+  "completion_tokens": 10063,
+  "saved_files": [
+    "res__values__colors.xml",
+    "res__drawable__button_shape.xml",
+    "res__drawable__bottom_button_shape.xml",
+    "res__drawable__album_art_placeholder.xml",
+    "res__layout__activity_main.xml"
+  ],
+  "code_blocks": 6,
+  "total_chars": 13231,
+  "total_code_chars": 12919,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

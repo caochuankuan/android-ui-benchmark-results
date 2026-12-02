@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_cream">#FAF8EF</color>
+    <color name="surface_white">#FFFDF7</color>
+    <color name="surface_yellow">#FFF3C8</color>
+    <color name="surface_yellow_dark">#F9E9A7</color>
+    <color name="text_primary">#201F1B</color>
+    <color name="text_secondary">#706E66</color>
+    <color name="text_muted">#9D9A90</color>
+    <color name="border_light">#E9E5D9</color>
+    <color name="quick_arrow_bg">#E9E7E0</color>
+    <color name="mint_green">#B9EBCF</color>
+    <color name="mint_green_dark">#91D3AF</color>
+    <color name="mix_green_start">#777C15</color>
+    <color name="mix_green_end">#345F3F</color>
+    <color name="mix_item_bg">#F8F5EB</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

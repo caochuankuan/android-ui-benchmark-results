@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:overScrollMode="never"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_light_single_button"
+            android:contentDescription="Back"
+            android:scaleType="center"
+            android:src="@drawable/ic_arrow_down"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvNowPlaying"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="Now Playing"
+            android:textColor="@color/text_primary_dark_green"
+            android:textSize="30sp"
+            app:layout_constraintBottom_toBottomOf="@id/btnBack"
+            app:layout_constraintEnd_toStartOf="@id/topButtonGroup"
+            app:layout_constraintStart_toEndOf="@id/btnBack"
+            app:layout_constraintTop_toTopOf="@id/btnBack" />
+
+        <LinearLayout
+            android:id="@+id/topButtonGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_light_group_top"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="@id/btnBack"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/btnBack">
+
+            <ImageButton
+                android:id="@+id/btnCast"
+                android:layout_width="72dp"
+                android:layout_height="match_parent"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Cast"
+                android:scaleType="center"
+                android:src="@drawable/ic_cast" />
+
+            <ImageButton
+                android:id="@+id/btnQueue"
+                android:layout_width="72dp"
+                android:layout_height="match_parent"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Queue"
+                android:scaleType="center"
+                android:src="@drawable/ic_queue_note" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/albumContainer"
+            android:layout_width="0dp"
+            android:layout_height="420dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_album_cover"
+            android:clipToOutline="true"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnBack">
+
+            <TextView
+                android:id="@+id/tvCoverTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center_horizontal"
+                android:layout_marginTop="48dp"
+                android:alpha="0.8"
+                android:fontFamily="sans-serif-light"
+                android:letterSpacing="0.5"
+                android:text="H U S N"
+                android:textColor="@color/white"
+                android:textSize="32sp" />
+
+            <TextView
+                android:id="@+id/tvCoverArtist"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="40dp"
+                android:alpha="0.8"
+                android:letterSpacing="0.4"
+                android:text="ANUV JAIN"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvSongTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:fontFamily="sans-serif-bold"
+            android:text="Husn"
+            android:textColor="@color/text_primary_dark_green"
+            android:textSize="40sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/albumContainer" />
+
+        <TextView
+            android:id="@+id/tvArtistName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Anuv Jain"
+            android:textColor="@color/text_secondary_green"
+            android:textSize="28sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvSongTitle" />
+
+        <LinearLayout
+            android:id="@+id/actionButtonGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_light_group_large"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="@id/tvArtistName"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvSongTitle">
+
+            <ImageButton
+                android:id="@+id/btnLyrics"
+                android:layout_width="72dp"
+                android:layout_height="match_parent"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Lyrics"
+                android:scaleType="center"
+                android:src="@drawable/ic_lyrics" />
+
+            <ImageButton
+                android:id="@+id/btnMore"
+                android:layout_width="72dp"
+                android:layout_height="match_parent"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="More"
+                android:scaleType="center"
+                android:src="@drawable/ic_more_vert" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/seekBar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:max="217"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:progress="4"
+            android:progressDrawable="@drawable/bg_seekbar"
+            android:splitTrack="false"
+            android:thumb="@drawable/bg_seek_thumb"
+            android:thumbOffset="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvArtistName" />
+
+        <TextView
+            android:id="@+id/tvCurrentTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="00:04"
+            android:textColor="@color/text_primary_dark_green"
+            android:textSize="22sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/seekBar" />
+
+        <TextView
+            android:id="@+id/tvTotalTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:text="03:37"
+            android:textColor="@color/text_primary_dark_green"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvCurrentTime" />
+
+        <TextView
+            android:id="@+id/tvHiresTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hires_tag"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="22dp"
+            android:paddingVertical="7dp"
+            android:text="HI-RES LOSSLESS"
+            android:textColor="@color/text_primary_dark_green"
+            android:textSize="19sp"
+            app:layout_constraintBottom_toBottomOf="@id/tvCurrentTime"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvCurrentTime" />
+
+        <ImageButton
+            android:id="@+id/btnPrevious"
+            android:layout_width="136dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/bg_green_control"
+            android:contentDescription="Previous"
+            android:scaleType="center"
+            android:src="@drawable/ic_skip_previous"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvCurrentTime" />
+
+        <ImageButton
+            android:id="@+id/btnPause"
+            android:layout_width="148dp"
+            android:layout_height="128dp"
+            android:background="@drawable/bg_pause_button"
+            android:contentDescription="Pause"
+            android:scaleType="center"
+            android:src="@drawable/ic_pause"
+            app:layout_constraintBottom_toBottomOf="@id/btnPrevious"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/btnPrevious" />
+
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:layout_width="136dp"
+            android:layout_height="120dp"
+            android:background="@drawable/bg_green_control"
+            android:contentDescription="Next"
+            android:scaleType="center"
+            android:src="@drawable/ic_skip_next"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/btnPrevious" />
+
+        <LinearLayout
+            android:id="@+id/bottomBar"
+            android:layout_width="0dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_bottom_bar"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnPrevious">
+
+            <ImageButton
+                android:id="@+id/btnShuffle"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Shuffle"
+                android:scaleType="center"
+                android:src="@drawable/ic_shuffle" />
+
+            <ImageButton
+                android:id="@+id/btnRepeat"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Repeat"
+                android:scaleType="center"
+                android:src="@drawable/ic_repeat" />
+
+            <ImageButton
+                android:id="@+id/btnFavorite"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Favorite"
+                android:scaleType="center"
+                android:src="@drawable/ic_favorite_border" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

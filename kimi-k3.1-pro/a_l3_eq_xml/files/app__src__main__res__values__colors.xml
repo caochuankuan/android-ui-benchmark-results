@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_top">#F1E5EF</color>
+    <color name="screen_middle">#F7F1F7</color>
+    <color name="screen_bottom">#FFFFFF</color>
+
+    <color name="title_black">#1D181D</color>
+    <color name="icon_dark">#2B242B</color>
+    <color name="sound_icon">#6E5B70</color>
+    <color name="preset_text">#3C333C</color>
+
+    <color name="purple_start">#95539A</color>
+    <color name="purple_end">#703577</color>
+    <color name="power_start">#87478C</color>
+    <color name="power_end">#6F3477</color>
+
+    <color name="main_card_top">#F8F2F8</color>
+    <color name="main_card_bottom">#FBF8FB</color>
+    <color name="pop_badge_bg">#ECE2ED</color>
+    <color name="pop_badge_text">#5A2A60</color>
+
+    <color name="eq_value_bg">#F5E8F7</color>
+    <color name="eq_value_text">#6A476D</color>
+    <color name="eq_track_top">#E8E1E8</color>
+    <color name="eq_track_bottom">#E2DBE3</color>
+    <color name="eq_fill_start">#8F4D94</color>
+    <color name="eq_fill_center">#814087</color>
+    <color name="eq_fill_end">#6E3277</color>
+    <color name="eq_thumb_stroke">#E7D8E8</color>
+    <color name="frequency_text">#766B72</color>
+
+    <color name="carousel_dot_active">#7D497F</color>
+    <color name="carousel_dot_inactive">#DCD4DC</color>
+
+    <color name="effect_card">#FEFDFE</color>
+    <color name="effect_card_border">#F5F0F5</color>
+    <color name="effect_text">#241E25</color>
+    <color name="arc_track">#EDE7ED</color>
+    <color name="effect_dot_active">#8E478F</color>
+    <color name="effect_dot_idle">#4A434B</color>
+    <color name="wave_purple">#925196</color>
+
+    <color name="toggle_on">#95539B</color>
+    <color name="toggle_off_track">#F7F4F7</color>
+    <color name="toggle_off_stroke">#CFC7CF</color>
+    <color name="toggle_off_thumb">#989298</color>
+
+    <color name="white">#FFFFFF</color>
+</resources>

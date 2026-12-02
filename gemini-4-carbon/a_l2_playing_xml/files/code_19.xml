@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="340"
+    android:viewportHeight="340">
+
+    <!-- 天空雾灰绿渐变底色 -->
+    <path android:pathData="M0,0H340V220H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="280"
+                android:endY="220"
+                android:startX="30"
+                android:startY="10"
+                android:type="linear">
+                <item
+                    android:color="#7B9E91"
+                    android:offset="0.0" />
+                <item
+                    android:color="#5E8074"
+                    android:offset="0.6" />
+                <item
+                    android:color="#496A5E"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 远处起伏沙丘山坡 -->
+    <path
+        android:fillColor="#416054"
+        android:pathData="M0,212 Q95,196 190,206 T340,192 L340,232 L0,232 Z" />
+    <path
+        android:fillColor="#335045"
+        android:pathData="M0,220 Q130,208 245,216 T340,208 L340,238 L0,238 Z" />
+
+    <!-- 镜面水面倒影层 -->
+    <path android:pathData="M0,228H340V340H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="170"
+                android:endY="340"
+                android:startX="170"
+                android:startY="228"
+                android:type="linear">
+                <item
+                    android:color="#6A8B7F"
+                    android:offset="0.0" />
+                <item
+                    android:color="#47665B"
+                    android:offset="0.55" />
+                <item
+                    android:color="#273F36"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 水面深色涟漪条纹 -->
+    <path
+        android:fillColor="#11211B"
+        android:pathData="M0,264 Q52,261 98,264 Q50,267 0,266 Z" />
+    <path
+        android:fillColor="#11211B"
+        android:pathData="M212,272 Q278,269 340,273 Q282,277 212,274 Z" />
+    <path
+        android:fillColor="#182C25"
+        android:pathData="M88,286 Q165,284 242,287 Q165,289 88,287 Z" />
+
+    <!-- 中央人物水中柔光倒影 -->
+    <path
+        android:fillAlpha="0.32"
+        android:fillColor="#E2738E"
+        android:pathData="M150,268 L166,268 L163,328 L152,328 Z" />
+    <path
+        android:fillAlpha="0.38"
+        android:fillColor="#3A594D"
+        android:pathData="M165,268 L180,268 L178,332 L166,332 Z" />
+
+    <!-- 左侧雕塑感树冠与树干 -->
+    <path
+        android:fillColor="#385449"
+        android:pathData="M28,162 L38,125 L48,125 L39,162 Z" />
+    <path
+        android:fillColor="#4D6F62"
+        android:pathData="M24,96m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <path
+        android:fillColor="#628578"
+        android:pathData="M48,105m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <path
+        android:fillColor="#3F5E52"
+        android:pathData="M18,118m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+    <path
+        android:fillColor="#86A99B"
+        android:pathData="M42,86m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <!-- 左侧树冠黑色空洞斑块 -->
+    <path
+        android:fillColor="#080E0C"
+        android:pathData="M26,86 C34,82 46,88 48,97 C50,104 40,108 31,105 C22,102 20,90 26,86 Z" />
+
+    <!-- 左侧立体小屋 -->
+    <path
+        android:fillColor="#86A89B"
+        android:pathData="M0,152 L68,152 L88,180 L0,180 Z" />
+    <path
+        android:fillColor="#355146"
+        android:pathData="M68,152 L98,178 L88,182 L64,158 Z" />
+    <path
+        android:fillColor="#5B7E70"
+        android:pathData="M0,180 H64 V232 H0 Z" />
+    <path
+        android:fillColor="#446458"
+        android:pathData="M64,180 L92,180 L92,232 L64,232 Z" />
+    <path
+        android:fillColor="#162620"
+        android:pathData="M74,196 H83 V210 H74 Z" />
+    <!-- 小屋屋顶黑色侵蚀斑块 -->
+    <path
+        android:fillColor="#080E0C"
+        android:pathData="M54,150 C64,148 76,158 73,172 C70,184 56,184 48,174 C42,166 46,152 54,150 Z" />
+
+    <!-- 右侧背景小树干与树冠 -->
+    <path
+        android:fillColor="#3B584D"
+        android:pathData="M316,138 C320,175 322,208 320,236 L332,236 C334,205 332,172 328,138 Z" />
+    <path
+        android:fillColor="#4D6E61"
+        android:pathData="M322,116m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+
+    <!-- 右侧前景高大树干 -->
+    <path
+        android:fillColor="#537668"
+        android:pathData="M276,96 C284,145 289,195 286,250 L306,250 C309,195 304,145 294,96 Z" />
+    <!-- 右侧树干黑色斑块 -->
+    <path
+        android:fillColor="#080E0C"
+        android:pathData="M291,175 C297,173 302,186 301,200 C300,210 293,212 290,202 C287,192 287,177 291,175 Z" />
+
+    <!-- 右上巨型雕塑云朵树冠 -->
+    <path
+        android:fillColor="#486A5D"
+        android:pathData="M216,42m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0" />
+    <path
+        android:fillColor="#638779"
+        android:pathData="M262,48m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+    <path
+        android:fillColor="#3D5C50"
+        android:pathData="M308,68m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0" />
+    <path
+        android:fillColor="#577A6C"
+        android:pathData="M245,78m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+    <path
+        android:fillColor="#8CB0A2"
+        android:pathData="M192,48m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <!-- 右上树冠黑色空洞 -->
+    <path
+        android:fillColor="#080E0C"
+        android:pathData="M242,46 C258,38 282,45 286,62 C289,76 271,84 252,79 C235,74 230,52 242,46 Z" />
+
+    <!-- 中央拥抱雕塑：右侧深绿男性轮廓 -->
+    <path
+        android:fillColor="#4A6B5E"
+        android:pathData="M168,84 C175,84 180,89 180,96 C180,102 177,106 175,109 L183,122 C186,142 185,168 183,195 L182,262 L169,264 L168,198 L164,142 L162,108 C161,95 163,84 168,84 Z" />
+    <path
+        android:fillColor="#080E0C"
+        android:pathData="M174,104 C178,105 180,114 177,120 C174,124 170,119 171,112 C171,107 172,104 174,104 Z" />
+    <path
+        android:fillColor="#080E0C"
+        android:pathData="M168,192 C173,192 175,204 172,212 C169,217 165,212 165,202 Z" />
+
+    <!-- 中央拥抱雕塑：左侧粉色女性轮廓与裙摆 -->
+    <!-- 头部与发髻 -->
+    <path
+        android:fillColor="#E97D97"
+        android:pathData="M160,99 C166,99 170,104 169,110 C168,116 163,119 157,118 C151,117 149,112 151,106 C153,101 156,99 160,99 Z" />
+    <!-- 上身与环抱手臂 -->
+    <path
+        android:fillColor="#E5738E"
+        android:pathData="M153,118 L165,120 L183,128 L181,135 L164,132 L163,156 L149,156 C147,140 148,126 153,118 Z" />
+    <!-- 粉色百褶短裙 -->
+    <path
+        android:fillColor="#EB809A"
+        android:pathData="M149,155 L164,155 L175,187 C162,191 146,190 135,184 Z" />
+    <path
+        android:fillColor="#B9506B"
+        android:pathData="M153,158 L158,158 L162,188 L150,187 Z" />
+    <!-- 双腿与足部 -->
+    <path
+        android:fillColor="#DE6C87"
+        android:pathData="M151,187 L163,188 L161,226 L165,259 L174,264 L154,265 L152,226 Z" />
+</vector>

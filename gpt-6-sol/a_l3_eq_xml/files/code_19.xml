@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="114dp"
+    android:layout_height="181dp"
+    android:layout_marginEnd="10dp"
+    android:background="@drawable/bg_panel">
+
+    <com.example.equalizer.CircleGauge
+        android:id="@+id/gauge"
+        android:layout_width="98dp"
+        android:layout_height="98dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/percentage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="@id/gauge"
+        app:layout_constraintEnd_toEndOf="@id/gauge"
+        app:layout_constraintStart_toStartOf="@id/gauge"
+        app:layout_constraintTop_toTopOf="@id/gauge"
+        tools:text="29%" />
+
+    <FrameLayout
+        android:id="@+id/toggle"
+        android:layout_width="34dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_toggle_on"
+        android:clickable="true"
+        android:contentDescription="切换效果"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/gauge">
+
+        <View
+            android:id="@+id/toggleThumb"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_toggle_thumb_on" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/effectName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toggle"
+        tools:text="Bass Boost" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_top">#8ACAB9</color>
+    <color name="page_middle">#A5D5C5</color>
+    <color name="page_bottom">#75BEA8</color>
+    <color name="ink">#134F46</color>
+    <color name="muted_ink">#35796B</color>
+    <color name="primary_button">#11715E</color>
+    <color name="play_button">#A8CBDF</color>
+    <color name="toolbar_button">#CAE7DE</color>
+    <color name="segment">#D2E6DF</color>
+    <color name="segment_selected">#E1EEE9</color>
+    <color name="track">#70B09E</color>
+    <color name="cover_dark">#25483F</color>
+</resources>

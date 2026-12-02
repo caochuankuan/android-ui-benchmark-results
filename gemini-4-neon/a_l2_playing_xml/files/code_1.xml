@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主背景色（鼠尾草薄荷绿） -->
+    <color name="bg_screen">#88C8AC</color>
+
+    <!-- 文字颜色 -->
+    <color name="text_primary_dark">#084731</color>
+    <color name="text_secondary_dark">#2B654F</color>
+    <color name="text_badge_hires">#16533D</color>
+
+    <!-- 图标颜色 -->
+    <color name="icon_dark_green">#094A33</color>
+    <color name="icon_on_primary_skip">#FFFFFF</color>
+    <color name="icon_on_play_pause">#0D2133</color>
+    <color name="icon_dock_default">#10241C</color>
+    <color name="icon_dock_active">#0B5C40</color>
+    <color name="icon_favorite_active">#C63B59</color>
+
+    <!-- 按钮及容器背景色 -->
+    <color name="bg_top_button">#C5E5D6</color>
+    <color name="bg_action_button">#D2EDE1</color>
+    <color name="bg_badge_hires">#77B599</color>
+    <color name="bg_btn_skip">#126347</color>
+    <color name="bg_btn_play_pause">#B2CCE8</color>
+    <color name="bg_bottom_dock">#E2F2EB</color>
+    <color name="bg_dock_item">#D0E2DB</color>
+    <color name="bg_dock_item_active">#B6D8CA</color>
+
+    <!-- 进度条色值 -->
+    <color name="seekbar_active">#0B5C40</color>
+    <color name="seekbar_inactive">#6FA98F</color>
+
+    <!-- 水波纹反馈色 -->
+    <color name="ripple_dark">#22084731</color>
+    <color name="ripple_light">#33FFFFFF</color>
+
+    <!-- 专辑封面占位渐变色 -->
+    <color name="art_bg_top">#4B6D62</color>
+    <color name="art_bg_mid">#2C463E</color>
+    <color name="art_bg_bottom">#1D302A</color>
+    <color name="art_accent_pink">#DF7599</color>
+</resources>

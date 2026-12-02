@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="220dp"
+    android:padding="16dp"
+    android:background="@drawable/bg_card">
+
+    <TextView
+        android:id="@+id/tvLightIcon"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:gravity="center"
+        android:text="☼"
+        android:textColor="@color/color_primary"
+        android:textSize="25sp"
+        android:background="@drawable/bg_icon_blue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvLightTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="主灯"
+        android:textColor="@color/color_text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/tvLightIcon"
+        app:layout_constraintTop_toTopOf="@id/tvLightIcon" />
+
+    <TextView
+        android:id="@+id/tvLightSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:text="客厅吸顶灯"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="11sp"
+        app:layout_constraintStart_toEndOf="@id/tvLightIcon"
+        app:layout_constraintTop_toBottomOf="@id/tvLightTitle" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/swLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvLightIcon" />
+
+    <TextView
+        android:id="@+id/tvLightPercent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="亮度 80%"
+        android:textColor="@color/color_text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvLightIcon" />
+
+    <SeekBar
+        android:id="@+id/seekLight"
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:layout_marginTop="8dp"
+        android:max="100"
+        android:progress="80"
+        android:progressDrawable="@drawable/seekbar_progress"
+        android:thumb="@drawable/seekbar_thumb"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvLightPercent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

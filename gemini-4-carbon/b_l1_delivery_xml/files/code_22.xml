@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="52dp"
+    android:height="52dp"
+    android:viewportWidth="52"
+    android:viewportHeight="52">
+    <path
+        android:fillColor="#FFF1EC"
+        android:pathData="M26,26m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+    <!-- 骑手衣领 -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M11,45C13,37 18.5,34 26,34C33.5,34 39,37 41,45Z" />
+    <!-- 骑手脸部 -->
+    <path
+        android:fillColor="#FDBA8C"
+        android:pathData="M26,23m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0" />
+    <!-- 骑手头盔 -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M16.5,21C16.5,14.5 20.8,10.5 26,10.5C31.2,10.5 35.5,14.5 35.5,21H16.5Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M15.5,20H36.5V22.5H15.5Z" />
+    <!-- 微笑眼睛 -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M23,24.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M29,24.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23.5,27.8Q26,29.8 28.5,27.8"
+        android:strokeWidth="1.4"
+        android:strokeColor="#9A3412"
+        android:strokeLineCap="round" />
+</vector>

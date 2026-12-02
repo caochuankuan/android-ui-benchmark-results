@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:paddingHorizontal="8dp">
+
+    <include android:id="@+id/band0" layout="@layout/item_band"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+    <include android:id="@+id/band1" layout="@layout/item_band"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+    <include android:id="@+id/band2" layout="@layout/item_band"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+    <include android:id="@+id/band3" layout="@layout/item_band"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+    <include android:id="@+id/band4" layout="@layout/item_band"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+</LinearLayout>

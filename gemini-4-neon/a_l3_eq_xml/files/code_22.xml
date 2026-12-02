@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/effectCardRoot"
+    android:layout_width="134dp"
+    android:layout_height="206dp"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_card_surface"
+    android:paddingHorizontal="12dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp">
+
+    <com.example.equalizer.ui.WavyKnobView
+        android:id="@+id/wavyKnob"
+        android:layout_width="106dp"
+        android:layout_height="106dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 自定义 Material 3 风格开关，确保全机型精准还原 -->
+    <FrameLayout
+        android:id="@+id/switchContainer"
+        android:layout_width="40dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_switch_track_off"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/wavyKnob">
+
+        <View
+            android:id="@+id/switchThumb"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_gravity="center_vertical|start"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_switch_thumb_off" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvEffectTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/switchContainer"
+        tools:text="Bass Boost" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

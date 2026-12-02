@@ -1,0 +1,4 @@
+   buildFeatures {
+       viewBinding = true
+   }
+   

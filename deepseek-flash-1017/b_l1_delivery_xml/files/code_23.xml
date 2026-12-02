@@ -1,0 +1,78 @@
+文件：res/layout/item_dish.xml
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp">
+
+    <TextView
+        android:id="@+id/tvDishThumb"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_thumb_orange"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:text="🍱"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="🍱" />
+
+    <TextView
+        android:id="@+id/tvDishName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:text="招牌黑椒牛肉饭"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@id/tvDishPrice"
+        app:layout_constraintStart_toEndOf="@id/tvDishThumb"
+        app:layout_constraintTop_toTopOf="@id/tvDishThumb"
+        tools:text="招牌黑椒牛肉饭" />
+
+    <TextView
+        android:id="@+id/tvDishSpec"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="现炒黑椒汁 · 可选辣度"
+        android:textColor="@color/ink_secondary"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@id/tvDishPrice"
+        app:layout_constraintStart_toStartOf="@id/tvDishName"
+        app:layout_constraintTop_toBottomOf="@id/tvDishName"
+        tools:text="现炒黑椒汁 · 可选辣度" />
+
+    <TextView
+        android:id="@+id/tvDishPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="¥32.00"
+        android:textColor="@color/ink"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvDishThumb"
+        tools:text="¥32.00" />
+
+    <TextView
+        android:id="@+id/tvDishQty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x1"
+        android:textColor="@color/ink_tertiary"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/tvDishThumb"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="x1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

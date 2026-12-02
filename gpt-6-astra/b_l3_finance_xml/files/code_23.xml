@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_background"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:id="@+id/pageTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="我的资产"
+                    android:textColor="@color/ink"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/updateText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/pageTitle"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    tools:text="每一份积累，都在向未来生长 · 06/18 更新" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_icon_circle"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="8dp"
+                    android:text="知盈"
+                    android:textColor="@color/accent"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/pageTitle"
+                    app:layout_constraintBottom_toBottomOf="@id/pageTitle" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_asset_card"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="总资产（元）"
+                        android:textColor="@color/on_navy_secondary"
+                        android:textSize="13sp" />
+
+                    <ImageButton
+                        android:id="@+id/privacyButton"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_eye_button"
+                        android:contentDescription="隐藏金额"
+                        android:padding="13dp"
+                        android:src="@drawable/ic_eye_open" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/totalAssets"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:autoSizeMaxTextSize="36sp"
+                    android:autoSizeMinTextSize="20sp"
+                    android:autoSizeTextType="uniform"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:textColor="@color/surface"
+                    android:textSize="36sp"
+                    tools:text="286,580.68" />
+
+                <TextView
+                    android:id="@+id/availableCash"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/on_navy_secondary"
+                    android:textSize="12sp"
+                    tools:text="可转出现金  ¥ 26,580.68" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="22dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@color/navy_divider" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="昨日收益（元）"
+                            android:textColor="@color/on_navy_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/yesterdayProfit"
+                            android:layout_width="match_parent"
+                            android:layout_height="36dp"
+                            android:autoSizeMaxTextSize="23sp"
+                            android:autoSizeMinTextSize="14sp"
+                            android:autoSizeTextType="uniform"
+                            android:fontFamily="sans-serif-medium"
+                            android:gravity="center_vertical"
+                            android:maxLines="1"
+                            android:textColor="@color/gain_on_dark"
+                            tools:text="+128.36" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="累计收益率"
+                            android:textColor="@color/on_navy_secondary"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/totalReturn"
+                            android:layout_width="match_parent"
+                            android:layout_height="36dp"
+                            android:autoSizeMaxTextSize="23sp"
+                            android:autoSizeMinTextSize="14sp"
+                            android:autoSizeTextType="uniform"
+                            android:fontFamily="sans-serif-medium"
+                            android:gravity="center_vertical"
+                            android:maxLines="1"
+                            android:textColor="@color/gain_on_dark"
+                            tools:text="+4.82%" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_surface"
+                android:baselineAligned="false"
+                android:orientation="horizontal"
+                android:padding="4dp">
+
+                <LinearLayout
+                    android:id="@+id/actionIn"
+                    style="@style/Widget.Wealth.Action"
+                    android:contentDescription="转入资金">
+
+                    <ImageView
+                        style="@style/Widget.Wealth.ActionIcon"
+                        android:src="@drawable/ic_transfer_in" />
+
+                    <TextView
+                        style="@style/Widget.Wealth.ActionLabel"
+                        android:text="转入" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/actionOut"
+                    style="@style/Widget.Wealth.Action"
+                    android:contentDescription="转出资金">
+
+                    <ImageView
+                        style="@style/Widget.Wealth.ActionIcon"
+                        android:src="@drawable/ic_transfer_out" />
+
+                    <TextView
+                        style="@style/Widget.Wealth.ActionLabel"
+                        android:text="转出" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/actionPlan"
+                    style="@style/Widget.Wealth.Action"
+                    android:contentDescription="设置定投计划">
+
+                    <ImageView
+                        style="@style/Widget.Wealth.ActionIcon"
+                        android:src="@drawable/ic_plan" />
+
+                    <TextView
+                        android:id="@+id/planLabel"
+                        style="@style/Widget.Wealth.ActionLabel"
+                        android:text="定投计划" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/actionBill"
+                    style="@style/Widget.Wealth.Action"
+                    android:contentDescription="查看收益账单">
+
+                    <ImageView
+                        style="@style/Widget.Wealth.ActionIcon"
+                        android:src="@drawable/ic_bill" />
+
+                    <TextView
+                        style="@style/Widget.Wealth.ActionLabel"
+                        android:text="收益账单" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_surface"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="收益走势"
+                        android:textColor="@color/ink"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tabWeek"
+                        style="@style/Widget.Wealth.Tab"
+                        android:text="近 7 日"
+                        android:textColor="@color/accent"
+                        tools:background="@drawable/bg_icon_circle" />
+
+                    <TextView
+                        android:id="@+id/tabMonth"
+                        style="@style/Widget.Wealth.Tab"
+                        android:text="近 1 月"
+                        android:textColor="@color/text_secondary" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/periodCaption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="近 7 日累计收益（元）"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/periodProfit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:textColor="@color/gain"
+                    android:textSize="27sp"
+                    tools:text="+602.73" />
+
+                <com.example.wealth.view.ProfitChartView
+                    android:id="@+id/profitChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="12dp"
+                    android:importantForAccessibility="yes"
+                    tools:contentDescription="近七日累计收益折线图" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="按所选周期逐日累计 · 截至昨日"
+                    android:textColor="@color/text_tertiary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_surface"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="资产分布"
+                    android:textColor="@color/ink"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="让配置更清晰，让投资更从容"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <com.example.wealth.view.AllocationView
+                    android:id="@+id/allocationChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="178dp"
+                    android:layout_marginTop="12dp"
+                    android:importantForAccessibility="yes" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="我的持仓"
+                    android:textColor="@color/ink"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/sortAmount"
+                    style="@style/Widget.Wealth.Tab"
+                    android:text="金额 ↓"
+                    android:textColor="@color/accent" />
+
+                <TextView
+                    android:id="@+id/sortProfit"
+                    style="@style/Widget.Wealth.Tab"
+                    android:text="收益 ↓"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/holdingsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_surface"
+                android:orientation="vertical"
+                tools:layout_height="640dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:text="本地模拟数据 · 收益不代表未来表现"
+                android:textColor="@color/text_tertiary"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

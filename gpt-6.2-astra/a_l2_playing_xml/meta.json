@@ -1,0 +1,30 @@
+{
+  "model": "gpt-6.2-astra",
+  "task_id": "a_l2_playing_xml",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "xml",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 120.24,
+  "finish_reason": "stop",
+  "prompt_tokens": 4855,
+  "completion_tokens": 5673,
+  "saved_files": [
+    "snippet_1.kt",
+    "snippet_2.kt",
+    "snippet_3.kt",
+    "snippet_4.kt",
+    "snippet_5.kt",
+    "snippet_6.kt",
+    "snippet_7.kt",
+    "snippet_8.kt",
+    "snippet_9.kt",
+    "snippet_10.kt"
+  ],
+  "code_blocks": 17,
+  "total_chars": 20438,
+  "total_code_chars": 18972,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

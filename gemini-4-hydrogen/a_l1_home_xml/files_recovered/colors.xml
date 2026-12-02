@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面主背景与表面色 -->
+    <color name="bg_page">#FCF9F1</color>
+    <color name="bg_surface_pill">#F9ECC0</color>
+    <color name="bg_arrow_pill">#EFECE3</color>
+    <color name="bg_mix_circle">#B7E4C0</color>
+    <color name="bg_daily_mix_card">#F2EFE6</color>
+    <color name="bg_song_item">#FAF8F2</color>
+
+    <!-- 渐变Banner色值 -->
+    <color name="banner_gradient_start">#7A6C18</color>
+    <color name="banner_gradient_center">#5E5715</color>
+    <color name="banner_gradient_end">#2A370F</color>
+
+    <!-- 文字颜色 -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6A675F</color>
+    <color name="text_banner_title">#FFFFFF</color>
+    <color name="text_banner_subtitle">#DCD7C8</color>
+
+    <!-- 图标与品牌色 -->
+    <color name="icon_dark">#1C1B17</color>
+    <color name="icon_brand_olive">#6D5B12</color>
+    <color name="stroke_subtle">#E4E0D5</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.1-sol",
+  "task_id": "b_l3_finance_compose",
+  "track": "B",
+  "title": "L3 个人资产与理财仪表盘",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 105.5,
+  "finish_reason": "stop",
+  "prompt_tokens": 443,
+  "completion_tokens": 5713,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 26432,
+  "total_code_chars": 26210,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

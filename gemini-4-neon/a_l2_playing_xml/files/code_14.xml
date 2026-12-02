@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ripple_dark">
+    <item>
+        <selector>
+            <item android:state_selected="true">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/bg_dock_item_active" />
+                    <corners
+                        android:topLeftRadius="26dp"
+                        android:bottomLeftRadius="26dp"
+                        android:topRightRadius="8dp"
+                        android:bottomRightRadius="8dp" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/bg_dock_item" />
+                    <corners
+                        android:topLeftRadius="26dp"
+                        android:bottomLeftRadius="26dp"
+                        android:topRightRadius="8dp"
+                        android:bottomRightRadius="8dp" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

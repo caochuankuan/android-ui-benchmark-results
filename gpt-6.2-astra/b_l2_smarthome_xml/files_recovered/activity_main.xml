@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/page" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/room_bg" tools:context=".MainActivity">
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/pine" android:padding="20dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="客厅控制中心" android:textColor="@color/paper" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/climate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/paper" android:textSize="38sp" android:text="24°C"/>
+            <TextView android:id="@+id/metrics" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/mint" android:textSize="14sp" android:text="湿度 52%　·　PM2.5 优　·　4 台在线"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="快捷场景" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/ink"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:scrollbars="none" android:fillViewport="true"><LinearLayout android:id="@+id/scenes" android:layout_width="wrap_content" android:layout_height="wrap_content"/></HorizontalScrollView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="8dp" android:text="设备控制" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/ink"/>
+            <LinearLayout android:id="@+id/grid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:minHeight="300dp"/>
+        </LinearLayout>
+    </LinearLayout></ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/paper" android:gravity="center_vertical" android:paddingHorizontal="16dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+        <TextView android:id="@+id/running" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textColor="@color/ink" android:textStyle="bold" tools:text="3 台运行中"/><Button android:id="@+id/allOff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:text="一键全关" android:textColor="@color/paper" android:backgroundTint="@color/pine"/>
+    </LinearLayout>
+</LinearLayout>

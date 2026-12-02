@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面主背景色（柔和鼠尾草薄荷绿） -->
+    <color name="bg_page_mint">#8AC9AE</color>
+
+    <!-- 顶栏与歌曲操作区浅薄荷胶囊底色 -->
+    <color name="bg_surface_mint_light">#C7E6D8</color>
+    <color name="ripple_forest_alpha">#220B4733</color>
+
+    <!-- 文本与图标深森林绿层级 -->
+    <color name="text_primary_forest">#0B4733</color>
+    <color name="text_secondary_forest">#2B6952</color>
+    <color name="icon_forest_dark">#124B36</color>
+
+    <!-- 进度条与 Hi-Res 徽章色值 -->
+    <color name="seek_active_forest">#0B523A</color>
+    <color name="seek_inactive_sage">#6EB096</color>
+    <color name="badge_hires_bg">#75B79D</color>
+    <color name="badge_hires_text">#175640</color>
+
+    <!-- 核心播放控制区色值 -->
+    <color name="btn_skip_bg">#135D43</color>
+    <color name="btn_skip_icon">#F3FBF8</color>
+    <color name="ripple_light_alpha">#33FFFFFF</color>
+
+    <color name="btn_pause_bg">#B4CEE8</color>
+    <color name="btn_pause_icon">#0E2231</color>
+    <color name="ripple_pause_alpha">#260E2231</color>
+
+    <!-- 底部次级控制栏色值 -->
+    <color name="bottom_bar_outer_bg">#DCECE5</color>
+    <color name="bottom_bar_segment_bg">#CADBD4</color>
+    <color name="bottom_bar_segment_selected_bg">#AFD2C3</color>
+    <color name="bottom_bar_icon">#121E18</color>
+
+    <!-- 专辑封面排版文字色值 -->
+    <color name="album_title_ivory">#E4F0EB</color>
+    <color name="album_artist_ivory">#C8DCD4</color>
+
+    <!-- 播放队列面板色值 -->
+    <color name="queue_panel_bg">#DDF0E7</color>
+    <color name="queue_panel_stroke">#9FD3BC</color>
+    <color name="queue_item_selected_bg">#BFE0D1</color>
+</resources>

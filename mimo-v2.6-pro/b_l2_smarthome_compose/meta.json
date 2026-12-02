@@ -1,0 +1,21 @@
+{
+  "model": "mimo-v2.6-pro",
+  "task_id": "b_l2_smarthome_compose",
+  "track": "B",
+  "title": "L2 智能家居客厅控制中心",
+  "framework": "compose",
+  "image_file": null,
+  "status": "ok",
+  "elapsed_sec": 238.85,
+  "finish_reason": "stop",
+  "prompt_tokens": 727,
+  "completion_tokens": 49219,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 46044,
+  "total_code_chars": 45615,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

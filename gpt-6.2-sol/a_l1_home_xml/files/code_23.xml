@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="116dp" android:layout_height="wrap_content"
+    android:layout_marginEnd="9dp" android:paddingBottom="2dp"
+    android:focusable="true" android:clickable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <ImageView
+        android:id="@+id/art" android:layout_width="0dp" android:layout_height="116dp"
+        android:background="@drawable/bg_cover" android:clipToOutline="true"
+        android:importantForAccessibility="no" android:scaleType="centerCrop"
+        android:src="@drawable/art_fallback"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/title" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginStart="3dp" android:layout_marginEnd="2dp" android:layout_marginTop="5dp"
+        android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"
+        android:textStyle="bold" android:textColor="@color/ink" android:textSize="13sp"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/art" tools:text="Jind Mahi (Remix)" />
+
+    <TextView
+        android:id="@+id/artist" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end"
+        android:includeFontPadding="false" android:textColor="@color/secondary" android:textSize="11sp"
+        app:layout_constraintStart_toStartOf="@id/title" app:layout_constraintEnd_toEndOf="@id/title"
+        app:layout_constraintTop_toBottomOf="@id/title" app:layout_constraintBottom_toBottomOf="parent"
+        tools:text="Mastane, Raaginder, PAV4N" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面背景渐变 -->
+    <color name="bg_gradient_top">#A6C5B7</color>
+    <color name="bg_gradient_center">#B7D1C5</color>
+    <color name="bg_gradient_bottom">#CBE0D6</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#0E3F38</color>
+    <color name="text_secondary">#2C5B51</color>
+    <color name="text_muted">#4A7368</color>
+
+    <!-- 主色 -->
+    <color name="accent_dark">#0F4E45</color>
+    <color name="accent_dark_pressed">#0B3B34</color>
+    <color name="accent_play">#B8CCEC</color>
+
+    <!-- 玻璃拟态白 -->
+    <color name="glass_white">#99FFFFFF</color>
+    <color name="glass_white_soft">#66FFFFFF</color>
+    <color name="glass_white_bar">#80FFFFFF</color>
+
+    <!-- 分割线 / 进度条 -->
+    <color name="divider_soft">#33184C43</color>
+    <color name="track_inactive">#33184C43</color>
+
+    <!-- LOSSLESS 标签 -->
+    <color name="pill_fill">#4DFFFFFF</color>
+    <color name="pill_stroke">#59184C43</color>
+
+    <!-- 占位封面 -->
+    <color name="cover_placeholder">#3C6E5D</color>
+    <color name="art_pink">#E0728E</color>
+
+    <color name="white">#FFFFFFFF</color>
+</resources>

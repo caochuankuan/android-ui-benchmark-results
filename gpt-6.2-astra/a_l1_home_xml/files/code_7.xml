@@ -1,0 +1,15 @@
+<resources>
+    <color name="page">#FBF9EF</color>
+    <color name="frame">#1B191E</color>
+    <color name="ink">#201C15</color>
+    <color name="muted">#615D52</color>
+    <color name="butter">#FAEDB6</color>
+    <color name="neutral">#EBE8DE</color>
+    <color name="mint">#BBE4C2</color>
+    <color name="shuffle_ink">#102A16</color>
+    <color name="daily_start">#706009</color>
+    <color name="daily_end">#3C6244</color>
+    <color name="daily_body">#F0EDE3</color>
+    <color name="track_surface">#F7F4EB</color>
+    <color name="on_daily">#FFFCED</color>
+</resources>

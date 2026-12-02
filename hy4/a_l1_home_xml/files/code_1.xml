@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#111111</color>
+    <color name="bg_cream">#FDFBF7</color>
+    <color name="pill_yellow">#FCEFB4</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#757575</color>
+    <color name="circle_gray">#E9E9E9</color>
+    <color name="dots_gray">#F2F2F2</color>
+    <color name="olive_green">#566321</color>
+    <color name="olive_sub">#D8E0C0</color>
+    <color name="fab_green_start">#D4F0E2</color>
+    <color name="fab_green_end">#B8E0C8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stroke_light">#EAEAEA</color>
+</resources>

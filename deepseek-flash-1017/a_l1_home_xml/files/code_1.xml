@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_bg">#F8F5EA</color>
+    <color name="text_primary">#12120F</color>
+    <color name="text_secondary">#6E6D64</color>
+    <color name="top_icon_bg">#E9E7DC</color>
+    <color name="arrow_bg">#E6E4D9</color>
+    <color name="logo_bg">#0F0F0C</color>
+    <color name="mint">#BDF3D4</color>
+    <color name="mint_icon">#21412D</color>
+    <color name="daily_card_text">#F7F6EC</color>
+    <color name="daily_card_subtext">#CED0B6</color>
+    <color name="track_card_bg">#FFFFFF</color>
+    <color name="more_bg">#ECEAE0</color>
+    <color name="cover_placeholder">#D7D3C5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

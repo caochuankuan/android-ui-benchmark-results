@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础画布与卡片表面 -->
+    <color name="bg_page">#F5F7FA</color>
+    <color name="surface_card_active">#FFFFFF</color>
+    <color name="surface_card_inactive">#EEF1F6</color>
+    <color name="surface_segment_track">#F0F2F7</color>
+    <color name="stroke_card_subtle">#E4E8F0</color>
+    <color name="stroke_card_active">#D5DCE8</color>
+
+    <!-- 顶部环境概览渐变 -->
+    <color name="hero_grad_start">#1B2234</color>
+    <color name="hero_grad_end">#2B3856</color>
+    <color name="hero_glass_fill">#24FFFFFF</color>
+    <color name="hero_glass_stroke">#33FFFFFF</color>
+    <color name="hero_divider">#26FFFFFF</color>
+
+    <!-- 文本层级 -->
+    <color name="text_primary">#181C26</color>
+    <color name="text_secondary">#687082</color>
+    <color name="text_tertiary">#98A0B3</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_on_dark_muted">#B8C2D9</color>
+
+    <!-- 语义强调色：主品牌 / 场景 -->
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_primary_soft">#EAF1FF</color>
+
+    <!-- 设备专属强调色 -->
+    <color name="accent_light">#F59E0B</color>
+    <color name="accent_light_soft">#FEF5E5</color>
+
+    <color name="accent_ac">#2563EB</color>
+    <color name="accent_ac_soft">#EBF2FF</color>
+
+    <color name="accent_curtain">#6366F1</color>
+    <color name="accent_curtain_soft">#EEF0FF</color>
+
+    <color name="accent_purifier">#10B981</color>
+    <color name="accent_purifier_soft">#E7F8F2</color>
+    <color name="accent_air_good_pill">#2E10B981</color>
+    <color name="accent_air_good_text">#6EE7B7</color>
+
+    <!-- 控件通用与总控状态 -->
+    <color name="icon_inactive_bg">#E2E6EF</color>
+    <color name="icon_inactive_tint">#8C95A8</color>
+    <color name="switch_track_off">#D5DAE5</color>
+    <color name="switch_thumb_white">#FFFFFF</color>
+    <color name="master_off_danger">#1E2538</color>
+    <color name="master_wake_primary">#2563EB</color>
+</resources>

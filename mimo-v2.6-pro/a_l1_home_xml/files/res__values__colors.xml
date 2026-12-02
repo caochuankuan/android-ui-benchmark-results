@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><
+resources>
+    <color name="bg_cream">#F8F4EA</color>
+    <color name="logo_pill">#EEF2BE</color>
+    <color name="logo_pill_stroke">#DDE39F</color>
+    <color name="text_primary">#151515</color>
+    <color name="text_secondary">#8A8878</color>
+    <color name="icon_soft_bg">#F3E9B5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="circle_light">#EDEDED</color>
+    <color name="mint">#C9F2D6</color>
+    <color name="mint_icon">#0E2B19</color>
+    <color name="daily_start">#727E20</color>
+    <color name="daily_end">#39410A</color>
+    <color name="daily_sub">#D8DFB8</color>
+    <color name="nav_bg">#141414</color>
+    <color name="nav_icon_inactive">#939393</color>
+</resources>

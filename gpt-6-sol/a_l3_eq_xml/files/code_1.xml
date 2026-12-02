@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#FFFBFF</color>
+    <color name="header_background">#F0E6F0</color>
+    <color name="panel_background">#F7F0F8</color>
+    <color name="track_background">#E9DFEA</color>
+    <color name="purple">#7B4287</color>
+    <color name="purple_light">#F4D7F5</color>
+    <color name="badge_background">#EADDEC</color>
+    <color name="text_primary">#1F1A21</color>
+    <color name="text_secondary">#36303A</color>
+    <color name="inactive_dot">#48434B</color>
+    <color name="ring_background">#E5DDE7</color>
+    <color name="toggle_off">#E8E1E9</color>
+    <color name="toggle_off_stroke">#837C86</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 外框与屏幕背景 -->
+    <color name="phone_frame">#2B3630</color>
+    <color name="bg_grad_start">#B4DAC6</color>
+    <color name="bg_grad_end">#98C1AC</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#1B4D3A</color>
+    <color name="text_secondary">#3A6B54</color>
+    <color name="album_text">#DCE6E1</color>
+
+    <!-- 控件容器 -->
+    <color name="pill_light">#C6E0D3</color>
+    <color name="pill_divider">#A5C2B2</color>
+    <color name="btn_dark">#1D6A50</color>
+    <color name="btn_pause">#C3D7F0</color>
+    <color name="badge_bg">#8CB39F</color>
+
+    <!-- 图标着色 -->
+    <color name="icon_dark">#1B4D3A</color>
+    <color name="icon_light">#E6F2EB</color>
+    <color name="icon_vector_base">#FF000000</color>
+
+    <!-- 进度条 -->
+    <color name="track_inactive">#6E9B87</color>
+    <color name="track_active">#1B4D3A</color>
+
+    <!-- 专辑封面专用色 -->
+    <color name="album_grad_start">#7DA695</color>
+    <color name="album_grad_end">#3C5A4D</color>
+    <color name="album_smoke_dark">#1E342A</color>
+    <color name="album_smoke_mid">#2A463A</color>
+    <color name="album_smoke_light">#4A7060</color>
+    <color name="album_statue">#2C3E38</color>
+    <color name="album_statue_shade">#1E2C27</color>
+    <color name="album_figure">#E88CA5</color>
+    <color name="album_figure_shade">#D67B96</color>
+    <color name="album_water">#335044</color>
+    <color name="album_ripple">#5A7A6C</color>
+    <color name="album_floating">#15241E</color>
+</resources>

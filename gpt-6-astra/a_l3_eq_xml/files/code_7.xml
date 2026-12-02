@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Equalizer</string>
+    <string name="equalizer_title">Equalizer</string>
+    <string name="back">返回</string>
+    <string name="reset_equalizer">重置均衡器</string>
+    <string name="toggle_equalizer">均衡器电源</string>
+    <string name="pop">POP</string>
+    <string name="page_indicator">第 1 页，共 2 页</string>
+    <string name="band_accessibility">%1$s，%2$s dB</string>
+    <string name="effect_switch_accessibility">%1$s 开关</string>
+</resources>

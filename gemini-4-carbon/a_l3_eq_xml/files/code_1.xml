@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面与容器背景色 -->
+    <color name="bg_page">#FCF8FC</color>
+    <color name="bg_top_bar">#EFE5F0</color>
+    <color name="bg_header_icon_light">#FAF4FA</color>
+    <color name="bg_card_surface">#F4EFF4</color>
+    <color name="bg_preset_unselected">#FFFFFF</color>
+    <color name="stroke_preset_unselected">#F1EAF2</color>
+
+    <!-- 主题紫与强调色 -->
+    <color name="purple_primary">#733E82</color>
+    <color name="badge_pop_bg">#E6DCE8</color>
+    <color name="db_bubble_pink">#F7D6F9</color>
+
+    <!-- 轨道、指示器与开关颜色 -->
+    <color name="track_inactive">#E2DCE3</color>
+    <color name="dial_track_inactive">#DFD9E0</color>
+    <color name="dial_thumb_inactive">#49454F</color>
+    <color name="dot_inactive">#DFD8E0</color>
+    <color name="switch_off_bg">#E3DDE4</color>
+    <color name="switch_off_stroke">#7A757F</color>
+    <color name="switch_off_thumb">#706B75</color>
+
+    <!-- 文本与图标颜色 -->
+    <color name="text_primary">#141218</color>
+    <color name="text_secondary">#2B2930</color>
+    <color name="white">#FFFFFF</color>
+</resources>

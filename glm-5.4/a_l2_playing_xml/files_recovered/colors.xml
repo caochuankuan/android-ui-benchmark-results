@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 外层手机边框粉色 -->
+    <color name="frame_pink">#F0A8BC</color>
+
+    <!-- 页面主背景绿 -->
+    <color name="bg_green">#8FBF9F</color>
+
+    <!-- 相册封面渐变 -->
+    <color name="album_green_top">#86B896</color>
+    <color name="album_green_bottom">#6FA98A</color>
+    <color name="album_text">#2E6B50</color>
+
+    <!-- 顶部薄荷绿圆形按钮 -->
+    <color name="mint_button">#CFE8D5</color>
+
+    <!-- 深绿色（按钮 / 文本 / 进度） -->
+    <color name="dark_green">#14503C</color>
+    <color name="dark_green_icon">#0F4433</color>
+
+    <!-- 半透明白（顶部按钮组背景、Hi-Res 描边） -->
+    <color name="translucent_white">#8CFFFFFF</color>
+    <color name="translucent_white_border">#66FFFFFF</color>
+
+    <!-- 暂停按钮淡蓝 -->
+    <color name="light_blue">#C6D6F4</color>
+
+    <!-- 白色底栏 -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_button">#FDFDFD</color>
+    <color name="white_button_stroke">#14000000</color>
+
+    <!-- 时间文本 -->
+    <color name="text_time">#0F4433</color>
+
+    <!-- 进度条 -->
+    <color name="progress_track">#66FFFFFF</color>
+</resources>

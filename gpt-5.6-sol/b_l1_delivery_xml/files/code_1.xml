@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F5F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#FFF7F1</color>
+
+    <color name="text_primary">#202124</color>
+    <color name="text_secondary">#6F737A</color>
+    <color name="text_tertiary">#A0A4AB</color>
+    <color name="divider">#ECEEF1</color>
+
+    <color name="delivery_orange">#FF6A21</color>
+    <color name="delivery_orange_dark">#E95610</color>
+    <color name="delivery_orange_light">#FFF0E6</color>
+    <color name="delivery_orange_pressed">#FFDCC7</color>
+
+    <color name="service_green">#138A61</color>
+    <color name="service_green_light">#E8F7F1</color>
+
+    <color name="map_background_top">#EAF1EE</color>
+    <color name="map_background_bottom">#DCE7E2</color>
+    <color name="map_block">#CFDCD6</color>
+    <color name="map_block_border">#C2D1CA</color>
+    <color name="map_road">#F9FAF9</color>
+    <color name="map_road_edge">#D5DEDA</color>
+    <color name="map_route_pending">#AAB5B0</color>
+
+    <color name="progress_pending">#DADDE2</color>
+    <color name="progress_current_ring">#FFE0CC</color>
+
+    <color name="food_orange">#FFE5D2</color>
+    <color name="food_green">#DFF2E7</color>
+    <color name="food_yellow">#FFF0C7</color>
+    <color name="food_red">#FFE1DE</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

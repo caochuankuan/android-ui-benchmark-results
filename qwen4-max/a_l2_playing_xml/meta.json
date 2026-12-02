@@ -1,0 +1,33 @@
+{
+  "model": "qwen4-max",
+  "task_id": "a_l2_playing_xml",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "xml",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 79.75,
+  "finish_reason": "length",
+  "prompt_tokens": 426,
+  "completion_tokens": 8192,
+  "saved_files": [
+    "res__values__colors.xml",
+    "res__drawable__bg_screen.xml",
+    "res__drawable__bg_circle_light.xml",
+    "res__drawable__bg_rounded_light.xml",
+    "res__drawable__bg_album_art.xml",
+    "res__drawable__bg_circle_dark.xml",
+    "res__drawable__bg_pause.xml",
+    "res__drawable__bg_badge.xml",
+    "res__drawable__bg_bottom_bar.xml",
+    "res__drawable__seekbar_progress.xml",
+    "res__drawable__seekbar_thumb.xml",
+    "res__drawable__ic_expand_more.xml",
+    "res__drawable__ic_cast.xml"
+  ],
+  "code_blocks": 13,
+  "total_chars": 6587,
+  "total_code_chars": 5156,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PixelMusic</string>
+    <string name="greeting">Glad to see you, Yo! ANSHU.</string>
+    <string name="pizza">&#x1F355;</string>
+    <string name="quick_picks">Quick Picks</string>
+    <string name="your_mix">Your\nMix</string>
+    <string name="mix_caption">Today\'s Mix for you</string>
+    <string name="daily_mix">DAILY MIX</string>
+    <string name="based_on_history">Based on History</string>
+    <string name="cloud">Cloud status</string>
+    <string name="cloud_message">This demo is offline. No account is connected.</string>
+    <string name="settings">Settings</string>
+    <string name="shuffle_feedback">Show confirmation after shuffling</string>
+    <string name="next_picks">Show more quick picks</string>
+    <string name="shuffle">Shuffle daily mix</string>
+    <string name="shuffled">Daily Mix shuffled</string>
+    <string name="track_options">Options for %1$s</string>
+    <string name="track_details">Track details</string>
+</resources>

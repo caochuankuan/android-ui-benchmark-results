@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "task_id": "b_l1_delivery_xml",
+  "track": "B",
+  "title": "L1 外卖订单追踪页",
+  "framework": "xml",
+  "image_file": null,
+  "status": "empty",
+  "elapsed_sec": 289.87,
+  "finish_reason": "length",
+  "prompt_tokens": null,
+  "completion_tokens": null,
+  "saved_files": [],
+  "code_blocks": 0,
+  "total_chars": 0,
+  "total_code_chars": 0,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

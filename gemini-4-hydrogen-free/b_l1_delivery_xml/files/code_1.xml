@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_orange">#FF5A1F</color>
+    <color name="brand_orange_dark">#E04812</color>
+    <color name="brand_orange_soft">#FFF1EB</color>
+
+    <color name="accent_green">#10B981</color>
+    <color name="accent_green_soft">#ECFDF5</color>
+
+    <color name="bg_page">#F5F7FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_subtle">#F8FAFC</color>
+    <color name="divider_line">#EEF1F6</color>
+
+    <color name="text_primary">#181D27</color>
+    <color name="text_secondary">#525B6C</color>
+    <color name="text_muted">#94A0B4</color>
+
+    <color name="map_land">#EDF1F5</color>
+    <color name="map_block">#E2E8F0</color>
+    <color name="map_park">#DCFCE7</color>
+    <color name="map_water">#E0F2FE</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="map_route_bg">#CBD5E1</color>
+</resources>

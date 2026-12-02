@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 画布与表面色 -->
+    <color name="bg_canvas">#F4F6F9</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_muted">#F8FAFC</color>
+    <color name="bg_control_track">#EEF2F6</color>
+
+    <!-- 边框与分割线 -->
+    <color name="border_subtle">#E6EBF2</color>
+    <color name="border_active">#D0DCEB</color>
+    <color name="divider_soft">#E9EEF4</color>
+
+    <!-- 顶部深色环境卡片渐变与玻璃层 -->
+    <color name="hero_gradient_start">#1E293B</color>
+    <color name="hero_gradient_end">#0F172A</color>
+    <color name="hero_stroke">#33FFFFFF</color>
+    <color name="hero_glass_bg">#1AFFFFFF</color>
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#B8C5D6</color>
+
+    <!-- 文字层级 -->
+    <color name="text_primary">#151E2C</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_on_dark_muted">#CBD5E1</color>
+
+    <!-- 品牌主色与语义色 -->
+    <color name="brand_dark">#161E2E</color>
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_primary_soft">#EFF6FF</color>
+
+    <!-- 设备专属语义色 -->
+    <color name="light_accent">#F59E0B</color>
+    <color name="light_accent_soft">#FEF3C7</color>
+
+    <color name="ac_accent">#0EA5E9</color>
+    <color name="ac_accent_soft">#E0F2FE</color>
+
+    <color name="curtain_accent">#6366F1</color>
+    <color name="curtain_accent_soft">#EEF2FF</color>
+
+    <color name="purifier_accent">#10B981</color>
+    <color name="purifier_accent_soft">#D1FAE5</color>
+
+    <!-- 状态色 -->
+    <color name="status_online_bg">#1F10B981</color>
+    <color name="status_online_text">#059669</color>
+    <color name="status_online_dot">#10B981</color>
+    <color name="icon_inactive">#94A3B8</color>
+    <color name="icon_badge_inactive">#EEF2F6</color>
+
+    <!-- 交互涟漪 -->
+    <color name="ripple_light">#1A0F172A</color>
+    <color name="ripple_dark">#2EFFFFFF</color>
+</resources>

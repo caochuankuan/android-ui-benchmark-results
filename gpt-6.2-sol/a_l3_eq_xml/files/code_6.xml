@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Equalizer</string>
+    <string name="eq_back">Back</string>
+    <string name="eq_reset">Reset gain for selected preset</string>
+    <string name="eq_power_on">Turn equalizer off</string>
+    <string name="eq_power_off">Turn equalizer on</string>
+    <string name="eq_first_bank">Frequency bands 1 through 5</string>
+    <string name="eq_second_bank">Frequency bands 6 through 10</string>
+    <string name="eq_band_description">%1$s, %2$s dB</string>
+    <string name="eq_effect_description">%1$s, %2$s</string>
+    <string name="eq_toggle_effect">Toggle %1$s</string>
+</resources>

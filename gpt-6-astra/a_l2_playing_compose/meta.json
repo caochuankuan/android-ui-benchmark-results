@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6-astra",
+  "task_id": "a_l2_playing_compose",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "compose",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 177.58,
+  "finish_reason": "stop",
+  "prompt_tokens": 4598,
+  "completion_tokens": 8344,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 40161,
+  "total_code_chars": 39805,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

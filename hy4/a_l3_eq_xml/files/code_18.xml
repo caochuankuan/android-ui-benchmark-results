@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- 270° 圆弧：从左下(21.7, 78.3) 顺时针绕上方至右下(78.3, 78.3) -->
+    <path
+        android:pathData="M 21.7,78.3 A 40,40 0 1 1 78.3,78.3"
+        android:strokeColor="@color/arc_gray"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

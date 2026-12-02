@@ -1,0 +1,21 @@
+{
+  "model": "gpt-5.6-luna",
+  "task_id": "a_l2_playing_compose",
+  "track": "A",
+  "title": "L2 Now Playing 沉浸播放页",
+  "framework": "compose",
+  "image_file": "modern_l2_now_playing.png",
+  "status": "ok",
+  "elapsed_sec": 26.8,
+  "finish_reason": "stop",
+  "prompt_tokens": 484,
+  "completion_tokens": 5073,
+  "saved_files": [
+    "code_1.kt"
+  ],
+  "code_blocks": 1,
+  "total_chars": 18916,
+  "total_code_chars": 18703,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": true
+}

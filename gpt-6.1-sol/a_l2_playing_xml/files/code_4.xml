@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="14dp" />
+    <gradient
+        android:angle="135"
+        android:startColor="@color/player_album_top"
+        android:centerColor="#305D50"
+        android:endColor="@color/player_album_bottom"
+        android:type="linear" />
+</shape>

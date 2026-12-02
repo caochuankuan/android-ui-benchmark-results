@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- 页面背景 -->
+    <color name="page_bg_top">#F6F8FC</color>
+    <color name="page_bg_bottom">#E9EEF7</color>
+
+    <!-- 文本层级 -->
+    <color name="text_primary">#1D2433</color>
+    <color name="text_regular">#4A5365</color>
+    <color name="text_secondary">#6B7588</color>
+    <color name="text_hint">#98A2B3</color>
+    <color name="divider">#EEF1F6</color>
+
+    <!-- 品牌色 -->
+    <color name="brand_start">#4E63FF</color>
+    <color name="brand_end">#7A5CFF</color>
+    <color name="brand_primary">#4F6BFF</color>
+    <color name="brand_primary_dark">#3D53E8</color>
+    <color name="brand_tint_bg">#E9EFFF</color>
+
+    <color name="segment_track">#F2F4F9</color>
+
+    <!-- 涨跌语义 -->
+    <color name="profit">#0E9F6E</color>
+    <color name="profit_bright">#10B981</color>
+    <color name="profit_on_card">#C7F9DD</color>
+    <color name="loss">#F0524D</color>
+
+    <!-- 资产卡浅色文字 -->
+    <color name="asset_caption">#C3CCF5</color>
+    <color name="asset_decor">#18FFFFFF</color>
+
+    <!-- 资产分布 -->
+    <color name="cash_blue">#3B82F6</color>
+    <color name="fixed_green">#14B886</color>
+    <color name="equity_amber">#F59E0B</color>
+
+    <!-- 快捷入口浅色底 -->
+    <color name="tint_profit_bg">#E6F7F0</color>
+    <color name="tint_warning_bg">#FFF1E3</color>
+    <color name="tint_purple_bg">#F0EAFF</color>
+    <color name="tint_blue_bg">#E9F0FF</color>
+
+    <color name="quick_profit">#0FA968</color>
+    <color name="quick_warning">#F08A13</color>
+    <color name="quick_purple">#7C5CFC</color>
+    <color name="quick_blue">#3B73F6</color>
+
+    <!-- 风险标签 -->
+    <color name="risk_low_bg">#E8F8F1</color>
+    <color name="risk_low_stroke">#BEEBD8</color>
+    <color name="risk_low_text">#0C8F63</color>
+
+    <color name="risk_mid_low_bg">#EAF1FF</color>
+    <color name="risk_mid_low_stroke">#C5D7FF</color>
+    <color name="risk_mid_low_text">#2F6BE0</color>
+
+    <color name="risk_mid_bg">#FFF4E2</color>
+    <color name="risk_mid_stroke">#FFDFAE</color>
+    <color name="risk_mid_text">#D07A06</color>
+
+    <color name="risk_mid_high_bg">#FDECEC</color>
+    <color name="risk_mid_high_stroke">#F8C6C6</color>
+    <color name="risk_mid_high_text">#D93A3A</color>
+
+    <!-- 图表 -->
+    <color name="chart_grid">#E9EDF3</color>
+    <color name="chart_zero_line">#C4CCD9</color>
+    <color name="chart_label">#98A2B3</color>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <color name="page">#FCF8FD</color>
+    <color name="header">#ECE3ED</color>
+    <color name="card">#F5EEF6</color>
+    <color name="purple">#794483</color>
+    <color name="track">#E7DEE8</color>
+    <color name="badge">#F5D4F8</color>
+    <color name="label_fill">#E7D9EB</color>
+    <color name="ink">#211923</color>
+    <color name="muted">#514952</color>
+    <color name="white">#FFFFFF</color>
+</resources>

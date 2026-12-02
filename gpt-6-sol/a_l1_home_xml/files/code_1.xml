@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#FAF9F2</color>
+    <color name="text_primary">#191A16</color>
+    <color name="text_secondary">#696A61</color>
+    <color name="cream_chip">#F9EBAD</color>
+    <color name="icon_chip">#FFF1BE</color>
+    <color name="arrow_chip">#EBEAE2</color>
+    <color name="mix_green">#B8E6C3</color>
+    <color name="mix_gradient_start">#77700D</color>
+    <color name="mix_gradient_middle">#5D6C26</color>
+    <color name="mix_gradient_end">#326349</color>
+    <color name="card_background">#FFFDF7</color>
+    <color name="row_background">#F8F7F0</color>
+    <color name="divider">#EBEAE2</color>
+    <color name="cover_one_start">#DDB66F</color>
+    <color name="cover_one_end">#725D37</color>
+    <color name="cover_two_start">#F6D9A7</color>
+    <color name="cover_two_end">#D64265</color>
+    <color name="cover_three_start">#293C3E</color>
+    <color name="cover_three_end">#101717</color>
+</resources>

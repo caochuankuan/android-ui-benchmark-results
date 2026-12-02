@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="frame">#202A29</color>
+
+    <color name="page_gradient_start">#8ACAB9</color>
+    <color name="page_gradient_center">#91C6B3</color>
+    <color name="page_gradient_end">#71BDA9</color>
+
+    <color name="text_primary">#075E50</color>
+    <color name="text_secondary">#286E60</color>
+    <color name="text_small">#165F53</color>
+
+    <color name="button_green">#0E705E</color>
+    <color name="button_blue">#A7CFDE</color>
+    <color name="button_blue_pressed">#91BFCE</color>
+    <color name="icon_dark">#092F40</color>
+    <color name="icon_light">#F1FFF8</color>
+
+    <color name="surface_soft">#BFE3D6</color>
+    <color name="surface_pressed">#D9EFE6</color>
+
+    <color name="track">#589F8D</color>
+    <color name="quality_background">#82BCA9</color>
+
+    <color name="dock_start">#C9E6DA</color>
+    <color name="dock_end">#B7D9CC</color>
+    <color name="dock_stroke">#D8EEE4</color>
+    <color name="dock_cell">#26FFFFFF</color>
+    <color name="dock_cell_active">#7AFFFFFF</color>
+
+    <color name="transparent">#00000000</color>
+</resources>

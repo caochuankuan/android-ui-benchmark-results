@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="213dp">
+
+    <TextView
+        android:id="@+id/gainLabel"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:background="@drawable/bg_band_value"
+        android:gravity="center"
+        android:textColor="@color/text_primary"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="+2" />
+
+    <FrameLayout
+        android:id="@+id/track"
+        android:layout_width="32dp"
+        android:layout_height="154dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_band_track"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/gainLabel">
+
+        <FrameLayout
+            android:id="@+id/fill"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/bg_band_fill">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="25dp"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="✿"
+                android:textColor="@color/white"
+                android:textSize="19sp"
+                android:includeFontPadding="false" />
+        </FrameLayout>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/frequencyLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="16dp"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/track"
+        tools:text="125Hz" />
+</androidx.constraintlayout.widget.ConstraintLayout>

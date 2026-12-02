@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F4F6F8</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_subtle">#F8FAFC</color>
+
+    <color name="asset_card_start">#14243A</color>
+    <color name="asset_card_end">#203C5E</color>
+    <color name="asset_card_border">#345274</color>
+
+    <color name="primary">#2878F0</color>
+    <color name="primary_dark">#145EC3</color>
+    <color name="primary_soft">#EAF2FF</color>
+    <color name="primary_line">#BFD5F6</color>
+
+    <color name="text_primary">#17202C</color>
+    <color name="text_secondary">#66717F</color>
+    <color name="text_tertiary">#98A1AD</color>
+    <color name="text_on_dark">#FFFFFFFF</color>
+    <color name="text_on_dark_secondary">#BFCBDA</color>
+
+    <color name="positive">#E5484D</color>
+    <color name="positive_soft">#FFF0F0</color>
+    <color name="negative">#169B62</color>
+    <color name="negative_soft">#EAF8F1</color>
+
+    <color name="cash">#2878F0</color>
+    <color name="fixed_income">#19A974</color>
+    <color name="equity">#F3A633</color>
+    <color name="chart_grid">#E8ECF1</color>
+
+    <color name="risk_low_text">#16885A</color>
+    <color name="risk_low_background">#EAF8F1</color>
+    <color name="risk_medium_text">#AD6C05</color>
+    <color name="risk_medium_background">#FFF5DD</color>
+    <color name="risk_high_text">#C13C42</color>
+    <color name="risk_high_background">#FFF0F0</color>
+
+    <color name="divider">#E9EDF2</color>
+    <color name="transparent">#00000000</color>
+    <color name="pressed_overlay">#14000000</color>
+
+    <color name="quick_blue">#EAF2FF</color>
+    <color name="quick_green">#EAF8F1</color>
+    <color name="quick_orange">#FFF4E0</color>
+    <color name="quick_purple">#F2EDFF</color>
+    <color name="quick_purple_icon">#7755CC</color>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#F4F5F7</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_subtle">#F8F9FB</color>
+
+    <color name="brand_primary">#FF6A00</color>
+    <color name="brand_primary_dark">#E55A00</color>
+    <color name="brand_primary_soft">#FFF3E8</color>
+    <color name="brand_primary_border">#FFD6B3</color>
+
+    <color name="accent_green">#00B578</color>
+    <color name="accent_green_soft">#E6F8F1</color>
+    <color name="accent_blue">#2B7FFF</color>
+    <color name="accent_gold">#FFB800</color>
+
+    <color name="text_primary">#1A1D24</color>
+    <color name="text_secondary">#5E6573</color>
+    <color name="text_tertiary">#949BA8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <color name="divider">#ECEEF2</color>
+    <color name="step_inactive">#E2E6ED</color>
+
+    <color name="map_land">#F1F3F6</color>
+    <color name="map_block">#E4E8EF</color>
+    <color name="map_park">#D8F0E3</color>
+    <color name="map_water">#D6EAFF</color>
+    <color name="map_road_major">#FFFFFF</color>
+    <color name="map_road_minor">#F8FAFC</color>
+    <color name="map_route_remaining">#B8C4D4</color>
+
+    <color name="dish_thumb_1">#FFF0E5</color>
+    <color name="dish_thumb_2">#FFEBE8</color>
+    <color name="dish_thumb_3">#FFF6DB</color>
+    <color name="dish_thumb_4">#E9F8F0</color>
+</resources>

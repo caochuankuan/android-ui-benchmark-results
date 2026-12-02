@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#F5F7F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#172B30</color>
+    <color name="secondary_text">#718085</color>
+    <color name="asset_background">#173E43</color>
+    <color name="positive">#16876F</color>
+    <color name="positive_light">#B8F2DF</color>
+    <color name="negative">#D75D55</color>
+    <color name="cash">#4281B8</color>
+    <color name="fixed_income">#2E9D84</color>
+    <color name="equity">#E5A657</color>
+    <color name="line">#E9EEEC</color>
+    <color name="soft_background">#F1F5F3</color>
+</resources>

@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "task_id": "a_l3_eq_xml",
+  "track": "A",
+  "title": "L3 Equalizer 频段与波浪旋钮",
+  "framework": "xml",
+  "image_file": "modern_l3_equalizer.png",
+  "status": "ok",
+  "elapsed_sec": 235.33,
+  "finish_reason": "length",
+  "prompt_tokens": null,
+  "completion_tokens": null,
+  "saved_files": [
+    "code_1.xml",
+    "code_2.xml"
+  ],
+  "code_blocks": 2,
+  "total_chars": 1477,
+  "total_code_chars": 1153,
+  "has_todo_or_omit": false,
+  "has_preview_or_binding": false
+}

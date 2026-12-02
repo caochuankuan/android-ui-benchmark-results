@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F8F5FA</color>
+    <color name="surface">#F0EBF2</color>
+    <color name="surface_soft">#F6F2F7</color>
+    <color name="primary_purple">#884B91</color>
+    <color name="primary_purple_dark">#783F80</color>
+    <color name="primary_purple_light">#E5D7E9</color>
+    <color name="text_primary">#202020</color>
+    <color name="text_secondary">#FFFFFF</color>
+    <color name="text_muted">#454545</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#D5CDD7</color>
+    <color name="slider_track">#DED8E0</color>
+    <color name="knob">#4C4C4C</color>
+    <color name="knob_outline">#FFFFFF</color>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智能家居</string>
+    <string name="living_room">客厅控制中心</string>
+    <string name="temperature">温度</string>
+    <string name="humidity">湿度</string>
+    <string name="air_quality">空气质量</string>
+    <string name="devices_online">在线设备</string>
+    <string name="scene_home">回家</string>
+    <string name="scene_movie">观影</string>
+    <string name="scene_guest">会客</string>
+    <string name="scene_sleep">睡眠</string>
+    <string name="device_light">主灯</string>
+    <string name="device_ac">空调</string>
+    <string name="device_curtain">电动窗帘</string>
+    <string name="device_purifier">空气净化器</string>
+    <string name="brightness">亮度</string>
+    <string name="target_temp">目标温度</string>
+    <string name="curtain_open">开</string>
+    <string name="curtain_close">合</string>
+    <string name="curtain_pause">暂停</string>
+    <string name="mode_auto">自动</string>
+    <string name="mode_low">低速</string>
+    <string name="mode_medium">中速</string>
+    <string name="mode_high">高速</string>
+    <string name="all_off">全部关闭</string>
+</resources>
